@@ -1,0 +1,32 @@
+# Озвучка финальных стихов ролика «Биринчи мугалим» голосом Gemini TTS (как toi-voice).
+# Готовые WAV — в артефакте запуска, в ветку ничего не коммитится.
+name: "birinchi-voice: озвучка стихов"
+
+on:
+  push:
+    branches: ["claude/birinchi-mugalim-voice"]
+    paths: ["birinchi-voice/**", ".github/workflows/birinchi-voice.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gemini TTS
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+        run: node birinchi-voice/tts.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: birinchi-voice
+          path: birinchi-voice/out
+          retention-days: 3
