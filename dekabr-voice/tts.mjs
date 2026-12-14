@@ -13,7 +13,7 @@ if (!keys.length) {
 }
 const STYLE = "Энергично и тепло, как ведущий научпоп-канала. Чёткая дикция, живые интонации, без пауз в начале. Между абзацами — короткая пауза.";
 const VOICE = "Charon";
-const models = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview"];
+const models = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"];
 const isLegacy = (m) => /preview|^gemini-2\.|^gemini-3\.[01]-/.test(m);
 
 // PCM 16 бит моно → WAV.
