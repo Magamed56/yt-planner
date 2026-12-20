@@ -1,240 +1,44 @@
 [
  {
-  "id": "Charon-00",
+  "id": "v3-0",
   "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
   "language": "en",
-  "text": "What if the Sun just... disappeared?"
+  "text": "If the Sun vanished right now, you wouldn't notice for eight minutes."
  },
  {
-  "id": "Charon-01",
+  "id": "v3-1",
   "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
   "language": "en",
-  "text": "Right now. Gone."
+  "text": "Then the sky would go dark."
  },
  {
-  "id": "Charon-02",
+  "id": "v3-2",
   "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
   "language": "en",
-  "text": "For eight minutes, nothing seems to change."
+  "text": "Earth would cool."
  },
  {
-  "id": "Charon-03",
+  "id": "v3-3",
   "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
   "language": "en",
-  "text": "The last light is still on its way."
+  "text": "The oceans would start freezing from the top."
  },
  {
-  "id": "Charon-04",
+  "id": "v3-4",
   "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
   "language": "en",
-  "text": "Then the sky goes dark."
+  "text": "But beneath the ice, some water could stay liquid."
  },
  {
-  "id": "Charon-05",
+  "id": "v3-5",
   "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
   "language": "en",
-  "text": "But Earth doesn't fall apart."
- },
- {
-  "id": "Charon-06",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "It just keeps flying, in a straight line, into the night."
- },
- {
-  "id": "Charon-07",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Within about a week, the average temperature drops below freezing."
- },
- {
-  "id": "Charon-08",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Most plants stop working. Cities switch on every light they have."
- },
- {
-  "id": "Charon-09",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "After a year, it is around minus one hundred degrees."
- },
- {
-  "id": "Charon-10",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "The oceans freeze on top."
- },
- {
-  "id": "Charon-11",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "But not all the way down."
- },
- {
-  "id": "Charon-12",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Heat from inside the Earth keeps deep water liquid."
- },
- {
-  "id": "Charon-13",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "So a few tiny things might hold on, in the dark, near the vents."
- },
- {
-  "id": "Charon-14",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Everything else would go quiet."
- },
- {
-  "id": "Charon-15",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "These are estimates, not predictions."
- },
- {
-  "id": "Charon-16",
-  "voice": "Charon",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Follow for the next what if."
- },
- {
-  "id": "Kore-00",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "What if the Sun just... disappeared?"
- },
- {
-  "id": "Kore-01",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Right now. Gone."
- },
- {
-  "id": "Kore-02",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "For eight minutes, nothing seems to change."
- },
- {
-  "id": "Kore-03",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "The last light is still on its way."
- },
- {
-  "id": "Kore-04",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Then the sky goes dark."
- },
- {
-  "id": "Kore-05",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "But Earth doesn't fall apart."
- },
- {
-  "id": "Kore-06",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "It just keeps flying, in a straight line, into the night."
- },
- {
-  "id": "Kore-07",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Within about a week, the average temperature drops below freezing."
- },
- {
-  "id": "Kore-08",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Most plants stop working. Cities switch on every light they have."
- },
- {
-  "id": "Kore-09",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "After a year, it is around minus one hundred degrees."
- },
- {
-  "id": "Kore-10",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "The oceans freeze on top."
- },
- {
-  "id": "Kore-11",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "But not all the way down."
- },
- {
-  "id": "Kore-12",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Heat from inside the Earth keeps deep water liquid."
- },
- {
-  "id": "Kore-13",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "So a few tiny things might hold on, in the dark, near the vents."
- },
- {
-  "id": "Kore-14",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Everything else would go quiet."
- },
- {
-  "id": "Kore-15",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "These are estimates, not predictions."
- },
- {
-  "id": "Kore-16",
-  "voice": "Kore",
-  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
-  "language": "en",
-  "text": "Follow for the next what if."
+  "text": "Life around deep-sea vents already gets its energy without sunlight."
  }
 ]
