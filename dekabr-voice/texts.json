@@ -1,37 +1,240 @@
 [
  {
-  "id": "29-1",
-  "t": "Как квадратный фильтр Apollo 13 подключили к круглому гнезду?",
-  "text": "Апрель семидесятого. Трое астронавтов в аварийном корабле. В воздухе копится углекислый газ. Запасные фильтры есть, но они квадратные. А гнездо круглое.\n\nИнженеры на Земле берут только то, что есть на борту: пакеты, картон, шланги от скафандров и клейкую ленту.\n\nИз этого они собирают переходник, проверяют его и диктуют экипажу по радио. Без картинки, только голосом.\n\nАстронавты повторяют. Углекислый газ начинает падать.\n\nТри жизни спасли пакеты, клейкая лента и люди, которые не растерялись."
+  "id": "Charon-00",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "What if the Sun just... disappeared?"
  },
  {
-  "id": "29-2",
-  "t": "Зачем экипаж перешёл в лунный модуль?",
-  "text": "На «Аполлоне-тринадцать» взрывается бак с кислородом. Главный корабль теряет воздух и ток. До Земли больше трёхсот тысяч километров. Куда бежать?\n\nВ соседнюю кабину. К кораблю пристыкован лунный модуль. Его сделали, чтобы двое прожили на Луне два дня.\n\nТеперь в нём трое, и продержаться нужно почти четверо суток. Свой кислород, свои батареи, свой двигатель.\n\nНо войти в атмосферу он не может: нет теплового щита. Перед посадкой экипаж возвращается в остывшую кабину.\n\nНа Луну модуль так и не сел. Зато выполнил работу важнее."
+  "id": "Charon-01",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Right now. Gone."
  },
  {
-  "id": "29-3",
-  "t": "Почему космонавты парят, если гравитация всё ещё есть?",
-  "text": "На космической станции нет гравитации? Есть. Почти девяносто процентов от земной. Почему же все парят?\n\nПотому что станция всё время падает. И люди внутри падают вместе с ней. Пол уходит из-под ног, и опереться не на что.\n\nПочему она не врежется в Землю? Она летит вбок, почти восемь километров в секунду. Пока падает, Земля под ней закругляется.\n\nПолучается бесконечное падение мимо планеты.\n\nПохожее чувство бывает на качелях в верхней точке. Только у космонавтов оно длится месяцами."
+  "id": "Charon-02",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "For eight minutes, nothing seems to change."
  },
  {
-  "id": "29-dlinnoe",
-  "t": "Как Apollo 13 превратил лунный модуль в спасательную шлюпку",
-  "text": "Апрель тысяча девятьсот семидесятого. Трое астронавтов летят к Луне. Раздаётся глухой удар. Взорвался бак с кислородом. Корабль теряет воздух и ток, а до дома больше трёхсот тысяч километров.\n\nРазвернуться нельзя. Главный двигатель стоит рядом с местом взрыва, включать его слишком опасно. Кабина остывает. Остаётся одна дверь.\n\nЗа ней лунный модуль «Водолей». Его построили, чтобы двое сели на Луну и прожили там два дня. Теперь он должен продержать троих почти четверо суток.\n\nКислорода в нём хватало. Не хватало почти всего остального.\n\nПервое — энергия. Экипаж выключает почти всё: приборы, компьютер, обогрев. Становится так холодно, что в конце в кабине около трёх градусов. На стенах выступает вода. Спать почти невозможно.\n\nВторое — вода. Она нужна, чтобы охлаждать аппаратуру. Людям остаётся меньше стакана в день, примерно пятая часть обычного.\n\nТретье — воздух. Трое выдыхают слишком много углекислого газа. В главном корабле есть запасные фильтры, но они квадратные. А гнёзда в модуле круглые. На Земле придумывают переходник из пакетов, картона, шлангов и клейкой ленты. Экипажу его диктуют по радио. Он работает.\n\nЧетвёртое — дорога. Двигатель модуля создан, чтобы мягко сесть на Луну. Теперь он толкает весь корабль. Один раз, чтобы выйти на путь домой вокруг Луны. Второй — чтобы долететь быстрее.\n\nНо сесть на Землю модуль не может: у него нет теплового щита. За несколько часов до посадки экипаж возвращается в холодную главную кабину и оживляет её. А «Водолей» отпускают. Он сгорает в атмосфере.\n\nСемнадцатого апреля капсула опускается в океан. Все трое живы.\n\nНа Луну они так и не сели. Спасла их не одна гениальная идея, а привычка считать каждый глоток, каждый градус и каждый ампер."
+  "id": "Charon-03",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "The last light is still on its way."
  },
  {
-  "id": "30-1",
-  "t": "Почему салют сначала видно, а потом слышно?",
-  "text": "Вспышка в небе. Раз. Два. Три. И только потом хлопок. Почему звук опаздывает?\n\nСвет долетает почти мгновенно. А звук идёт по воздуху примерно треть километра в секунду.\n\nПоэтому паузу можно превратить в расстояние. Три секунды — это около километра. Одна — чуть больше трёхсот метров.\n\nС молнией работает то же самое. Три секунды до грома? Гроза в километре, пора прятаться.\n\nВ новогоднюю ночь попробуй сам. Увидел вспышку — считай."
+  "id": "Charon-04",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Then the sky goes dark."
  },
  {
-  "id": "30-2",
-  "t": "Откуда у салюта разные цвета?",
-  "text": "Красный, зелёный, золотой. В салюте нет красок. В нём металлы.\n\nВнутри заряда лежат комочки, их называют звёздками. В них добавляют соединения металлов. В огне каждое светится своим цветом.\n\nСтронций — красный. Барий — зелёный. Натрий — жёлтый. Медь — синий.\n\nТруднее всего получить синий. Если пламя слишком горячее, цвет бледнеет.\n\nТак что увидишь в небе чистый синий шар — знай: его делал мастер."
+  "id": "Charon-05",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "But Earth doesn't fall apart."
  },
  {
-  "id": "30-dlinnoe",
-  "t": "Почему у салюта разные цвета, а хлопок приходит позже",
-  "text": "Тёмное небо. Беззвучно раскрывается красный шар. И только через пару секунд в грудь бьёт хлопок. Откуда цвет? И почему опаздывает звук?\n\nНачнём с того, что летит вверх. Это шар из плотной бумаги. Внутри порох и десятки плотных комочков. Их называют звёздками. Каждая станет одной светящейся точкой.\n\nСначала нижний заряд выбрасывает шар из трубы. Одновременно загорается фитиль. Он рассчитан по времени. Шар взлетает, почти останавливается, и тут внутри срабатывает второй заряд. Звёздки загораются и разлетаются во все стороны.\n\nТеперь цвет. В звёздки добавляют соединения металлов. В пламени они получают лишнюю энергию и сразу отдают её светом. У каждого свой цвет, как подпись. Стронций — красный. Барий — зелёный. Натрий — жёлтый. Медь — синий. А магний и алюминий горят ослепительно белым.\n\nС синим мучаются до сих пор. Если пламя слишком горячее, нужные соединения меди разрушаются. Если холоднее, цвет тусклый. Поэтому чистый синий салют — редкость.\n\nРисунок зависит от того, как звёздки уложены. Сложили шаром — будет шар. Кольцом — кольцо. Сердечком — сердце.\n\nТеперь звук. Вспышка и удар рождаются вместе. Но бегут по-разному. Свет пролетает километр за миллионные доли секунды. Звуку на это нужно около трёх секунд.\n\nОтсюда простой способ измерить расстояние. Считай секунды от вспышки до хлопка и дели на три. Получишь километры. На морозе звук идёт чуть медленнее, но разница небольшая.\n\nТак что хлопок — это привет из прошлого. Ему уже пара секунд.\n\nИ последнее. Смотри салют издалека и не подходи к тем, что не сработали.\n\nИтак, цвет салюту даёт металл, а паузу — воздух. Увидел, посчитал, услышал. С наступающим Новым годом."
+  "id": "Charon-06",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "It just keeps flying, in a straight line, into the night."
+ },
+ {
+  "id": "Charon-07",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Within about a week, the average temperature drops below freezing."
+ },
+ {
+  "id": "Charon-08",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Most plants stop working. Cities switch on every light they have."
+ },
+ {
+  "id": "Charon-09",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "After a year, it is around minus one hundred degrees."
+ },
+ {
+  "id": "Charon-10",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "The oceans freeze on top."
+ },
+ {
+  "id": "Charon-11",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "But not all the way down."
+ },
+ {
+  "id": "Charon-12",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Heat from inside the Earth keeps deep water liquid."
+ },
+ {
+  "id": "Charon-13",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "So a few tiny things might hold on, in the dark, near the vents."
+ },
+ {
+  "id": "Charon-14",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Everything else would go quiet."
+ },
+ {
+  "id": "Charon-15",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "These are estimates, not predictions."
+ },
+ {
+  "id": "Charon-16",
+  "voice": "Charon",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Follow for the next what if."
+ },
+ {
+  "id": "Kore-00",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "What if the Sun just... disappeared?"
+ },
+ {
+  "id": "Kore-01",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Right now. Gone."
+ },
+ {
+  "id": "Kore-02",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "For eight minutes, nothing seems to change."
+ },
+ {
+  "id": "Kore-03",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "The last light is still on its way."
+ },
+ {
+  "id": "Kore-04",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Then the sky goes dark."
+ },
+ {
+  "id": "Kore-05",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "But Earth doesn't fall apart."
+ },
+ {
+  "id": "Kore-06",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "It just keeps flying, in a straight line, into the night."
+ },
+ {
+  "id": "Kore-07",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Within about a week, the average temperature drops below freezing."
+ },
+ {
+  "id": "Kore-08",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Most plants stop working. Cities switch on every light they have."
+ },
+ {
+  "id": "Kore-09",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "After a year, it is around minus one hundred degrees."
+ },
+ {
+  "id": "Kore-10",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "The oceans freeze on top."
+ },
+ {
+  "id": "Kore-11",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "But not all the way down."
+ },
+ {
+  "id": "Kore-12",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Heat from inside the Earth keeps deep water liquid."
+ },
+ {
+  "id": "Kore-13",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "So a few tiny things might hold on, in the dark, near the vents."
+ },
+ {
+  "id": "Kore-14",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Everything else would go quiet."
+ },
+ {
+  "id": "Kore-15",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "These are estimates, not predictions."
+ },
+ {
+  "id": "Kore-16",
+  "voice": "Kore",
+  "style": "Speak like a warm, curious human storyteller narrating a short science documentary. Natural conversational pacing, real intonation, a little wonder on the big moments, calm and a bit eerie on the dark ones. Clear diction. Never sound like an announcer or a robot. No pause at the start.",
+  "language": "en",
+  "text": "Follow for the next what if."
  }
 ]

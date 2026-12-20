@@ -72,12 +72,13 @@ async function synth(model, key, voice, style, language, text) {
 
 mkdirSync(path.join(dir, "out"), { recursive: true });
 const report = [];
-for (const { id, text } of texts) {
-  const voice = VOICE, style = STYLE;
+for (const { id, text, voice: itemVoice, style: itemStyle, language: itemLang } of texts) {
+  const voice = itemVoice ?? VOICE, style = itemStyle ?? STYLE;
   let done = false;
   attempts: for (const model of models) {
     for (const [ki, key] of keys.entries()) {
-      for (const language of isLegacy(model) ? [null] : ["ru", null]) {
+      for (const language of isLegacy(model) ? [null] : [itemLang ?? "en", null]) {
+        await new Promise((r) => setTimeout(r, 1200));
         const label = `${id} · ${voice} · ${model} · ключ ${ki + 1} · язык ${language ?? "авто"}`;
         try {
           const audio = await synth(model, key, voice, style, language, text);
