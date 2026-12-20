@@ -1,44 +1,58 @@
 [
  {
-  "id": "v3-0",
+  "id": "m-0",
   "voice": "Charon",
-  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
-  "language": "en",
-  "text": "If the Sun vanished right now, you wouldn't notice for eight minutes."
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "Что, если Луна исчезнет прямо сейчас?"
  },
  {
-  "id": "v3-1",
+  "id": "m-1",
   "voice": "Charon",
-  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
-  "language": "en",
-  "text": "Then the sky would go dark."
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "Первое, что ты заметишь: ночь станет по-настоящему тёмной."
  },
  {
-  "id": "v3-2",
+  "id": "m-2",
   "voice": "Charon",
-  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
-  "language": "en",
-  "text": "Earth would cool."
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "Но это мелочи."
  },
  {
-  "id": "v3-3",
+  "id": "m-3",
   "voice": "Charon",
-  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
-  "language": "en",
-  "text": "The oceans would start freezing from the top."
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "Луна удерживает наклон земной оси."
  },
  {
-  "id": "v3-4",
+  "id": "m-4",
   "voice": "Charon",
-  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
-  "language": "en",
-  "text": "But beneath the ice, some water could stay liquid."
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "Без неё за миллионы лет ось начнёт раскачиваться, и климат может сильно меняться."
  },
  {
-  "id": "v3-5",
+  "id": "m-5",
   "voice": "Charon",
-  "style": "Narrate like a top science YouTube channel: confident, brisk and curious, natural human intonation, a touch of wonder. Start speaking immediately with no silence at the start. Clear diction, never robotic, never announcer-like.",
-  "language": "en",
-  "text": "Life around deep-sea vents already gets its energy without sunlight."
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "А приливы ослабнут примерно втрое."
+ },
+ {
+  "id": "m-6",
+  "voice": "Charon",
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "Это не катастрофа за одну ночь. Но Земля пошла бы совсем другим путём."
+ },
+ {
+  "id": "m-7",
+  "voice": "Charon",
+  "style": "Говори как ведущий популярного научпоп-канала: уверенно, живо и чуть быстро, с естественными человеческими интонациями и лёгким удивлением. Начинай сразу, без паузы. Чёткая дикция, не как робот и не как диктор.",
+  "language": "ru",
+  "text": "Луна — не просто ночной фонарь. Она держит нашу планету в равновесии."
  }
 ]
