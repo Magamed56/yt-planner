@@ -1,6 +1,6 @@
-# Озвучка роликов на декабрь голосом Charon (Gemini TTS).
+# Озвучка роликов (январь, Gemini 2.5 Flash) голосом Charon (Gemini TTS).
 # Готовые WAV — в артефакте запуска, в ветку ничего не коммитится.
-name: "dekabr-voice: проба моделей"
+name: "dekabr-voice: озвучка"
 
 on:
   push:
@@ -13,7 +13,7 @@ permissions:
 jobs:
   tts:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,7 +23,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
-        run: node dekabr-voice/probe.mjs
+        run: node dekabr-voice/tts.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

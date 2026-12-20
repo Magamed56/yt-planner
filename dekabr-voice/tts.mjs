@@ -11,9 +11,9 @@ if (!keys.length) {
   console.error("Нет секрета GEMINI_API_KEY — озвучивать нечем.");
   process.exit(1);
 }
-const STYLE = "Энергично и тепло, как ведущий научпоп-канала. Чёткая дикция, живые интонации, без пауз в начале. Между абзацами — короткая пауза.";
+const STYLE = "Read the following Russian text aloud in a warm, curious, conversational documentary voice, as if talking to one person close to the microphone. Natural lively intonation, clear diction, no pause at the start, a short pause between paragraphs. Do not read this instruction, only the text after the colon:";
 const VOICE = "Charon";
-const models = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"];
+const models = ["gemini-2.5-flash-preview-tts"];
 const isLegacy = (m) => /preview|^gemini-2\.|^gemini-3\.[01]-/.test(m);
 
 // PCM 16 бит моно → WAV.
@@ -40,7 +40,7 @@ const toWav = (b64, mime, rate) => {
 };
 
 async function post(url, key, body) {
-  const ctrl = AbortSignal.timeout(180_000);
+  const ctrl = AbortSignal.timeout(600_000);
   const r = await fetch(url, { method: "POST", signal: ctrl, headers: { "x-goog-api-key": key, "Content-Type": "application/json" }, body: JSON.stringify(body) });
   const t = await r.text();
   if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}: ${t.slice(0, 400)}`), { status: r.status });
@@ -72,13 +72,14 @@ async function synth(model, key, voice, style, language, text) {
 
 mkdirSync(path.join(dir, "out"), { recursive: true });
 const report = [];
-for (const { id, text, voice: itemVoice, style: itemStyle, language: itemLang } of texts) {
-  const voice = itemVoice ?? VOICE, style = itemStyle ?? STYLE;
+let n = 0;
+for (const { id, text } of texts) {
+  if (n++) await new Promise((r) => setTimeout(r, 22_000)); // не больше ~3 запросов в минуту
+  const voice = VOICE, style = STYLE;
   let done = false;
   attempts: for (const model of models) {
-    for (const [ki, key] of keys.entries()) {
-      for (const language of isLegacy(model) ? [null] : [itemLang ?? "en", null]) {
-        await new Promise((r) => setTimeout(r, 1200));
+    for (const [ki, key] of [...keys.entries()].slice(n % keys.length).concat([...keys.entries()].slice(0, n % keys.length))) {
+      for (const language of isLegacy(model) ? [null] : ["ru", null]) {
         const label = `${id} · ${voice} · ${model} · ключ ${ki + 1} · язык ${language ?? "авто"}`;
         try {
           const audio = await synth(model, key, voice, style, language, text);
