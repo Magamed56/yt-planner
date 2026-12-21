@@ -13,7 +13,8 @@ if (!keys.length) {
 }
 const STYLE = "Энергично и тепло, как ведущий научпоп-канала. Чёткая дикция, живые интонации, без пауз в начале. Между абзацами — короткая пауза.";
 const VOICE = "Charon";
-const models = ["gemini-3.1-flash-tts-preview"];
+const models = ["gemini-3.1-flash-tts-preview", "gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"];
+const CAP = { "gemini-3.8-flash-tts": 5, "gemini-3.8-flash-lite-tts": 5 }; const used = {};
 const isLegacy = (m) => /preview|^gemini-2\.|^gemini-3\.[01]-/.test(m);
 
 // PCM 16 бит моно → WAV.
@@ -78,11 +79,13 @@ for (const { id, text, voice: itemVoice, style: itemStyle, language: itemLang } 
   attempts: for (const model of models) {
     for (const [ki, key] of keys.entries()) {
       if (dead.has(model + ki)) continue;
+      if (CAP[model] !== undefined && (used[model + ki] ?? 0) >= CAP[model]) continue;
       for (const language of isLegacy(model) ? [null] : [itemLang ?? "en", null]) {
         await new Promise((r) => setTimeout(r, 1200));
         const label = `${id} · ${voice} · ${model} · ключ ${ki + 1} · язык ${language ?? "авто"}`;
         try {
           const audio = await synth(model, key, voice, style, language, text);
+          used[model + ki] = (used[model + ki] ?? 0) + 1;
           const file = path.join(dir, "out", `${id}.wav`);
           writeFileSync(file, audio);
           console.log(`OK ${label} → ${path.basename(file)} (${audio.length} байт)`);
@@ -104,3 +107,4 @@ for (const { id, text, voice: itemVoice, style: itemStyle, language: itemLang } 
 }
 writeFileSync(path.join(dir, "out", "report.json"), JSON.stringify(report, null, 2));
 if (report.some((r) => !r.bytes)) process.exit(1);
+// запуск 1797840428
