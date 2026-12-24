@@ -107,4 +107,4 @@ for (const { id, text, voice: itemVoice, style: itemStyle, language: itemLang } 
 }
 writeFileSync(path.join(dir, "out", "report.json"), JSON.stringify(report, null, 2));
 if (report.some((r) => !r.bytes)) process.exit(1);
-// запуск 1798013247
+// запуск 1798099625
