@@ -1,23 +1,89 @@
 [
  {
-  "id": "v02-1n",
+  "id": "v02-1k",
   "voice": "Achird",
-  "text": "Невидимость — худшая суперспособность. Свет проходит сквозь тебя. Крадёшься на кухню за последним пельменем. До холодильника два шага… Ой. Один. Ты ослеп. Сетчатка в глазу должна ловить свет. А твоя прозрачная. Весь свет летит насквозь. Ладно, глаза вернём. Видишь пельмень? Зажмурился? А лампочка всё равно слепит. Прозрачные веки пропускают свет! С вилки прямо в рот. Глотаешь. Думаешь, улик не осталось? И тут из коридора сонный голос… Ты выскакиваешь на балкон. А там метель. Мокрый снег облепил тебя. Теперь виден твой силуэт. Руки в стороны. Замри. Ты просто снеговик. Только бы не икнуть. Только бы не… Невидимка ничего не видит. Зато его обед видят все.",
+  "text": "Невидимку не видит никто. Зато его обед видят все.",
   "style": "Read the following Russian text aloud as a warm young man telling a hilarious story to a friend: soft velvety voice close to the microphone, but lively and expressive, real emotions, smiling, playful intrigue in the first sentence, sneaking half-whisper on the way to the fridge, a genuinely surprised little 'ouch' on 'Ой', sympathetic irony, panic on the balcony, tense whisper on the hiccup line, triumphant smile at the end. Brisk natural pace, no trembling, no vocal fry, no monotone. Do not read this instruction, only the text after the colon:",
   "model": "gemini-3.8-flash-tts"
  },
  {
-  "id": "v02-1s",
-  "voice": "Algenib",
-  "text": "А где мой пельмень?.. [long pause] Снеговик, можешь не втягивать живот. Я сквозь тебя пельмень вижу.",
-  "style": "Read the following Russian text aloud as a big grumpy man with a deep low voice who has just woken up: sleepy, slow, deadpan funny, natural living person. Make a two second pause between the first question and the second line. Do not read this instruction, only the text after the colon:",
-  "model": "gemini-3.8-flash-tts"
+  "id": "m01-1n",
+  "voice": "Achird",
+  "style": "Read the following Russian text aloud as a warm young man telling a hilarious story to a friend: soft velvety voice close to the microphone, lively and expressive, real emotions, smiling, playful intrigue in the first sentence, surprise and panic where the story asks for it, a triumphant smile at the end. Brisk natural pace, no trembling, no vocal fry, no monotone. Do not read this instruction, only the text after the colon:",
+  "text": "Ты объелся новогодних мандаринов. И стал оранжевым! Трёшь щёки. Не стирается. Это не краска. Это ты. В мандаринах много каротиноидов. Это природный рыжий краситель. Лишнее тело складывает в кожу. Первыми рыжеют ладони и пятки. За один вечер не получится. Нужно есть их килограммами, неделями. И тут заходит друг… Оттяни веко. Белки белые? Значит, просто мандарины. А вот если пожелтели и глаза, бегом к врачу. Мандариновый цвет безвреден. Перестанешь объедаться, и он сойдёт сам. А пока прячешься под ёлкой. Сидишь тихо. Не дышишь. Кожа порыжела. Глаза белые. А нос теперь болит.",
+  "model": "gemini-3.8-flash-tts",
+  "language": "ru"
  },
  {
-  "id": "v02-1h",
+  "id": "m01-1s",
+  "voice": "Puck",
+  "style": "Read the following Russian text aloud as a cheerful loud chubby young guy. First line: shocked and scared. Second line: delighted, he has found a treat. Make a two second pause between separate lines. Do not read this instruction, only the text after the colon:",
+  "text": "Да у тебя же желтуха! … [long pause] О! Последний мандарин!",
+  "model": "gemini-3.8-flash-tts",
+  "language": "ru"
+ },
+ {
+  "id": "d01-1n",
   "voice": "Achird",
-  "text": "Ик! … Ик! … Ик!",
-  "style": "Do not speak, perform three separate real human hiccups of a young man, sharp, involuntary, short, funny, with a one second silence between them:",
-  "model": "gemini-3.8-flash-tts"
+  "style": "Read the following Russian text aloud as a warm young man telling a hilarious story to a friend: soft velvety voice close to the microphone, lively and expressive, real emotions, smiling, playful intrigue in the first sentence, surprise and panic where the story asks for it, a triumphant smile at the end. Brisk natural pace, no trembling, no vocal fry, no monotone. Do not read this instruction, only the text after the colon:",
+  "text": "Ты Дед Мороз на одну ночь. И ты уже опоздал. Допустим, тебя ждут двести миллионов домов. И в каждом ёлка. Хорошо, что Земля крутится. Ночь идёт по кругу, и у тебя целых тридцать четыре часа. Считаем. Это тысяча шестьсот домов в секунду. Моргнул, и сотни детей без подарков. Берёшь по килограмму на дом. Мешок весит двести тысяч тонн. Поехали! Сани несутся быстрее ракеты. Воздух не успевает расступиться. Он сжимается и раскаляется. Ты горишь, как метеор. И борода тоже. Первый дом. Ты весь в саже. И тут тонкий голосок… Один за ночь не успеет никто. Поэтому у Деда Мороза помощники по всему миру.",
+  "model": "gemini-3.8-flash-tts",
+  "language": "ru"
+ },
+ {
+  "id": "d01-1s",
+  "voice": "Leda",
+  "style": "Read the following Russian text aloud as a cute curious six-year-old girl, sincere, funny. First lines: suspicious. Last lines: kind and proud. Make a two second pause between separate lines. Do not read this instruction, only the text after the colon:",
+  "text": "А ты точно Дед Мороз? Ты дымишься! … [long pause] Держи подарок. Это огнетушитель!",
+  "model": "gemini-3.8-flash-tts",
+  "language": "ru"
+ },
+ {
+  "id": "v02-1en",
+  "voice": "Achird",
+  "style": "Read the following English text aloud, natural American accent, as a warm young man telling a hilarious story to a friend: soft velvety voice close to the microphone, lively and expressive, real emotions, smiling, playful intrigue in the first sentence, surprise and panic where the story asks for it, a triumphant smile at the end. Brisk natural pace, no trembling, no vocal fry, no monotone. Do not read this instruction, only the text after the colon:",
+  "text": "Being invisible is the worst superpower. Light goes right through you. You sneak to the kitchen for the last dumpling. Two steps to the fridge… Ouch. One. You're blind. Your retina has to catch light. But yours is transparent. All the light flies straight through. Fine, take your eyes back. See the dumpling? Eyes shut? The lamp still blinds you. See-through eyelids let light in! Fork, straight to the mouth. You swallow. So, no evidence left? Then, from the hallway, a sleepy voice… You burst onto the balcony. It's a blizzard. Wet snow sticks to you. Now everyone sees your outline. Arms out. Freeze. You're just a snowman. Just don't hiccup. Just don't… Nobody can see an invisible man. But everybody can see his lunch.",
+  "model": "gemini-3.8-flash-tts",
+  "language": "en"
+ },
+ {
+  "id": "v02-1es",
+  "voice": "Algenib",
+  "style": "Read the following English text aloud, natural American accent, as a big grumpy man with a deep low voice who has just woken up: sleepy, slow, deadpan funny. Make a two second pause between separate lines. Do not read this instruction, only the text after the colon:",
+  "text": "Where's my dumpling? … [long pause] Snowman, stop sucking in your belly. I can see the dumpling right through you.",
+  "model": "gemini-3.8-flash-tts",
+  "language": "en"
+ },
+ {
+  "id": "m01-1en",
+  "voice": "Achird",
+  "style": "Read the following English text aloud, natural American accent, as a warm young man telling a hilarious story to a friend: soft velvety voice close to the microphone, lively and expressive, real emotions, smiling, playful intrigue in the first sentence, surprise and panic where the story asks for it, a triumphant smile at the end. Brisk natural pace, no trembling, no vocal fry, no monotone. Do not read this instruction, only the text after the colon:",
+  "text": "You ate way too many holiday tangerines. And you turned orange! You rub your cheeks. It won't come off. It's not paint. It's you. Tangerines are full of carotenoids. That's a natural orange dye. Your body stores the extra in your skin. First to go orange: palms and soles. One evening won't do it. You'd need pounds of them, for weeks. Then your friend walks in… Pull down your eyelid. Whites still white? Then it's just tangerines. But if your eyes turn yellow too, see a doctor, fast. Tangerine skin is harmless. Stop stuffing yourself, and it fades away. Until then, you hide under the tree. Sit still. Don't breathe. Skin, orange. Eyes, white. And your nose, it hurts.",
+  "model": "gemini-3.8-flash-tts",
+  "language": "en"
+ },
+ {
+  "id": "m01-1es",
+  "voice": "Puck",
+  "style": "Read the following English text aloud, natural American accent, as a cheerful loud chubby young guy. First line: shocked and scared. Second line: delighted, he has found a treat. Make a two second pause between separate lines. Do not read this instruction, only the text after the colon:",
+  "text": "Dude, you've got jaundice! … [long pause] Oh! The last tangerine!",
+  "model": "gemini-3.8-flash-tts",
+  "language": "en"
+ },
+ {
+  "id": "d01-1en",
+  "voice": "Achird",
+  "style": "Read the following English text aloud, natural American accent, as a warm young man telling a hilarious story to a friend: soft velvety voice close to the microphone, lively and expressive, real emotions, smiling, playful intrigue in the first sentence, surprise and panic where the story asks for it, a triumphant smile at the end. Brisk natural pace, no trembling, no vocal fry, no monotone. Do not read this instruction, only the text after the colon:",
+  "text": "You're Santa for one night. And you're already late. Say, two hundred million homes are waiting. Each one has a tree. Good thing the Earth spins. Night travels around it, so you get thirty-four hours. Do the math. That's sixteen hundred homes a second. Blink, and hundreds of kids get nothing. Take two pounds of gifts per home. Your sack weighs two hundred thousand tons. Here we go! Your sleigh flies faster than a rocket. Air can't get out of the way. It gets squeezed, and turns red-hot. You burn like a meteor. And so does your beard. First house. You're covered in soot. Then, a tiny voice… Nobody can do it alone in one night. That's why Santa has helpers all over the world.",
+  "model": "gemini-3.8-flash-tts",
+  "language": "en"
+ },
+ {
+  "id": "d01-1es",
+  "voice": "Leda",
+  "style": "Read the following English text aloud, natural American accent, as a cute curious six-year-old girl, sincere, funny. First lines: suspicious. Last lines: kind and proud. Make a two second pause between separate lines. Do not read this instruction, only the text after the colon:",
+  "text": "Are you really Santa? You're smoking! … [long pause] Here's your present. It's a fire extinguisher!",
+  "model": "gemini-3.8-flash-tts",
+  "language": "en"
  }
 ]
