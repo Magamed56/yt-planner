@@ -73,9 +73,9 @@ async function synth(model, key, voice, style, language, text) {
 mkdirSync(path.join(dir, "out"), { recursive: true });
 const report = [];
 let n = 0;
-for (const { id, text, model: own, style: ownStyle } of texts) {
+for (const { id, text, model: own, style: ownStyle, voice: ownVoice } of texts) {
   if (n++) await new Promise((r) => setTimeout(r, 22_000)); // не больше ~3 запросов в минуту
-  const voice = VOICE, style = ownStyle ?? STYLE;
+  const voice = ownVoice ?? VOICE, style = ownStyle ?? STYLE;
   let done = false;
   attempts: for (const model of own ? [own] : models) {
     for (const [ki, key] of [...keys.entries()].slice(n % keys.length).concat([...keys.entries()].slice(0, n % keys.length))) {

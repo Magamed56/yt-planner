@@ -1,8 +1,51 @@
 [
  {
-  "id": "v01-1",
-  "text": "Ты стал невидимым. И в ту же секунду ослеп. Темно. Совсем. Что сломалось? Заглянем в глаз. Обычно свет влетает в зрачок и врезается в заднюю стенку. Там сетчатка. Она ловит свет, и ты видишь. А ты теперь прозрачный! Свет пролетает насквозь. Ловить его нечем. Ладно, вернём тебе одни глаза. Видишь? Отлично! Кошка тоже видит. Два глаза летают по кухне. Перекусим? Пельмень проглочен, но его видно. Вот он едет вниз. Устал, хочешь спать. А веки прозрачные! Закрыл глаза, а свет всё равно горит. Пойдёшь гулять? Куртка видна всем. А без куртки минус двадцать! Пошёл снег, и он рисует тебя целиком. Итого: кошка в шоке, ты не выспался и весь в снегу. Всё ещё хочешь стать невидимым?",
+  "id": "gol-Charon",
+  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
   "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud as a lively, playful storyteller teasing a friend: energetic, smiling, with comic timing and natural surprise, brisk pace, steady clear voice without vocal fry or trembling. Do not read this instruction, only the text after the colon:"
+  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "voice": "Charon"
+ },
+ {
+  "id": "gol-Algieba",
+  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
+  "model": "gemini-3.8-flash-tts",
+  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "voice": "Algieba"
+ },
+ {
+  "id": "gol-Umbriel",
+  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
+  "model": "gemini-3.8-flash-tts",
+  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "voice": "Umbriel"
+ },
+ {
+  "id": "gol-Achird",
+  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
+  "model": "gemini-3.8-flash-tts",
+  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "voice": "Achird"
+ },
+ {
+  "id": "gol-Sulafat",
+  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
+  "model": "gemini-3.8-flash-tts",
+  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "voice": "Sulafat"
+ },
+ {
+  "id": "gol-Achernar",
+  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
+  "model": "gemini-3.8-flash-tts",
+  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "voice": "Achernar"
+ },
+ {
+  "id": "gol-Vindemiatrix",
+  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
+  "model": "gemini-3.8-flash-tts",
+  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "voice": "Vindemiatrix"
  }
 ]
