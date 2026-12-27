@@ -1,9 +1,23 @@
 [
  {
-  "id": "v02-1",
-  "text": "Ты стал невидимым. Свет проходит сквозь тебя. Крадёшься на кухню за последним пельменем. До холодильника два шага… Ой. Один. Ты ослеп. Чтобы ты видел, сетчатка внутри глаза должна ловить свет. А теперь она тоже прозрачная. Весь свет летит насквозь. Ладно, оставим видимыми только глаза. Видишь пельмень? Зажмурился? А лампочка всё равно слепит. Прозрачные веки пропускают свет! С вилки прямо в рот. Глотаешь. Думаешь, улик не осталось? И тут из коридора сонный голос… А где мой пельмень? Ты выскакиваешь на балкон. А там метель. Мокрый снег облепил тебя. Теперь виден твой силуэт. Руки в стороны. Замри. Ты просто снеговик. Только бы не икнуть. Только бы не… Снеговик, можешь не втягивать живот. Я сквозь тебя пельмень вижу. Вот и вся суть. Невидимка ничего не видит. Зато его обед видят все.",
-  "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud as a warm, soft, friendly young man telling a funny story to a friend: close to the microphone, relaxed velvety smooth voice, gentle smile, light irony, natural conversational pace, short pauses before jokes, clear and even, no trembling, no vocal fry, no shouting. Almost whisper the hiccup line. The neighbour lines about the dumpling are calm and sleepy. The final summary after them is the narrator again, warm and smiling. Do not read this instruction, only the text after the colon:",
-  "voice": "Achird"
+  "id": "v02-1n",
+  "voice": "Achird",
+  "text": "Невидимость — худшая суперспособность. Свет проходит сквозь тебя. Крадёшься на кухню за последним пельменем. До холодильника два шага… Ой. Один. Ты ослеп. Сетчатка в глазу должна ловить свет. А твоя прозрачная. Весь свет летит насквозь. Ладно, глаза вернём. Видишь пельмень? Зажмурился? А лампочка всё равно слепит. Прозрачные веки пропускают свет! С вилки прямо в рот. Глотаешь. Думаешь, улик не осталось? И тут из коридора сонный голос… Ты выскакиваешь на балкон. А там метель. Мокрый снег облепил тебя. Теперь виден твой силуэт. Руки в стороны. Замри. Ты просто снеговик. Только бы не икнуть. Только бы не… Невидимка ничего не видит. Зато его обед видят все.",
+  "style": "Read the following Russian text aloud as a warm young man telling a hilarious story to a friend: soft velvety voice close to the microphone, but lively and expressive, real emotions, smiling, playful intrigue in the first sentence, sneaking half-whisper on the way to the fridge, a genuinely surprised little 'ouch' on 'Ой', sympathetic irony, panic on the balcony, tense whisper on the hiccup line, triumphant smile at the end. Brisk natural pace, no trembling, no vocal fry, no monotone. Do not read this instruction, only the text after the colon:",
+  "model": "gemini-3.8-flash-tts"
+ },
+ {
+  "id": "v02-1s",
+  "voice": "Algenib",
+  "text": "А где мой пельмень?.. [long pause] Снеговик, можешь не втягивать живот. Я сквозь тебя пельмень вижу.",
+  "style": "Read the following Russian text aloud as a big grumpy man with a deep low voice who has just woken up: sleepy, slow, deadpan funny, natural living person. Make a two second pause between the first question and the second line. Do not read this instruction, only the text after the colon:",
+  "model": "gemini-3.8-flash-tts"
+ },
+ {
+  "id": "v02-1h",
+  "voice": "Achird",
+  "text": "Ик! … Ик! … Ик!",
+  "style": "Do not speak, perform three separate real human hiccups of a young man, sharp, involuntary, short, funny, with a one second silence between them:",
+  "model": "gemini-3.8-flash-tts"
  }
 ]
