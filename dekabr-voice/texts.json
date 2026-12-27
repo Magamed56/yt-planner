@@ -1,51 +1,16 @@
 [
  {
-  "id": "gol-Charon",
-  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
+  "id": "v02-1",
+  "text": "Ты стал невидимым. Идёшь на кухню стащить последний пельмень. До холодильника два шага… Ой. Один. Ты ослеп. Сетчатка должна поглощать свет. Теперь она полностью прозрачна. Свет проходит насквозь. Ладно, оставим видимыми только глаза. Ну как, видишь? Зажмурился? А лампочка всё равно слепит. Веки-то прозрачные! С вилки прямо в рот. Глотаешь. Улик не осталось. И тут из коридора сонный голос… А где мой пельмень? Ты выскакиваешь на балкон. А там метель. Минута под мокрым снегом, и ты весь белый. Руки в стороны. Замри. Ты просто снеговик. Только бы не икнуть. Только бы не… Снеговик, можешь не втягивать живот. Я пельмень вижу.",
   "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
-  "voice": "Charon"
- },
- {
-  "id": "gol-Algieba",
-  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
-  "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
-  "voice": "Algieba"
- },
- {
-  "id": "gol-Umbriel",
-  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
-  "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
-  "voice": "Umbriel"
- },
- {
-  "id": "gol-Achird",
-  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
-  "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
+  "style": "Read the following Russian text aloud as a warm, soft, friendly young man telling a funny story to a friend: close to the microphone, relaxed velvety smooth voice, gentle smile, light irony, natural conversational pace, short pauses before jokes, clear and even, no trembling, no vocal fry, no shouting. Almost whisper the hiccup line. The last sentence is calm and sleepy. Do not read this instruction, only the text after the colon:",
   "voice": "Achird"
  },
  {
-  "id": "gol-Sulafat",
-  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
-  "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
-  "voice": "Sulafat"
- },
- {
-  "id": "gol-Achernar",
-  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
-  "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
-  "voice": "Achernar"
- },
- {
-  "id": "gol-Vindemiatrix",
-  "text": "Представь: ты стал невидимым. И в ту же секунду ослеп. Свет пролетает сквозь тебя насквозь, и ловить его нечем. А кошка видит, как по кухне летают два глаза. Ну что, всё ещё хочешь стать невидимым?",
-  "model": "gemini-3.8-flash-tts",
-  "style": "Read the following Russian text aloud softly and tenderly, close to the microphone, warm smooth relaxed voice, calm steady tone, gentle smile, even breath, no trembling, no vocal fry, no shouting. Do not read this instruction, only the text after the colon:",
-  "voice": "Vindemiatrix"
+  "id": "v02-1b",
+  "text": "Ты стал невидимым. Идёшь на кухню стащить последний пельмень. До холодильника два шага… Ой. Один. Ты ослеп. Сетчатка должна поглощать свет. Теперь она полностью прозрачна. Свет проходит насквозь. Ладно, оставим видимыми только глаза. Ну как, видишь? Зажмурился? А лампочка всё равно слепит. Веки-то прозрачные! С вилки прямо в рот. Глотаешь. Улик не осталось. И тут из коридора сонный голос… А где мой пельмень? Ты выскакиваешь на балкон. А там метель. Минута под мокрым снегом, и ты весь белый. Руки в стороны. Замри. Ты просто снеговик. Только бы не икнуть. Только бы не… Снеговик, можешь не втягивать живот. Я пельмень вижу.",
+  "model": "gemini-3.1-flash-tts-preview",
+  "style": "Read the following Russian text aloud as a warm, soft, friendly young man telling a funny story to a friend: close to the microphone, relaxed velvety smooth voice, gentle smile, light irony, natural conversational pace, short pauses before jokes, clear and even, no trembling, no vocal fry, no shouting. Almost whisper the hiccup line. The last sentence is calm and sleepy. Do not read this instruction, only the text after the colon:",
+  "voice": "Achird"
  }
 ]
