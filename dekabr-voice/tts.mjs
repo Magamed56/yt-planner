@@ -73,11 +73,11 @@ async function synth(model, key, voice, style, language, text) {
 mkdirSync(path.join(dir, "out"), { recursive: true });
 const report = [];
 let n = 0;
-for (const { id, text } of texts) {
+for (const { id, text, model: own, style: ownStyle } of texts) {
   if (n++) await new Promise((r) => setTimeout(r, 22_000)); // не больше ~3 запросов в минуту
-  const voice = VOICE, style = STYLE;
+  const voice = VOICE, style = ownStyle ?? STYLE;
   let done = false;
-  attempts: for (const model of models) {
+  attempts: for (const model of own ? [own] : models) {
     for (const [ki, key] of [...keys.entries()].slice(n % keys.length).concat([...keys.entries()].slice(0, n % keys.length))) {
       for (const language of isLegacy(model) ? [null] : ["ru", null]) {
         const label = `${id} · ${voice} · ${model} · ключ ${ki + 1} · язык ${language ?? "авто"}`;
