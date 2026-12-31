@@ -1,0 +1,31 @@
+{
+  "id": "timeball",
+  "ru": [
+    {
+      "speaker": "main",
+      "text": "Что общего у новогоднего шара в Нью-Йорке и морских капитанов? Раньше в портах устанавливали специальные шары. В определённый час шар опускался, и моряки сверяли по нему корабельные часы. На Таймс-сквер таким сигналом отмечают начало года."
+    },
+    {
+      "speaker": "second",
+      "text": "Ты часы сверил?"
+    },
+    {
+      "speaker": "main",
+      "text": "Ага. А год на них всё ещё прошлый."
+    }
+  ],
+  "en": [
+    {
+      "speaker": "main",
+      "text": "What does New York’s New Year’s Eve ball have to do with ship captains? Ports used to have time balls. A ball dropped at a set hour so sailors could check their clocks. In Times Square, that signal marks the new year."
+    },
+    {
+      "speaker": "second",
+      "text": "Did you set your watch?"
+    },
+    {
+      "speaker": "main",
+      "text": "Yep. Still says last year."
+    }
+  ]
+}

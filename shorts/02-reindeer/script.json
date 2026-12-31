@@ -1,0 +1,31 @@
+{
+  "id": "reindeer",
+  "ru": [
+    {
+      "speaker": "main",
+      "text": "Летом отсвет в глазах северного оленя золотистый. А зимой — синий! За сетчаткой есть слой, который отражает свет обратно. Зимой его структура меняется. Так глазам легче уловить слабый свет полярных сумерек."
+    },
+    {
+      "speaker": "second",
+      "text": "А у тебя есть ночной режим?"
+    },
+    {
+      "speaker": "main",
+      "text": "Да. Я закрываю глаза."
+    }
+  ],
+  "en": [
+    {
+      "speaker": "main",
+      "text": "In summer, a reindeer’s eyes reflect gold. In winter, they reflect blue! A layer behind the retina bounces light back through it. In winter, that layer changes structure, helping the eye pick up the faint light of Arctic twilight."
+    },
+    {
+      "speaker": "second",
+      "text": "Got a night mode too?"
+    },
+    {
+      "speaker": "main",
+      "text": "Yeah. I close my eyes."
+    }
+  ]
+}

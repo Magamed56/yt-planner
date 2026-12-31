@@ -1,0 +1,31 @@
+{
+  "id": "orbit",
+  "ru": [
+    {
+      "speaker": "main",
+      "text": "Представь, первого января тебя будят на каждый рассвет. Сколько раз ты проснёшься? На космической станции — до шестнадцати! Она облетает Землю примерно за девяносто минут. Выходит из тени Земли — и в иллюминаторе снова утро."
+    },
+    {
+      "speaker": "second",
+      "text": "С добрым утром!"
+    },
+    {
+      "speaker": "main",
+      "text": "Я же только что завтракал…"
+    }
+  ],
+  "en": [
+    {
+      "speaker": "main",
+      "text": "Imagine getting woken up for every sunrise on January first. How many times would that be? On the space station, up to sixteen! It circles Earth in about ninety minutes. Every time it comes out of Earth’s shadow, there’s another sunrise."
+    },
+    {
+      "speaker": "second",
+      "text": "Morning, sunshine!"
+    },
+    {
+      "speaker": "main",
+      "text": "I just had breakfast."
+    }
+  ]
+}
