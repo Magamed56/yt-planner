@@ -1,0 +1,125 @@
+# short-publish: готовые Shorts → YouTube отложенной публикацией (private + publishAt), список
+# запланированного и перенос времени выхода. Что делать — в short-publish/job.json (действия whoami,
+# list, upload, move, fill), как — в short-publish/run.mjs.
+#
+# Запускается сам при пуше в ветку claude/short-voice с изменениями в short-publish/. Каждый такой
+# пуш выполняет ТЕКУЩИЙ job.json заново: от повторной загрузки защищают отметки в ветке
+# claude/short-publish-out (state.json), проверка названия на канале и job.notAfter.
+# Отчёт — в ветке claude/short-publish-out: report.md, report.json, reports/<id задания>.json.
+# Ключи YouTube — секреты репозитория YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (канал
+# «Суть за минуту»). YT_REFRESH_TOKEN_EN — на будущее: пока такого секрета нет, он приходит пустым.
+name: "short-publish: YouTube"
+
+on:
+  push:
+    branches: ["claude/short-voice"]
+    paths: ["short-publish/**", ".github/workflows/short-publish.yml"]
+
+permissions:
+  contents: write # пуш отчёта в claude/short-publish-out
+
+# Два запуска никогда не идут вместе: второй ждёт первого и видит его отметки о загрузках.
+concurrency:
+  group: short-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Задание short-publish/job.json
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      NO_COLOR: "1"
+    steps:
+      - name: Код репозитория
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Есть ли задание
+        id: job
+        run: |
+          if [ -f short-publish/job.json ] && [ -f short-publish/run.mjs ]; then
+            echo "found=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "Нет short-publish/job.json или run.mjs — делать нечего."
+          fi
+
+      # Отметки о прошлых загрузках. Ветки ещё нет — начинаем с пустой папки; ветка есть, но не
+      # читается — стоп: без отметок можно загрузить ролик второй раз.
+      - name: Прошлые отчёты и отметки — из ветки claude/short-publish-out
+        id: restore
+        if: steps.job.outputs.found == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          rm -rf short-publish/out
+          mkdir -p short-publish/out
+          rc=0
+          git ls-remote --exit-code --heads "$url" claude/short-publish-out > /dev/null 2>&1 || rc=$?
+          if [ "$rc" = 0 ]; then
+            git fetch -q --depth 1 "$url" claude/short-publish-out
+            git archive FETCH_HEAD | tar -x -C short-publish/out
+            ls short-publish/out
+          elif [ "$rc" = 2 ]; then
+            echo "Ветки с отчётами ещё нет — начинаем с пустой папки."
+          else
+            echo "::error::Не удалось прочитать ветку claude/short-publish-out (код $rc) — без отметок о прошлых загрузках не продолжаем."
+            exit 1
+          fi
+
+      - name: Node.js 22
+        if: steps.job.outputs.found == '1'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video-studio/package-lock.json
+
+      - name: Зависимости video-studio (npm ci)
+        if: steps.job.outputs.found == '1'
+        working-directory: video-studio
+        run: npm ci --no-audit --no-fund
+
+      # Токен записи в репозиторий этому шагу не передаётся — только ключи YouTube.
+      - name: Выполнить задание
+        id: run
+        if: steps.job.outputs.found == '1'
+        working-directory: video-studio
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+        run: npx tsx ../short-publish/run.mjs
+
+      - name: Отчёт — в сводку запуска
+        if: always() && steps.restore.outcome == 'success'
+        run: |
+          if [ -f short-publish/out/report.md ]; then cat short-publish/out/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      # Только если отметки удалось прочитать: иначе пуш затёр бы их пустой папкой.
+      - name: Отчёт — в ветку claude/short-publish-out
+        if: always() && steps.restore.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -d short-publish/out ] || exit 0
+          [ -n "$(ls -A short-publish/out)" ] || exit 0
+          cd short-publish/out
+          git init -q -b out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "short-publish: отчёт (запуск $GITHUB_RUN_NUMBER)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" out:refs/heads/claude/short-publish-out
+
+      - uses: actions/upload-artifact@v7
+        if: always() && steps.restore.outcome == 'success'
+        with:
+          name: short-publish
+          path: |
+            short-publish/out
+            !short-publish/out/.git
+          retention-days: 7
