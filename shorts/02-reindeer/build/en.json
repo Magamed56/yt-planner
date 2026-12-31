@@ -1,0 +1,58 @@
+{
+ "file": "reindeer-en.mp4",
+ "narrator": "audio/voice/reindeer-en-main.wav",
+ "narrator_sha1": "8adbc970edb594107b94d6a8644670bbed9c9071",
+ "puck": "audio/voice/reindeer-en-second.wav",
+ "cuts": [
+  [3.47, 4.09],
+  [4.955, 5.065],
+  [6.21, 6.58],
+  [6.79, 7.09],
+  [9.635, 9.815]
+ ],
+ "a_end": 15.68,
+ "split": 18.92,
+ "speech_end": 21.0,
+ "puck_from": 0.03,
+ "puck_len": 1.07,
+ "puck_gap": 0.22,
+ "b_gap": 0.45,
+ "tail": 0.85,
+ "segments": [
+  {"img": "frames/01-eye-summer.png", "until": {"cap": 1, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
+  {"img": "frames/02-eye-winter.png", "until": {"cap": 3, "d": -0.05}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
+  {"img": "frames/02-eye-winter.png", "until": {"cap": 5, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
+  {"img": "frames/02-eye-winter.png", "until": {"at": "puck", "d": -0.1}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
+  {"img": "frames/03-meet.png", "until": {"at": "b", "d": -0.1}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
+  {"img": "frames/04-night-mode.png", "until": "end", "zoom": [1.06, 1.0], "focus": [0.5, 0.45]}
+ ],
+ "overlays": [],
+ "sfx": [],
+ "style": {"font": "Inter ExtraBold", "size": 88, "outline": 5, "shadow": 2, "top": 166, "title_size": 98, "title_top": 112},
+ "title": {"text": "In summer, a reindeer’s\\Neyes reflect gold", "until": {"src": 4.2, "d": -0.15}},
+ "first_line": {"from": {"src": 0.11}, "to": {"src": 3.23}, "text": "In summer, a reindeer’s eyes reflect gold."},
+ "captions": [
+  [{"src": 4.2, "d": -0.05}, "In *winter*"],
+  [{"src": 5.21, "d": -0.05}, "they reflect *blue!*"],
+  [{"src": 7.14, "d": -0.05}, "A *layer*"],
+  [{"src": 7.44, "d": 0.03}, "behind the *retina*"],
+  [{"src": 8.16, "d": 0.03}, "bounces *light* back"],
+  [{"src": 9.19, "d": -0.05}, "through it"],
+  [{"src": 9.96, "d": -0.05}, "In winter, that *layer*"],
+  [{"src": 11.04, "d": 0.03}, "changes *structure*"],
+  [{"src": 12.08, "d": -0.05}, "helping the *eye*"],
+  [{"src": 12.72, "d": 0.03}, "pick up"],
+  [{"src": 13.45, "d": -0.05}, "the *faint* light"],
+  [{"src": 14.4, "d": 0.03}, "of Arctic *twilight*", {"end": {"src": 15.68, "d": 0.12}}],
+  [{"at": "puck", "d": -0.02}, "Got a", {"tag": "{\\frz4}", "size": 104}],
+  [{"at": "puck", "d": 0.26}, "*night* mode too?", {"tag": "{\\frz4}", "size": 104, "end": {"at": "puck_end", "d": 0.35}}],
+  [{"src": 18.98, "d": -0.05}, "Yeah", {"end": {"src": 19.29, "d": 0.2}}],
+  [{"src": 19.83, "d": -0.05}, "I *close* my eyes", {"end": {"src": 21.0, "d": 0.45}}]
+ ],
+ "_notes": [
+  "рассказчик: в 3.35–3.43 с звук без слов (-36 дБ — вдох или щелчок), речью не считается",
+  "подпись 13 «Got a» видна всего 0.28 с — поправь время или объедини с соседней",
+  "Сцена 2 · 4–9 с · видимый опыт: своей картинки нет (сравнение — собирается в монтаже из 01 и 02) — пока держится предыдущая",
+  "Сцена 3 · 9–16 с · объяснение: своей картинки нет (схема глаза — рисуется в монтаже) — пока держится предыдущая"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "file": "orbit-en.mp4",
+ "narrator": "audio/voice/orbit-en-main.wav",
+ "narrator_sha1": "5eb1a36d70d72f510fefdcfab3c3b0e367cfe439",
+ "puck": "audio/voice/orbit-en-second.wav",
+ "cuts": [
+  [3.81, 4.2],
+  [5.51, 6.01],
+  [9.18, 9.52],
+  [12.25, 12.66]
+ ],
+ "a_end": 15.65,
+ "split": 16.78,
+ "speech_end": 17.74,
+ "puck_from": 0.0,
+ "puck_len": 1.29,
+ "puck_gap": 0.22,
+ "b_gap": 0.45,
+ "tail": 0.85,
+ "segments": [
+  {"img": "frames/01-wake.png", "until": {"cap": 1, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
+  {"img": "frames/02-dark.png", "until": {"cap": 4, "d": -0.05}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
+  {"img": "frames/01-wake.png", "until": {"cap": 5, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
+  {"img": "frames/01-wake.png", "until": {"at": "puck", "d": -0.1}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
+  {"img": "frames/03-breakfast.png", "until": "end", "zoom": [1.0, 1.06], "focus": [0.5, 0.45]}
+ ],
+ "overlays": [],
+ "sfx": [],
+ "style": {"font": "Inter ExtraBold", "size": 88, "outline": 5, "shadow": 2, "top": 166, "title_size": 98, "title_top": 112},
+ "title": {"text": "Imagine getting woken up for\\Nevery sunrise on January first", "until": {"src": 4.37, "d": -0.15}},
+ "first_line": {"from": {"src": 0.08}, "to": {"src": 3.61}, "text": "Imagine getting woken up for every sunrise on January first."},
+ "captions": [
+  [{"src": 4.37, "d": -0.05}, "How many *times*"],
+  [{"src": 4.88, "d": 0.03}, "would that be?"],
+  [{"src": 6.17, "d": -0.05}, "On the space *station*"],
+  [{"src": 7.26, "d": -0.05}, "up to *sixteen!*"],
+  [{"src": 9.66, "d": -0.05}, "It circles *Earth*"],
+  [{"src": 10.48, "d": 0.03}, "in about *ninety* minutes"],
+  [{"src": 12.72, "d": -0.05}, "Every time"],
+  [{"src": 13.04, "d": 0.03}, "it comes out"],
+  [{"src": 13.44, "d": 0.03}, "of Earth’s *shadow*"],
+  [{"src": 14.5, "d": -0.05}, "there’s another *sunrise*", {"end": {"src": 15.65, "d": 0.12}}],
+  [{"at": "puck", "d": -0.02}, "Morning, *sunshine!*", {"tag": "{\\frz4}", "size": 104, "end": {"at": "puck_end", "d": 0.35}}],
+  [{"src": 16.84, "d": -0.05}, "I just had *breakfast*", {"end": {"src": 17.74, "d": 0.45}}]
+ ],
+ "_notes": [
+  "рассказчик, сверка с текстом: в тексте «first» — распознано «1st»",
+  "рассказчик, сверка с текстом: в тексте «sixteen» — распознано «16»",
+  "рассказчик, сверка с текстом: в тексте «ninety» — распознано «90»",
+  "заголовок длинный: в две строки кегль выйдет 65 вместо 98 — можно сократить его руками (title.text), как в «Мандарине»",
+  "Сцена 2 · 4–9 с · видимый опыт: кроме картинок в плане есть монтаж — 02-dark.png → наплыв обратно на 01-wake.png",
+  "Сцена 3 · 9–16 с · объяснение: своей картинки нет (схема орбиты — рисуется в монтаже) — пока держится предыдущая"
+ ]
+}
