@@ -1,4 +1,4 @@
-# Озвучка коротких роликов голосом канала (Gemini TTS, Charon): тексты — short-voice/texts.json.
+# Озвучка коротких роликов через Gemini TTS (голоса и стиль — в short-voice/tts.mjs): тексты — short-voice/texts.json.
 # Запускается сам при пуше текстов в ветку claude/short-voice. Ничего не публикует.
 # Готовые WAV — в ветке claude/short-voice-out (один коммит, перезаписывается: история не растёт)
 # и в артефакте запуска.

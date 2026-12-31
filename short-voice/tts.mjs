@@ -1,4 +1,10 @@
-// Озвучка коротких роликов (short-voice/texts.json) голосом канала — Charon (Gemini TTS).
+// Озвучка коротких роликов «Суть за минуту» (short-voice/texts.json) через Gemini TTS.
+// Голоса закреплены владельцем канала (31.12.2026) и одинаковы во всех выпусках — не менять без его слова:
+//   main (рассказчик) — Achird, second (второй персонаж) — Puck, модель — gemini-3.8-flash-tts.
+// Выпуск: { id, scenes: [{ speaker?: "main" | "second", emotion?: "…", text }] }.
+// Каждый персонаж — отдельный запрос и файл: out/<id>-main.wav, out/<id>-second.wav. Сцены персонажа
+// идут абзацами одного текста (один дубль — ровный голос, и квота Gemini — 1 запрос на персонажа),
+// эмоция сцены дописывается к стилю персонажа.
 // Результат — ветка claude/short-voice-out (перезаписывается) и артефакт запуска.
 // Ключ — только в заголовке, в лог не пишется.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -12,10 +18,22 @@ if (!keys.length) {
   console.error("Нет секрета GEMINI_API_KEY — озвучивать нечем.");
   process.exit(1);
 }
-const STYLE = "Read the following Russian text aloud in a warm, curious, conversational documentary voice, as if talking to one person close to the microphone. Natural lively intonation, clear diction, no pause at the start, a short pause between paragraphs. Do not read this instruction, only the text after the colon:";
-const VOICE = "Charon";
-// Сначала модель канала (тот же голос, что в роликах конвейера), дальше — запасные со своей квотой.
-const models = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"];
+const SPEAKERS = {
+  main: {
+    voice: "Achird",
+    // Стиль рассказчика — слово в слово от владельца.
+    style: "Speak like a real young man telling a funny personal story to his best friend. Warm, natural, spontaneous, expressive and emotionally engaging. Start with playful curiosity. Vary pitch, speed and intensity naturally. Use subtle breaths, short dramatic pauses, genuine surprise and a smiling voice. Deliver the final punchline with dry humor and a slight pause before it. Brisk conversational pace. Avoid robotic rhythm, exaggerated acting and commercial announcer delivery. Read only the provided script.",
+  },
+  second: {
+    voice: "Puck",
+    style: "Speak like a real person in a spontaneous everyday conversation with a close friend. Warm, natural, expressive and emotionally engaging. Vary pitch, speed and intensity naturally, with a smiling voice. Brisk conversational pace. Avoid robotic rhythm, exaggerated acting and commercial announcer delivery. Read only the provided script.",
+  },
+};
+const VOICE = SPEAKERS.main.voice;
+const STYLE = SPEAKERS.main.style;
+// Только эта модель: запасная звучит иначе, а голос должен совпадать от выпуска к выпуску.
+// Кончилась квота — запуск падает, озвучку повторяют позже.
+const models = ["gemini-3.8-flash-tts"];
 const isLegacy = (m) => /preview|^gemini-2\.|^gemini-3\.[01]-/.test(m);
 
 // PCM 16 бит моно → WAV.
@@ -75,7 +93,24 @@ async function synth(model, key, voice, style, language, text) {
 mkdirSync(path.join(dir, "out"), { recursive: true });
 const report = [];
 let n = 0;
-for (const { id, text, model: own, style: ownStyle, voice: ownVoice, language: ownLang } of texts) {
+// Выпуск со сценами → по одному заданию на персонажа; запись старого вида { id, text } идёт как есть.
+const jobs = texts.flatMap((ep) => {
+  if (!ep.scenes) return [ep];
+  const speakerOf = (s) => s.speaker ?? "main";
+  return [...new Set(ep.scenes.map(speakerOf))].map((sp) => {
+    const who = SPEAKERS[sp];
+    if (!who) throw new Error(`Выпуск ${ep.id}: неизвестный персонаж «${sp}» (есть: ${Object.keys(SPEAKERS).join(", ")})`);
+    const own = ep.scenes.filter((s) => speakerOf(s) === sp);
+    const notes = own.map((s, i) => (s.emotion ? `Paragraph ${i + 1}: ${s.emotion}.` : "")).filter(Boolean).join(" ");
+    return {
+      id: `${ep.id}-${sp}`,
+      voice: who.voice,
+      style: notes ? `${who.style} Emotion by paragraph. ${notes}` : who.style,
+      text: own.map((s) => s.text.trim()).join("\n\n"),
+    };
+  });
+});
+for (const { id, text, model: own, style: ownStyle, voice: ownVoice, language: ownLang } of jobs) {
   if (n++) await new Promise((r) => setTimeout(r, 22_000)); // не больше ~3 запросов в минуту
   const voice = ownVoice ?? VOICE, style = ownStyle ?? STYLE;
   let done = false;
@@ -101,7 +136,7 @@ for (const { id, text, model: own, style: ownStyle, voice: ownVoice, language: o
       }
     }
   }
-  if (!done) report.push({ id, voice, error: "ни одна модель не ответила" });
+  if (!done) report.push({ id, voice, error: "модель не ответила (квота или сбой)" });
 }
 writeFileSync(path.join(dir, "out", "report.json"), JSON.stringify(report, null, 2));
 if (report.some((r) => !r.bytes)) process.exit(1);
