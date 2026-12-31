@@ -77,5 +77,245 @@
         "text": "And that’s why all I ever get is the peel."
       }
     ]
+  },
+  {
+    "id": "orbit-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Представь, первого января тебя будят на каждый рассвет. Сколько раз ты проснёшься? На космической станции — до шестнадцати! Она облетает Землю примерно за девяносто минут. Выходит из тени Земли — и в иллюминаторе снова утро."
+      },
+      {
+        "speaker": "second",
+        "text": "С добрым утром!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Я же только что завтракал…"
+      }
+    ]
+  },
+  {
+    "id": "orbit-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Imagine getting woken up for every sunrise on January first. How many times would that be? On the space station, up to sixteen! It circles Earth in about ninety minutes. Every time it comes out of Earth’s shadow, there’s another sunrise."
+      },
+      {
+        "speaker": "second",
+        "text": "Morning, sunshine!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "I just had breakfast."
+      }
+    ]
+  },
+  {
+    "id": "grapes-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "У меня двенадцать виноградин. До полуночи я съел одну. И тут узнал, зачем их было ровно двенадцать! В Испании на Новый год под каждый удар часов съедают по виноградине. По традиции это приносит удачу на весь год."
+      },
+      {
+        "speaker": "second",
+        "text": "А двенадцатая где?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Кажется, декабрь я уже съел."
+      }
+    ]
+  },
+  {
+    "id": "grapes-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I had twelve grapes. I ate one before midnight. Then I found out why I needed all twelve! In Spain, people traditionally eat one grape for each stroke of midnight on New Year’s Eve. It’s supposed to bring good luck for the year."
+      },
+      {
+        "speaker": "second",
+        "text": "Where’s number twelve?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "I think I ate December."
+      }
+    ]
+  },
+  {
+    "id": "timeball-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Что общего у новогоднего шара в Нью-Йорке и морских капитанов? Раньше в портах устанавливали специальные шары. В определённый час шар опускался, и моряки сверяли по нему корабельные часы. На Таймс-сквер таким сигналом отмечают начало года."
+      },
+      {
+        "speaker": "second",
+        "text": "Ты часы сверил?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Ага. А год на них всё ещё прошлый."
+      }
+    ]
+  },
+  {
+    "id": "timeball-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "What does New York’s New Year’s Eve ball have to do with ship captains? Ports used to have time balls. A ball dropped at a set hour so sailors could check their clocks. In Times Square, that signal marks the new year."
+      },
+      {
+        "speaker": "second",
+        "text": "Did you set your watch?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Yep. Still says last year."
+      }
+    ]
+  },
+  {
+    "id": "santa-code-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Я думал, на конверте просто написали «Хо-хо-хо». А это настоящий канадский почтовый индекс для писем Санте! Смотри внимательно. После каждой английской буквы эйч стоит ноль. На вид — смех Санты, а для почты — адрес."
+      },
+      {
+        "speaker": "second",
+        "text": "А ты что написал?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Ха-ха-ха. Вот почему он не ответил."
+      }
+    ]
+  },
+  {
+    "id": "santa-code-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I thought someone wrote “Ho, ho, ho” on this envelope. Turns out it’s Santa’s real Canadian postal code! Look closely. Every H is followed by a zero. It looks like Santa’s laugh, but it’s part of a mailing address."
+      },
+      {
+        "speaker": "second",
+        "text": "What did you write?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Ha ha ha. That explains a lot."
+      }
+    ]
+  },
+  {
+    "id": "reindeer-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Летом отсвет в глазах северного оленя золотистый. А зимой — синий! За сетчаткой есть слой, который отражает свет обратно. Зимой его структура меняется. Так глазам легче уловить слабый свет полярных сумерек."
+      },
+      {
+        "speaker": "second",
+        "text": "А у тебя есть ночной режим?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Да. Я закрываю глаза."
+      }
+    ]
+  },
+  {
+    "id": "reindeer-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "In summer, a reindeer’s eyes reflect gold. In winter, they reflect blue! A layer behind the retina bounces light back through it. In winter, that layer changes structure, helping the eye pick up the faint light of Arctic twilight."
+      },
+      {
+        "speaker": "second",
+        "text": "Got a night mode too?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, dry humor",
+        "text": "Yeah. I close my eyes."
+      }
+    ]
   }
 ]
