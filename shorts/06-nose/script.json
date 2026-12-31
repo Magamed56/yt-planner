@@ -1,0 +1,31 @@
+{
+ "id": "nose",
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "На морозе у меня всегда течёт из носа. Я думал — простуда. А это нос работает как обогреватель! Он греет и увлажняет ледяной воздух — и вырабатывает больше влаги. А на выдохе тёплый пар оседает в холодном носу каплями. Как на зимнем окне."
+  },
+  {
+   "speaker": "second",
+   "text": "Платок дать?"
+  },
+  {
+   "speaker": "main",
+   "text": "Не надо. Это не сопли. Это конденсат."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "My nose always runs in the cold. I thought I was getting sick. Turns out my nose is working as a heater! It warms and moistens the freezing air — so it makes extra fluid. And when I breathe out, the warm vapor condenses inside my cold nose. Like on a winter window."
+  },
+  {
+   "speaker": "second",
+   "text": "Need a tissue?"
+  },
+  {
+   "speaker": "main",
+   "text": "No. It’s not snot. It’s condensation."
+  }
+ ]
+}

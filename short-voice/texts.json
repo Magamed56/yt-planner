@@ -269,5 +269,53 @@
         "text": "Yeah. I close my eyes."
       }
     ]
+  },
+  {
+    "id": "nose-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "На морозе у меня всегда течёт из носа. Я думал — простуда. А это нос работает как обогреватель! Он греет и увлажняет ледяной воздух — и вырабатывает больше влаги. А на выдохе тёплый пар оседает в холодном носу каплями. Как на зимнем окне."
+      },
+      {
+        "speaker": "second",
+        "text": "Платок дать?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Не надо. Это не сопли. Это конденсат."
+      }
+    ]
+  },
+  {
+    "id": "nose-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "My nose always runs in the cold. I thought I was getting sick. Turns out my nose is working as a heater! It warms and moistens the freezing air — so it makes extra fluid. And when I breathe out, the warm vapor condenses inside my cold nose. Like on a winter window."
+      },
+      {
+        "speaker": "second",
+        "text": "Need a tissue?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "No. It’s not snot. It’s condensation."
+      }
+    ]
   }
 ]
