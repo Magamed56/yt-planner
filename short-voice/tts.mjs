@@ -5,6 +5,7 @@
 // Каждый персонаж — отдельный запрос и файл: out/<id>-main.wav, out/<id>-second.wav. Сцены персонажа
 // идут абзацами одного текста (один дубль — ровный голос, и квота Gemini — 1 запрос на персонажа),
 // эмоция сцены дописывается к стилю персонажа.
+// Выпуск может задать свой стиль персонажа: styles: { main: "…", second: "…" } — голос при этом тот же.
 // Результат — ветка claude/short-voice-out (перезаписывается) и артефакт запуска.
 // Ключ — только в заголовке, в лог не пишется.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -102,10 +103,14 @@ const jobs = texts.flatMap((ep) => {
     if (!who) throw new Error(`Выпуск ${ep.id}: неизвестный персонаж «${sp}» (есть: ${Object.keys(SPEAKERS).join(", ")})`);
     const own = ep.scenes.filter((s) => speakerOf(s) === sp);
     const notes = own.map((s, i) => (s.emotion ? `Paragraph ${i + 1}: ${s.emotion}.` : "")).filter(Boolean).join(" ");
+    const base = ep.styles?.[sp] ?? who.style;
+    // Указания режиссёра вслух не читаются: это напоминание добавляется к любому стилю, где его нет.
+    const only = "Read only the provided script.";
+    const style = [base, notes && `Emotion by paragraph. ${notes}`, !base.includes(only) && only].filter(Boolean).join(" ");
     return {
       id: `${ep.id}-${sp}`,
       voice: who.voice,
-      style: notes ? `${who.style} Emotion by paragraph. ${notes}` : who.style,
+      style,
       text: own.map((s) => s.text.trim()).join("\n\n"),
     };
   });

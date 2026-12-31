@@ -1,21 +1,40 @@
 [
   {
     "id": "mandarin",
+    "styles": {
+      "main": "Speak naturally like a young man telling a funny personal story to his best friend. Warm, expressive, spontaneous, emotionally believable. Playful curiosity, conspiratorial whisper, genuine surprise, subtle breathing and dry humor. Natural changes in pitch and rhythm. No robotic delivery, no advertising voice, no overacting.",
+      "second": "A cheerful young male voice suddenly calling out from another room after smelling something delicious. Excited, spontaneous, slightly demanding, genuinely funny. Short energetic delivery."
+    },
     "scenes": [
       {
         "speaker": "main",
-        "emotion": "playful curiosity, hushed and conspiratorial, like sneaking around while everyone sleeps; the last word almost whispered",
-        "text": "Первое января. Все спят. Я чищу последний мандарин. Беззвучно."
+        "emotion": "intrigued, speaking directly to the viewer",
+        "text": "Ты замечал, что невозможно тайком почистить мандарин?"
       },
       {
         "speaker": "main",
-        "emotion": "genuine surprise and growing alarm as he realizes the smell is giving him away",
-        "text": "Но в кожуре есть кармашки с душистым маслом. Один сгиб — и запах на всю квартиру."
+        "emotion": "conspiratorial; the last word almost whispered",
+        "text": "Первое января. Все спят. Я чищу мандарин. Беззвучно."
       },
       {
         "speaker": "main",
-        "emotion": "a slight pause, then dry deadpan resignation",
-        "text": "Мне досталась кожура."
+        "emotion": "sincere curiosity",
+        "text": "Но в его кожуре спрятаны крошечные кармашки с эфирным маслом."
+      },
+      {
+        "speaker": "main",
+        "emotion": "growing surprise",
+        "text": "Стоит согнуть кожуру — они лопаются, и аромат разлетается по всей комнате."
+      },
+      {
+        "speaker": "second",
+        "emotion": "sudden, loud and joyful, as if shouting from the next room",
+        "text": "А мне?!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "a short sigh, then tired, with self-irony",
+        "text": "Вот поэтому мне всегда достаётся кожура…"
       }
     ]
   }
