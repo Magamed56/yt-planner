@@ -1,0 +1,27 @@
+{
+  "jobId": "2027-01-01-look",
+  "dryRun": false,
+  "startedAt": "2026-12-31T21:45:36.213Z",
+  "finishedAt": "2026-12-31T21:45:36.215Z",
+  "ok": false,
+  "error": "не заданы секреты: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (Settings → Secrets and variables → Actions; в workflow они передаются в env шага)",
+  "run": "https://github.com/Magamed56/yt-planner/actions/runs/53043271601",
+  "commit": "0425463b5cc6fa5071650256a175f93a989a705f",
+  "actions": [
+    "whoami",
+    "list"
+  ],
+  "secretsPresent": {
+    "YT_CLIENT_ID": false,
+    "YT_CLIENT_SECRET": false,
+    "YT_REFRESH_TOKEN": false,
+    "YT_REFRESH_TOKEN_EN": false
+  },
+  "tokenEnv": "YT_REFRESH_TOKEN",
+  "channel": null,
+  "list": null,
+  "uploads": [],
+  "moves": [],
+  "fills": [],
+  "warnings": []
+}
