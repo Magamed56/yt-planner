@@ -33,7 +33,7 @@ Action: the hero hangs upright in a grey sleeping bag strapped to the wall, zipp
 
 His mouth is closed — an off-screen voice does the talking. One clear action in the frame. Every hand the action needs is fully visible, wrists are connected to the sleeves, objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%. The window is right of centre but fully inside the frame, away from the right edge. The face, the paper tree and the window all sit in the middle zone.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%. The window is right of centre but fully inside the frame, away from the right edge. The face, the paper tree and the window all sit in the middle zone.
 
 This is the first frame of the episode. The next two frames will be edits of it with the camera locked, so keep the composition simple and stable.
 
@@ -60,7 +60,7 @@ Lock the camera: the same framing, wall, sleeping bag, paper Christmas tree on i
 
 His mouth is closed — an off-screen voice does the talking. One clear action in the frame. Every hand the action needs is fully visible, wrists are connected to the sleeves, objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%.
 
 Before generating, check the hands, the reflections, the light, the background and the continuity of objects. Do not use paid generation.
 ```
@@ -91,7 +91,7 @@ Lock the camera: the same framing, wall, sleeping bag, paper Christmas tree and 
 
 His mouth is closed — an off-screen voice does the talking. One clear action in the frame. Every hand the action needs is fully visible, wrists are connected to the sleeves, objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%. The pouch floats in the middle zone, not near the edges.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%. The pouch floats in the middle zone, not near the edges.
 
 Before generating, check the hands, the reflections, the light, the background and the continuity of objects. Do not use paid generation.
 ```

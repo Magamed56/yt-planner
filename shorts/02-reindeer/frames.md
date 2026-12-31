@@ -35,7 +35,7 @@ Action: an extreme macro of one eye of one real Arctic reindeer; the animal look
 
 One clear action in the frame. Objects are not occluded. No text, letters, digits, captions or logos anywhere in the image. Only one animal; no antlers, harness or bells in this frame.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%.
 
 This is the first frame of the episode. The next frame will be an edit of it with the camera locked.
 
@@ -62,7 +62,7 @@ Lock the camera: the same eye, the same angle, framing and size; the pupil keeps
 
 One clear action in the frame. Objects are not occluded. No text, letters, digits, captions or logos anywhere in the image. Only one animal; no antlers, harness or bells in this frame.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%.
 
 Before generating, check the hands, the reflections, the light, the background and the continuity of objects. Do not use paid generation.
 ```
@@ -99,7 +99,7 @@ Action: the hero stands next to one real Arctic reindeer, a medium shot from the
 
 His mouth is closed — an off-screen voice does the talking. One clear action in the frame. Every hand the action needs is fully visible, wrists are connected to the sleeves, objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%. The antlers stay below the top 18% of the frame; the reindeer does not touch the right edge.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%. The antlers stay below the top 28% of the frame; the reindeer does not touch the right edge.
 
 The next frame will be an edit of this one with the camera locked.
 
@@ -126,7 +126,7 @@ Lock the camera: the same framing, background, light, jacket, collar and bell. C
 
 His mouth is closed — an off-screen voice does the talking. One clear action in the frame. Every hand the action needs is fully visible, wrists are connected to the sleeves, objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%. The antlers stay below the top 18% of the frame.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%. The antlers stay below the top 28% of the frame.
 
 Before generating, check the hands, the reflections, the light, the background and the continuity of objects. Do not use paid generation.
 ```

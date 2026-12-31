@@ -35,7 +35,7 @@ Action: a plain white rectangular ceramic plate, in portrait orientation, lies i
 
 One clear action in the frame. Objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%.
 
 This is the first frame of the episode.
 
@@ -68,7 +68,7 @@ Action: a medium shot from the front, across the kitchen table (only a strip of 
 
 His mouth is closed — an off-screen voice does the talking. One clear action in the frame. Every hand the action needs is fully visible, wrists are connected to the sleeves, objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%.
 
 The final frame will be an edit of this one with the camera locked.
 
@@ -95,7 +95,7 @@ Action: a close low-angle view of the clock turret. The round clock face is the 
 
 One clear action in the frame. Objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%.
 
 Before generating, check the hands, the reflections, the light, the background and the continuity of objects. Do not use paid generation.
 ```
@@ -126,7 +126,7 @@ Lock the camera: the same framing, kitchen, table and light. Change only the act
 
 His mouth is closed — an off-screen voice does the talking. One clear action in the frame. Every hand the action needs is fully visible, wrists are connected to the sleeves, objects are not occluded. No text, letters, digits, captions or logos anywhere in the image.
 
-Leave room for captions: nothing important in the top 18% of the frame or in the bottom 20% (calm background only), and keep the right edge free — nothing important in the rightmost 15%.
+Leave room for captions: the top 28% of the frame is calm, plain, softly blurred background only — no head, hands, objects or bright light sources rise into it; nothing important in the bottom 22%; and keep the right edge free — nothing important in the rightmost 15%.
 
 Before generating, check the hands, the reflections, the light, the background and the continuity of objects. Do not use paid generation.
 ```
