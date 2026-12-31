@@ -1,7 +1,20 @@
 [
   {
-    "id": "mandarin",
-    "style": "Read the following Russian text aloud as a male narrator with light irony. Start quietly and intimately, like someone sneaking around while everyone is asleep. Clear diction, natural lively intonation, no pause at the start. Make a short pause between paragraphs and a longer comedic pause before the last sentence, then say the last sentence deadpan. Do not read this instruction, only the text after the colon:",
+    "id": "mandarin-charon",
+    "voice": "Charon",
+    "style": "You are a voice actor performing a short comedic first-person monologue in Russian: a sleepy guy sneaking into the kitchen on the morning of January 1st. Sound like a real person telling a friend a story, not like an announcer: uneven natural rhythm, a smile in the voice, real emotion. First paragraph: hushed, conspiratorial half-whisper, slow and smug, savoring the words; the word 'Беззвучно' almost whispered. Second paragraph: the tone turns into a worried realization and speeds up, ending in rueful panic. Then a long pause. Last sentence: flat, defeated, deadpan, with a tiny sigh. No pause at the very start. Do not read this instruction, only the text after the colon:",
+    "text": "Первое января. Все спят. Я чищу последний мандарин. Беззвучно.\n\nНо в кожуре есть кармашки с душистым маслом. Один сгиб — и запах на всю квартиру.\n\nМне досталась кожура."
+  },
+  {
+    "id": "mandarin-puck",
+    "voice": "Puck",
+    "style": "You are a voice actor performing a short comedic first-person monologue in Russian: a sleepy guy sneaking into the kitchen on the morning of January 1st. Sound like a real person telling a friend a story, not like an announcer: uneven natural rhythm, a smile in the voice, real emotion. First paragraph: hushed, conspiratorial half-whisper, slow and smug, savoring the words; the word 'Беззвучно' almost whispered. Second paragraph: the tone turns into a worried realization and speeds up, ending in rueful panic. Then a long pause. Last sentence: flat, defeated, deadpan, with a tiny sigh. No pause at the very start. Do not read this instruction, only the text after the colon:",
+    "text": "Первое января. Все спят. Я чищу последний мандарин. Беззвучно.\n\nНо в кожуре есть кармашки с душистым маслом. Один сгиб — и запах на всю квартиру.\n\nМне досталась кожура."
+  },
+  {
+    "id": "mandarin-fenrir",
+    "voice": "Fenrir",
+    "style": "You are a voice actor performing a short comedic first-person monologue in Russian: a sleepy guy sneaking into the kitchen on the morning of January 1st. Sound like a real person telling a friend a story, not like an announcer: uneven natural rhythm, a smile in the voice, real emotion. First paragraph: hushed, conspiratorial half-whisper, slow and smug, savoring the words; the word 'Беззвучно' almost whispered. Second paragraph: the tone turns into a worried realization and speeds up, ending in rueful panic. Then a long pause. Last sentence: flat, defeated, deadpan, with a tiny sigh. No pause at the very start. Do not read this instruction, only the text after the colon:",
     "text": "Первое января. Все спят. Я чищу последний мандарин. Беззвучно.\n\nНо в кожуре есть кармашки с душистым маслом. Один сгиб — и запах на всю квартиру.\n\nМне досталась кожура."
   }
 ]
