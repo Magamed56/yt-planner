@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter ExtraBold,88,&H00FFFFFF,&H00FFFFFF,&H00141210,&H96000000,0,0,0,0,100,100,0,0,1,5,2,8,60,60,166,1
+Style: Title,Inter ExtraBold,98,&H00FFFFFF,&H00FFFFFF,&H00141210,&H96000000,0,0,0,0,100,100,0,0,1,6,2,8,50,50,112,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.54,Title,,0,0,0,,{\fs90}{\c&H00FFFFFF&}Ever tried peeling\Na tangerine {\c&H003BD9FF&}in secret?
+Dialogue: 0,0:00:02.63,0:00:03.86,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs81}{\c&H00FFFFFF&}It’s {\c&H003BD9FF&}New Year’s{\c&H00FFFFFF&} morning
+Dialogue: 0,0:00:03.86,0:00:04.94,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Everyone’s {\c&H003BD9FF&}asleep
+Dialogue: 0,0:00:05.00,0:00:05.89,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}I peel one
+Dialogue: 0,0:00:06.39,0:00:07.21,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Without making
+Dialogue: 0,0:00:07.21,0:00:07.85,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}a {\c&H003BD9FF&}sound…
+Dialogue: 0,0:00:07.95,0:00:09.63,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}The peel is packed
+Dialogue: 0,0:00:09.63,0:00:10.59,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}with tiny {\c&H003BD9FF&}pockets
+Dialogue: 0,0:00:10.59,0:00:11.79,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}of {\c&H003BD9FF&}fragrant oil
+Dialogue: 0,0:00:11.82,0:00:12.56,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Bend it
+Dialogue: 0,0:00:12.56,0:00:13.55,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}and they {\c&H003BD9FF&}burst
+Dialogue: 0,0:00:13.63,0:00:14.71,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Now the whole room
+Dialogue: 0,0:00:14.71,0:00:15.98,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}smells like\N{\c&H003BD9FF&}tangerines
+Dialogue: 0,0:00:16.08,0:00:16.80,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs112}{\frz4}{\c&H003BD9FF&}Hey!
+Dialogue: 0,0:00:16.80,0:00:18.34,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs104}{\frz4}{\c&H003BD9FF&}What about me?!
+Dialogue: 0,0:00:19.73,0:00:20.18,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}And that’s why
+Dialogue: 0,0:00:20.18,0:00:20.73,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}all I ever get
+Dialogue: 0,0:00:20.73,0:00:21.63,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}is {\c&H003BD9FF&}the peel…

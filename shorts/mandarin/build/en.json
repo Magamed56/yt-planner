@@ -1,0 +1,352 @@
+{
+ "file": "tangerine-en.mp4",
+ "narrator": "../audio/voice/en-achird.wav",
+ "puck": "../audio/voice/en-puck.wav",
+ "cuts": [
+  [
+   2.54,
+   3.39
+  ],
+  [
+   4.64,
+   4.94
+  ],
+  [
+   6.06,
+   6.61
+  ],
+  [
+   7.74,
+   7.89
+  ],
+  [
+   9.6,
+   10.1
+  ],
+  [
+   10.22,
+   10.59
+  ],
+  [
+   14.45,
+   15.22
+  ],
+  [
+   17.03,
+   17.74
+  ],
+  [
+   20.15,
+   21.38
+  ]
+ ],
+ "split": 21.4,
+ "a_end": 20.08,
+ "speech_end": 23.92,
+ "puck_len": 1.57,
+ "tail": 0.85,
+ "pop_at": 16.5,
+ "segments": [
+  [
+   "clip1",
+   0,
+   60,
+   null,
+   1.0,
+   1.0,
+   0.5,
+   0.5
+  ],
+  [
+   "clip1",
+   60,
+   null,
+   {
+    "src": 6.74,
+    "d": -0.1
+   },
+   1.26,
+   1.32,
+   0.54,
+   0.3
+  ],
+  [
+   "clip1",
+   61,
+   96,
+   null,
+   1.0,
+   1.0,
+   0.5,
+   0.5
+  ],
+  [
+   "clip1",
+   96,
+   null,
+   {
+    "src": 10.72,
+    "d": -0.15
+   },
+   1.12,
+   1.16,
+   0.5,
+   0.3
+  ],
+  [
+   "clip2",
+   0,
+   null,
+   {
+    "src": 15.76,
+    "d": -0.27
+   },
+   1.0,
+   1.1,
+   0.36,
+   0.58
+  ],
+  [
+   "clip2",
+   0,
+   96,
+   null,
+   1.1,
+   1.0,
+   0.36,
+   0.58
+  ],
+  [
+   "clip2",
+   96,
+   null,
+   {
+    "at": "puck",
+    "d": 0.7
+   },
+   1.0,
+   1.03,
+   0.36,
+   0.58
+  ],
+  [
+   "clip3",
+   0,
+   null,
+   {
+    "at": "grab",
+    "d": -0.25
+   },
+   1.0,
+   1.04,
+   0.5,
+   0.42
+  ],
+  [
+   "clip3",
+   0,
+   "end",
+   null,
+   1.04,
+   1.12,
+   0.5,
+   0.42
+  ]
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 88,
+  "outline": 5,
+  "shadow": 2,
+  "top": 166,
+  "title_size": 98,
+  "title_top": 112
+ },
+ "title": {
+  "text": "Ever tried peeling\\Na tangerine *in secret?*",
+  "until": 2.5417
+ },
+ "first_line": {
+  "from": 0.16,
+  "to": {
+   "src": 2.39
+  },
+  "text": "Ever tried peeling a tangerine in secret?"
+ },
+ "captions": [
+  [
+   {
+    "src": 3.54,
+    "d": -0.06
+   },
+   "It’s *New Year’s* morning"
+  ],
+  [
+   {
+    "src": 5.06,
+    "d": -0.05
+   },
+   "Everyone’s *asleep*",
+   {
+    "end": {
+     "src": 6.74,
+     "d": -0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 6.74,
+    "d": -0.04
+   },
+   "I peel one",
+   {
+    "end": {
+     "src": 7.34,
+     "d": 0.25
+    }
+   }
+  ],
+  [
+   {
+    "src": 8.29,
+    "d": -0.05
+   },
+   "Without making"
+  ],
+  [
+   {
+    "src": 9.04,
+    "d": 0.02
+   },
+   "a *sound…*",
+   {
+    "end": {
+     "src": 10.72,
+     "d": -0.15
+    }
+   }
+  ],
+  [
+   {
+    "src": 10.72,
+    "d": -0.05
+   },
+   "The peel is packed"
+  ],
+  [
+   {
+    "src": 12.32,
+    "d": 0.03
+   },
+   "with tiny *pockets*"
+  ],
+  [
+   {
+    "src": 13.28,
+    "d": 0.03
+   },
+   "of *fragrant oil*",
+   {
+    "end": {
+     "src": 14.31,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 15.36,
+    "d": -0.05
+   },
+   "Bend it"
+  ],
+  [
+   {
+    "src": 16.0,
+    "d": 0.05
+   },
+   "and they *burst*",
+   {
+    "end": {
+     "src": 16.89,
+     "d": 0.15
+    }
+   }
+  ],
+  [
+   {
+    "src": 17.88,
+    "d": -0.05
+   },
+   "Now the whole room"
+  ],
+  [
+   {
+    "src": 18.88,
+    "d": 0.03
+   },
+   "smells like\\N*tangerines*",
+   {
+    "end": {
+     "src": 20.08,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "*Hey!*",
+   {
+    "tag": "{\\frz4}",
+    "size": 112
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": 0.7
+   },
+   "*What about me?!*",
+   {
+    "end": {
+     "at": "grab",
+     "d": 0.0
+    },
+    "tag": "{\\frz4}",
+    "size": 104
+   }
+  ],
+  [
+   {
+    "src": 22.52,
+    "d": -0.05
+   },
+   "And that’s why"
+  ],
+  [
+   {
+    "src": 22.88,
+    "d": 0.04
+   },
+   "all I ever get"
+  ],
+  [
+   {
+    "src": 23.44,
+    "d": 0.03
+   },
+   "is *the peel…*",
+   {
+    "end": {
+     "src": 23.92,
+     "d": 0.45
+    }
+   }
+  ]
+ ],
+ "puck_trim_db": 2.5
+}

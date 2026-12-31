@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter ExtraBold,88,&H00FFFFFF,&H00FFFFFF,&H00141210,&H96000000,0,0,0,0,100,100,0,0,1,5,2,8,60,60,166,1
+Style: Title,Inter ExtraBold,98,&H00FFFFFF,&H00FFFFFF,&H00141210,&H96000000,0,0,0,0,100,100,0,0,1,6,2,8,50,50,112,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.32,Title,,0,0,0,,{\fs85}{\c&H00FFFFFF&}Почему мандарин\Nне почистить {\c&H003BD9FF&}тайком?
+Dialogue: 0,0:00:03.43,0:00:04.47,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H003BD9FF&}Первое января
+Dialogue: 0,0:00:04.47,0:00:05.24,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Все спят
+Dialogue: 0,0:00:05.30,0:00:07.02,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Я чищу {\c&H003BD9FF&}мандарин
+Dialogue: 0,0:00:07.23,0:00:08.12,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H003BD9FF&}Беззвучно…
+Dialogue: 0,0:00:08.22,0:00:08.70,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Но в его
+Dialogue: 0,0:00:08.70,0:00:09.78,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}кожуре спрятаны
+Dialogue: 0,0:00:09.78,0:00:11.06,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs81}{\c&H00FFFFFF&}крошечные {\c&H003BD9FF&}кармашки
+Dialogue: 0,0:00:11.06,0:00:12.23,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}с {\c&H003BD9FF&}эфирным маслом
+Dialogue: 0,0:00:12.46,0:00:13.66,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs82}{\c&H00FFFFFF&}Стоит согнуть кожуру
+Dialogue: 0,0:00:13.66,0:00:14.50,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}они {\c&H003BD9FF&}лопаются
+Dialogue: 0,0:00:14.52,0:00:15.66,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs84}{\c&H00FFFFFF&}и {\c&H003BD9FF&}аромат{\c&H00FFFFFF&} разлетается
+Dialogue: 0,0:00:15.66,0:00:16.56,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}по всей комнате
+Dialogue: 0,0:00:16.64,0:00:17.79,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs112}{\frz4}{\c&H003BD9FF&}А мне?!
+Dialogue: 0,0:00:18.93,0:00:19.43,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}Вот поэтому
+Dialogue: 0,0:00:19.43,0:00:20.03,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}мне всегда
+Dialogue: 0,0:00:20.03,0:00:21.37,Sub,,0,0,0,,{\fad(40,0)\fscx90\fscy90\t(0,90,\fscx100\fscy100)}{\fs88}{\c&H00FFFFFF&}достаётся {\c&H003BD9FF&}кожура…
