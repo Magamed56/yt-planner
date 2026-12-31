@@ -1,0 +1,53 @@
+# Озвучка коротких роликов голосом канала (Gemini TTS, Charon): тексты — short-voice/texts.json.
+# Запускается сам при пуше текстов в ветку claude/short-voice. Ничего не публикует.
+# Готовые WAV — в ветке claude/short-voice-out (один коммит, перезаписывается: история не растёт)
+# и в артефакте запуска.
+name: "short-voice: озвучка"
+
+on:
+  push:
+    branches: ["claude/short-voice"]
+    paths: ["short-voice/**", ".github/workflows/short-voice.yml"]
+
+permissions:
+  contents: write # пуш результата в claude/short-voice-out
+
+concurrency:
+  group: short-voice
+  cancel-in-progress: false
+
+jobs:
+  tts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Gemini TTS
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+        run: node short-voice/tts.mjs
+      - name: Результат — в ветку claude/short-voice-out
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -d short-voice/out ] || exit 0
+          cd short-voice/out
+          git init -q -b out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "short-voice: озвучка (запуск $GITHUB_RUN_NUMBER)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" out:refs/heads/claude/short-voice-out
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: short-voice
+          path: short-voice/out
+          retention-days: 3
