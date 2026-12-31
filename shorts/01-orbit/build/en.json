@@ -5,9 +5,8 @@
  "puck": "audio/voice/orbit-en-second.wav",
  "cuts": [
   [3.81, 4.2],
-  [5.51, 6.01],
   [9.18, 9.52],
-  [12.25, 12.66]
+  [12.25, 12.5]
  ],
  "a_end": 15.65,
  "split": 16.78,
@@ -15,40 +14,51 @@
  "puck_from": 0.0,
  "puck_len": 1.29,
  "puck_gap": 0.22,
- "b_gap": 0.45,
+ "b_gap": 0.8,
  "tail": 0.85,
  "segments": [
-  {"img": "frames/01-wake.png", "until": {"cap": 1, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
-  {"img": "frames/02-dark.png", "until": {"cap": 4, "d": -0.05}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
-  {"img": "frames/01-wake.png", "until": {"cap": 5, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
-  {"img": "frames/01-wake.png", "until": {"at": "puck", "d": -0.1}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
-  {"img": "frames/03-breakfast.png", "until": "end", "zoom": [1.0, 1.06], "focus": [0.5, 0.45]}
+  {"clip": "overlays/sunrise.mp4", "frames": [0, null], "until": {"cap": 1, "d": -0.05}, "zoom": [1.0, 1.12], "focus": [0.5, 0.42]},
+  {"clip": "overlays/daynight.mp4", "frames": [0, null], "until": {"cap": 3, "d": -0.05}, "zoom": [1.24, 1.31], "focus": [0.59, 0.42]},
+  {"clip": "overlays/sunrise.mp4", "frames": [1, null], "until": {"cap": 5, "d": -0.05}, "zoom": [1.0, 1.05], "focus": [0.5, 0.42]},
+  {"clip": "overlays/orbit-card.mp4", "frames": [0, null], "until": {"cap": 7}},
+  {"clip": "overlays/sunrise.mp4", "frame": 0, "until": {"src": 15.08}, "zoom": [1.22, 1.29], "focus": [[0.5, 0.42], [0.6, 0.43]]},
+  {"clip": "overlays/sunrise.mp4", "frames": [2, null], "until": {"at": "puck", "d": -0.05}, "zoom": [1.29, 1.305], "focus": [[0.6, 0.43], [0.612, 0.43]]},
+  {"img": "frames/01-wake.png", "until": {"at": "puck_end", "d": 0.1}, "zoom": [1.46, 1.52], "focus": [0.5, 0.4]},
+  {"clip": "overlays/pouch.mp4", "frames": [0, null], "until": "end", "zoom": [1.14, 1.32], "focus": [[0.45, 0.43], [0.43, 0.42]]}
  ],
- "overlays": [],
- "sfx": [],
+ "overlays": [
+  {"img": "overlays/badge-x16.png", "from": {"src": 7.8}, "to": {"src": 7.8, "d": 0.125}, "w": 1210, "xy": [-53, -154], "fade": 0.01},
+  {"img": "overlays/badge-x16.png", "from": {"src": 7.8, "d": 0.0833}, "to": {"cap": 5, "d": -0.1}, "fade": 0.01},
+  {"img": "overlays/label-90-en.png", "from": {"src": 11.04, "d": -0.06}, "to": {"cap": 7, "d": -0.1}, "fade": 0.12}
+ ],
+ "sfx": [
+  {"file": "audio/sfx/swish-soft.flac", "at": {"at": "puck_end", "d": 0.12}, "gain": -3, "rate": 0.8, "pan": [1, 0.6]}
+ ],
  "style": {"font": "Inter ExtraBold", "size": 88, "outline": 5, "shadow": 2, "top": 166, "title_size": 98, "title_top": 112},
- "title": {"text": "Imagine getting woken up for\\Nevery sunrise on January first", "until": {"src": 4.37, "d": -0.15}},
+ "title": {"text": "How many *sunrises*\\Non January 1st?", "until": {"src": 4.37, "d": -0.12}},
  "first_line": {"from": {"src": 0.08}, "to": {"src": 3.61}, "text": "Imagine getting woken up for every sunrise on January first."},
  "captions": [
   [{"src": 4.37, "d": -0.05}, "How many *times*"],
-  [{"src": 4.88, "d": 0.03}, "would that be?"],
+  [{"src": 4.9, "d": -0.02}, "would that *be?*", {"end": {"src": 5.35, "d": 0.3}}],
   [{"src": 6.17, "d": -0.05}, "On the space *station*"],
-  [{"src": 7.26, "d": -0.05}, "up to *sixteen!*"],
+  [{"src": 7.7}, "up to *sixteen!*", {"end": {"src": 8.99, "d": 0.15}}],
   [{"src": 9.66, "d": -0.05}, "It circles *Earth*"],
-  [{"src": 10.48, "d": 0.03}, "in about *ninety* minutes"],
-  [{"src": 12.72, "d": -0.05}, "Every time"],
-  [{"src": 13.04, "d": 0.03}, "it comes out"],
-  [{"src": 13.44, "d": 0.03}, "of Earth’s *shadow*"],
+  [{"src": 10.48, "d": -0.02}, "in about *ninety* minutes", {"end": {"src": 11.89, "d": 0.12}}],
+  [{"src": 12.7, "d": -0.13}, "*Every* time"],
+  [{"src": 12.98, "d": -0.02}, "it comes *out*"],
+  [{"src": 13.4, "d": -0.02}, "of Earth’s *shadow*", {"end": {"src": 14.18, "d": 0.15}}],
   [{"src": 14.5, "d": -0.05}, "there’s another *sunrise*", {"end": {"src": 15.65, "d": 0.12}}],
-  [{"at": "puck", "d": -0.02}, "Morning, *sunshine!*", {"tag": "{\\frz4}", "size": 104, "end": {"at": "puck_end", "d": 0.35}}],
+  [{"at": "puck", "d": -0.02}, "Morning, *sunshine!*", {"tag": "{\\frz4}", "size": 104, "end": {"at": "puck_end", "d": 0.08}}],
   [{"src": 16.84, "d": -0.05}, "I just had *breakfast*", {"end": {"src": 17.74, "d": 0.45}}]
  ],
  "_notes": [
-  "рассказчик, сверка с текстом: в тексте «first» — распознано «1st»",
-  "рассказчик, сверка с текстом: в тексте «sixteen» — распознано «16»",
-  "рассказчик, сверка с текстом: в тексте «ninety» — распознано «90»",
-  "заголовок длинный: в две строки кегль выйдет 65 вместо 98 — можно сократить его руками (title.text), как в «Мандарине»",
-  "Сцена 2 · 4–9 с · видимый опыт: кроме картинок в плане есть монтаж — 02-dark.png → наплыв обратно на 01-wake.png",
-  "Сцена 3 · 9–16 с · объяснение: своей картинки нет (схема орбиты — рисуется в монтаже) — пока держится предыдущая"
+  "Клипы и наложения из overlays/ рисует build/draw.py (python3 -I shorts/01-orbit/build/draw.py); они общие для RU и EN, кроме label-90-<язык>.png",
+  "orbit-card.mp4: наезд уже внутри клипа и начинается с масштаба 1.05 — им же кончается сегмент перед ним; точка входит в тень на кадре 56 и выходит на 76, поэтому сегмент со схемой не длиннее 75 кадров",
+  "daynight.mp4: темнеет окончательно к кадру 37 — сегмент с ним не короче 37 кадров, иначе следующий (он начинается ночью) даст скачок",
+  "значок ×16 появляется на слове «sixteen» (7.70 с дубля) и ни кадром раньше; подпись «up to sixteen!» — тоже; значок сделан двумя наложениями (сначала 112 %, через 2 кадра обычный): наложение длиной в один кадр сборщик может не показать вовсе",
+  "пауза после вопроса оставлена как в дубле (рез 5.51–6.01 убран): в ней идёт закат и рассвет; рез 12.25–12.66 укорочен до 12.25–12.50, чтобы на схеме успело стемнеть",
+  "b_gap 0.8 вместо 0.45: пакетик должен успеть вплыть до слов «I just had breakfast» (в русском дубле эту паузу даёт вдох рассказчика)",
+  "распознавание пишет цифрами: «1st», «16», «90» — это те же слова, что в тексте",
+  "послушать: взмах под пакетик (sfx) — если мешает, убрать строку sfx"
  ]
 }

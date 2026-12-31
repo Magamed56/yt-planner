@@ -4,7 +4,7 @@
  "narrator_sha1": "8adbc970edb594107b94d6a8644670bbed9c9071",
  "puck": "audio/voice/reindeer-en-second.wav",
  "cuts": [
-  [3.47, 4.09],
+  [3.47, 3.99],
   [4.955, 5.065],
   [6.21, 6.58],
   [6.79, 7.09],
@@ -19,40 +19,52 @@
  "b_gap": 0.45,
  "tail": 0.85,
  "segments": [
-  {"img": "frames/01-eye-summer.png", "until": {"cap": 1, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
-  {"img": "frames/02-eye-winter.png", "until": {"cap": 3, "d": -0.05}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
-  {"img": "frames/02-eye-winter.png", "until": {"cap": 5, "d": -0.05}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
-  {"img": "frames/02-eye-winter.png", "until": {"at": "puck", "d": -0.1}, "zoom": [1.06, 1.0], "focus": [0.5, 0.45]},
-  {"img": "frames/03-meet.png", "until": {"at": "b", "d": -0.1}, "zoom": [1.0, 1.06], "focus": [0.5, 0.45]},
-  {"img": "frames/04-night-mode.png", "until": "end", "zoom": [1.06, 1.0], "focus": [0.5, 0.45]}
+  {"clip": "overlays/eye-summer.mp4", "frames": [0, null], "until": {"cap": 1, "d": -0.05}, "zoom": [1.0, 1.12], "focus": [0.529, 0.506]},
+  {"clip": "overlays/eye-winter-in.mp4", "frames": [0, null], "until": {"src": 5.76, "d": -0.02}, "zoom": [1.12, 1.17], "focus": [0.529, 0.506]},
+  {"clip": "overlays/eye-winter-blue.mp4", "frames": [0, null], "until": {"cap": 3, "d": -0.03}, "zoom": [1.17, 1.195], "focus": [0.529, 0.506]},
+  {"img": "overlays/eye-winter-blue.png", "until": {"cap": 7, "d": -0.05}, "zoom": [1.36, 1.44], "focus": [0.55, 0.62]},
+  {"clip": "overlays/eye-split.mp4", "frames": [0, null], "until": {"cap": 9, "d": -0.05}, "zoom": [1.2, 1.27], "focus": [0.529, 0.506]},
+  {"img": "overlays/eye-winter-blue.png", "until": {"at": "puck", "d": -0.1}, "zoom": [1.24, 1.04], "focus": [0.529, 0.506]},
+  {"img": "frames/03-meet.png", "until": {"src": 20.34, "d": -0.03}, "zoom": [1.0, 1.06], "focus": [0.3, 0.5]},
+  {"clip": "overlays/close-eyes.mp4", "frames": [0, "end"], "zoom": [1.06, 1.095], "focus": [0.3, 0.5]}
  ],
- "overlays": [],
- "sfx": [],
+ "overlays": [
+  {"img": "overlays/card.png", "from": {"src": 7.14}, "to": {"cap": 7, "d": -0.09}, "fade": 0.25},
+  {"img": "overlays/ray-in.png", "from": {"src": 8.18}, "to": {"cap": 7, "d": -0.09}, "fade": 0.2},
+  {"img": "overlays/ray-out.png", "from": {"src": 8.6}, "to": {"cap": 7, "d": -0.09}, "fade": 0.2},
+  {"img": "overlays/label-layer-en.png", "from": {"src": 7.22}, "to": {"cap": 7, "d": -0.09}, "fade": 0.2},
+  {"img": "overlays/label-retina-en.png", "from": {"src": 7.74}, "to": {"cap": 7, "d": -0.09}, "fade": 0.2}
+ ],
+ "sfx": [
+  {"file": "audio/sfx/swish-soft.flac", "at": {"src": 3.46}, "gain": -2, "len": 0.2},
+  {"file": "audio/sfx/swish-soft.flac", "at": {"src": 9.96, "d": -0.25}, "gain": -3, "rate": 1.12, "len": 0.2}
+ ],
  "style": {"font": "Inter ExtraBold", "size": 88, "outline": 5, "shadow": 2, "top": 166, "title_size": 98, "title_top": 112},
- "title": {"text": "In summer, a reindeer’s\\Neyes reflect gold", "until": {"src": 4.2, "d": -0.15}},
+ "title": {"text": "Why do reindeer eyes\\Nreflect *blue* in winter?", "until": {"src": 4.2, "d": -0.15}},
  "first_line": {"from": {"src": 0.11}, "to": {"src": 3.23}, "text": "In summer, a reindeer’s eyes reflect gold."},
  "captions": [
   [{"src": 4.2, "d": -0.05}, "In *winter*"],
-  [{"src": 5.21, "d": -0.05}, "they reflect *blue!*"],
-  [{"src": 7.14, "d": -0.05}, "A *layer*"],
+  [{"src": 5.21, "d": -0.05}, "they reflect *blue!*", {"end": {"src": 6.17, "d": 0.18}}],
+  [{"src": 7.14, "d": -0.08}, "A *layer*"],
   [{"src": 7.44, "d": 0.03}, "behind the *retina*"],
   [{"src": 8.16, "d": 0.03}, "bounces *light* back"],
-  [{"src": 9.19, "d": -0.05}, "through it"],
+  [{"src": 9.19, "d": -0.05}, "*through* it", {"end": {"src": 9.5, "d": 0.12}}],
   [{"src": 9.96, "d": -0.05}, "In winter, that *layer*"],
-  [{"src": 11.04, "d": 0.03}, "changes *structure*"],
+  [{"src": 11.04}, "changes *structure*", {"end": {"cap": 9, "d": -0.08}}],
   [{"src": 12.08, "d": -0.05}, "helping the *eye*"],
-  [{"src": 12.72, "d": 0.03}, "pick up"],
-  [{"src": 13.45, "d": -0.05}, "the *faint* light"],
-  [{"src": 14.4, "d": 0.03}, "of Arctic *twilight*", {"end": {"src": 15.68, "d": 0.12}}],
-  [{"at": "puck", "d": -0.02}, "Got a", {"tag": "{\\frz4}", "size": 104}],
-  [{"at": "puck", "d": 0.26}, "*night* mode too?", {"tag": "{\\frz4}", "size": 104, "end": {"at": "puck_end", "d": 0.35}}],
-  [{"src": 18.98, "d": -0.05}, "Yeah", {"end": {"src": 19.29, "d": 0.2}}],
+  [{"src": 12.7}, "*pick up*", {"end": {"src": 13.0, "d": 0.15}}],
+  [{"src": 13.42, "d": -0.05}, "the *faint* light"],
+  [{"src": 14.32}, "of Arctic *twilight*", {"end": {"at": "puck", "d": -0.13}}],
+  [{"at": "puck", "d": -0.02}, "Got a *night* mode too?", {"tag": "{\\frz4}", "size": 104, "end": {"at": "puck_end", "d": 0.35}}],
+  [{"src": 18.98, "d": -0.05}, "*Yeah*", {"end": {"src": 19.29, "d": 0.25}}],
   [{"src": 19.83, "d": -0.05}, "I *close* my eyes", {"end": {"src": 21.0, "d": 0.45}}]
  ],
  "_notes": [
-  "рассказчик: в 3.35–3.43 с звук без слов (-36 дБ — вдох или щелчок), речью не считается",
-  "подпись 13 «Got a» видна всего 0.28 с — поправь время или объедини с соседней",
-  "Сцена 2 · 4–9 с · видимый опыт: своей картинки нет (сравнение — собирается в монтаже из 01 и 02) — пока держится предыдущая",
-  "Сцена 3 · 9–16 с · объяснение: своей картинки нет (схема глаза — рисуется в монтаже) — пока держится предыдущая"
+  "picture track: clips and overlays in overlays/ are drawn by build/draw.py (eyeshine in the pupil, summer → winter dissolve, split comparison, eye diagram, closed eyes); camera moves and timing live in segments and overlays here",
+  "narrator: 3.35–3.43 s is a quiet burst (-36 dB, most likely the release of the final d in \"gold\"); the silence cut and the swish both start after it, and the pause after the first sentence is left at 0.25 s so the swish fits between the words",
+  "13.02–13.32 s is a breath between \"pick up\" and \"the faint light\" — not dead silence, so it is not cut",
+  "the blue eyeshine comes on at the word \"blue\" (5.76 s of the take); the hero closes his eyes on \"close\" (20.34 s)",
+  "the friend's line is one caption (\"Got a\" alone would be on screen for 0.28 s)",
+  "swishes (sfx) sit in pauses between phrases, never on words"
  ]
 }
