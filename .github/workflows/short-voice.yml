@@ -1,7 +1,7 @@
 # Озвучка коротких роликов через Gemini TTS (голоса и стиль — в short-voice/tts.mjs): тексты — short-voice/texts.json.
 # Запускается сам при пуше текстов в ветку claude/short-voice. Ничего не публикует.
-# Готовые WAV — в ветке claude/short-voice-out (один коммит, перезаписывается: история не растёт)
-# и в артефакте запуска.
+# Готовые WAV копятся в ветке claude/short-voice-out (один коммит со всеми записями: история не растёт)
+# и лежат в артефакте запуска. Уже озвученный текст повторно не запрашивается (out/manifest.json).
 name: "short-voice: озвучка"
 
 on:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   tts:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
         with:
@@ -27,6 +27,17 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+      - name: Готовые записи — из ветки claude/short-voice-out
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p short-voice/out
+          if git fetch -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" claude/short-voice-out; then
+            git archive FETCH_HEAD | tar -x -C short-voice/out
+            ls short-voice/out | head -100
+          else
+            echo "Ветки с записями ещё нет — начинаем с пустой папки."
+          fi
       - name: Gemini TTS
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

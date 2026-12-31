@@ -6,9 +6,14 @@
 // идут абзацами одного текста (один дубль — ровный голос, и квота Gemini — 1 запрос на персонажа),
 // эмоция сцены дописывается к стилю персонажа.
 // Выпуск может задать свой стиль персонажа: styles: { main: "…", second: "…" } — голос при этом тот же.
-// Результат — ветка claude/short-voice-out (перезаписывается) и артефакт запуска.
+// Язык выпуска — поле language (по умолчанию ru; английский — en-US).
+// Готовые записи не переозвучиваются: out/manifest.json хранит отпечаток задания (голос, стиль, язык, текст).
+// Отпечаток совпал и файл на месте — запрос не тратится. Не хватило квоты — задание остаётся в очереди
+// (out/report.json, поле queue) и озвучится при следующем запуске.
+// Результат — ветка claude/short-voice-out (один коммит со всеми записями) и артефакт запуска.
 // Ключ — только в заголовке, в лог не пишется.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 const dir = path.dirname(new URL(import.meta.url).pathname);
@@ -111,13 +116,28 @@ const jobs = texts.flatMap((ep) => {
       id: `${ep.id}-${sp}`,
       voice: who.voice,
       style,
+      language: ep.language,
       text: own.map((s) => s.text.trim()).join("\n\n"),
     };
   });
 });
+const outDir = path.join(dir, "out");
+const manifestFile = path.join(outDir, "manifest.json");
+// Первый запуск с накоплением: записи в ветке уже есть, а отпечатков ещё нет — считаем их готовыми.
+const adopt = !existsSync(manifestFile);
+const manifest = adopt ? {} : JSON.parse(readFileSync(manifestFile, "utf8"));
+const saveManifest = () => writeFileSync(manifestFile, JSON.stringify(manifest, null, 2));
 for (const { id, text, model: own, style: ownStyle, voice: ownVoice, language: ownLang } of jobs) {
-  if (n++) await new Promise((r) => setTimeout(r, 22_000)); // не больше ~3 запросов в минуту
   const voice = ownVoice ?? VOICE, style = ownStyle ?? STYLE;
+  const hash = createHash("sha256").update(JSON.stringify([voice, style, ownLang ?? "ru", text, own ? [own] : models])).digest("hex").slice(0, 16);
+  const ready = existsSync(path.join(outDir, `${id}.wav`));
+  if (ready && (manifest[id]?.hash === hash || (adopt && !manifest[id]))) {
+    manifest[id] = { ...manifest[id], hash, voice };
+    console.log(`= ${id}: запись уже есть, запрос не нужен`);
+    report.push({ id, voice, kept: true });
+    continue;
+  }
+  if (n++) await new Promise((r) => setTimeout(r, Number(process.env.TTS_PAUSE_MS ?? 22_000))); // не больше ~3 запросов в минуту
   let done = false;
   attempts: for (const model of own ? [own] : models) {
     for (const [ki, key] of [...keys.entries()].slice(n % keys.length).concat([...keys.entries()].slice(0, n % keys.length))) {
@@ -129,6 +149,8 @@ for (const { id, text, model: own, style: ownStyle, voice: ownVoice, language: o
           writeFileSync(file, audio);
           console.log(`OK ${label} → ${path.basename(file)} (${audio.length} байт)`);
           report.push({ id, voice, model, key: ki + 1, language: language ?? "auto", bytes: audio.length });
+          manifest[id] = { hash, voice, model, language: language ?? "auto", bytes: audio.length, at: new Date().toISOString() };
+          saveManifest();
           done = true;
           break attempts;
         } catch (e) {
@@ -143,5 +165,10 @@ for (const { id, text, model: own, style: ownStyle, voice: ownVoice, language: o
   }
   if (!done) report.push({ id, voice, error: "модель не ответила (квота или сбой)" });
 }
-writeFileSync(path.join(dir, "out", "report.json"), JSON.stringify(report, null, 2));
-if (report.some((r) => !r.bytes)) process.exit(1);
+saveManifest();
+const queue = report.filter((r) => r.error).map((r) => r.id);
+writeFileSync(path.join(outDir, "report.json"), JSON.stringify({ at: new Date().toISOString(), queue, jobs: report }, null, 2));
+if (queue.length) {
+  console.error(`В очереди осталось: ${queue.join(", ")}`);
+  process.exit(1);
+}

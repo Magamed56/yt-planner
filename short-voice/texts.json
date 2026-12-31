@@ -37,5 +37,45 @@
         "text": "Вот поэтому мне всегда достаётся кожура…"
       }
     ]
+  },
+  {
+    "id": "mandarin-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Speak naturally like a young man telling a funny personal story to his best friend. Warm, expressive, spontaneous, emotionally believable. Playful curiosity, conspiratorial whisper, genuine surprise, subtle breathing and dry humor. Natural changes in pitch and rhythm. No robotic delivery, no advertising voice, no overacting. Natural conversational American English.",
+      "second": "A cheerful young male voice suddenly calling out from another room after smelling something delicious. Excited, spontaneous, slightly demanding, genuinely funny. Short energetic delivery. Natural conversational American English."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued, speaking directly to the viewer",
+        "text": "Ever tried peeling a tangerine in secret?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "conspiratorial; the last sentence almost whispered",
+        "text": "It’s New Year’s morning. Everyone’s asleep. I peel one. Without making a sound."
+      },
+      {
+        "speaker": "main",
+        "emotion": "sincere curiosity",
+        "text": "The peel is packed with tiny pockets of fragrant oil."
+      },
+      {
+        "speaker": "main",
+        "emotion": "growing surprise",
+        "text": "Bend it, and they burst. Now the whole room smells like tangerines."
+      },
+      {
+        "speaker": "second",
+        "emotion": "sudden, loud and joyful, as if shouting from the next room",
+        "text": "Hey! What about me?!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "a short, barely audible sigh, then tired, with self-irony",
+        "text": "And that’s why all I ever get is the peel."
+      }
+    ]
   }
 ]
