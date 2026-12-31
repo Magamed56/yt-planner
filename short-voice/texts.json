@@ -137,7 +137,7 @@
       {
         "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
-        "text": "У меня двенадцать виноградин. До полуночи я съел одну. И тут узнал, зачем их было ровно двенадцать! В Испании на Новый год под каждый удар часов съедают по виноградине. По традиции это приносит удачу на весь год."
+        "text": "У меня было двенадцать виноградин. Одну я съел ещё до полуночи. И тут узнал, зачем их нужно ровно двенадцать! В Испании в новогоднюю полночь под каждый удар часов съедают по виноградине — по одной на каждый месяц года. По традиции это приносит удачу."
       },
       {
         "speaker": "second",
@@ -161,7 +161,7 @@
       {
         "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
-        "text": "I had twelve grapes. I ate one before midnight. Then I found out why I needed all twelve! In Spain, people traditionally eat one grape for each stroke of midnight on New Year’s Eve. It’s supposed to bring good luck for the year."
+        "text": "I had twelve grapes. I ate one before midnight. Then I found out why I needed all twelve! In Spain, people eat one grape with each stroke of midnight on New Year’s Eve — one for every month of the year. It’s supposed to bring good luck."
       },
       {
         "speaker": "second",
@@ -171,54 +171,6 @@
         "speaker": "main",
         "emotion": "after a short pause, dry humor",
         "text": "I think I ate December."
-      }
-    ]
-  },
-  {
-    "id": "timeball-ru",
-    "language": "ru",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "curious at first, then genuinely surprised",
-        "text": "Что общего у новогоднего шара в Нью-Йорке и морских капитанов? Раньше в портах устанавливали специальные шары. В определённый час шар опускался, и моряки сверяли по нему корабельные часы. На Таймс-сквер таким сигналом отмечают начало года."
-      },
-      {
-        "speaker": "second",
-        "text": "Ты часы сверил?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, dry humor",
-        "text": "Ага. А год на них всё ещё прошлый."
-      }
-    ]
-  },
-  {
-    "id": "timeball-en",
-    "language": "en-US",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "curious at first, then genuinely surprised",
-        "text": "What does New York’s New Year’s Eve ball have to do with ship captains? Ports used to have time balls. A ball dropped at a set hour so sailors could check their clocks. In Times Square, that signal marks the new year."
-      },
-      {
-        "speaker": "second",
-        "text": "Did you set your watch?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, dry humor",
-        "text": "Yep. Still says last year."
       }
     ]
   },
@@ -233,7 +185,7 @@
       {
         "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
-        "text": "Я думал, на конверте просто написали «Хо-хо-хо». А это настоящий канадский почтовый индекс для писем Санте! Смотри внимательно. После каждой английской буквы эйч стоит ноль. На вид — смех Санты, а для почты — адрес."
+        "text": "Я думал, на конверте просто написали «Хо-хо-хо». А это настоящий канадский почтовый индекс для писем Санте! Смотри внимательно: после каждой буквы «эйч» стоит ноль. На вид — смех Санты, а для почты — часть адреса."
       },
       {
         "speaker": "second",
@@ -242,7 +194,7 @@
       {
         "speaker": "main",
         "emotion": "after a short pause, dry humor",
-        "text": "Ха-ха-ха. Вот почему он не ответил."
+        "text": "Ха-ха-ха. Теперь понятно, почему оно вернулось."
       }
     ]
   },

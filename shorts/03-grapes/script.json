@@ -1,31 +1,31 @@
 {
-  "id": "grapes",
-  "ru": [
-    {
-      "speaker": "main",
-      "text": "У меня двенадцать виноградин. До полуночи я съел одну. И тут узнал, зачем их было ровно двенадцать! В Испании на Новый год под каждый удар часов съедают по виноградине. По традиции это приносит удачу на весь год."
-    },
-    {
-      "speaker": "second",
-      "text": "А двенадцатая где?"
-    },
-    {
-      "speaker": "main",
-      "text": "Кажется, декабрь я уже съел."
-    }
-  ],
-  "en": [
-    {
-      "speaker": "main",
-      "text": "I had twelve grapes. I ate one before midnight. Then I found out why I needed all twelve! In Spain, people traditionally eat one grape for each stroke of midnight on New Year’s Eve. It’s supposed to bring good luck for the year."
-    },
-    {
-      "speaker": "second",
-      "text": "Where’s number twelve?"
-    },
-    {
-      "speaker": "main",
-      "text": "I think I ate December."
-    }
-  ]
+ "id": "grapes",
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "У меня было двенадцать виноградин. Одну я съел ещё до полуночи. И тут узнал, зачем их нужно ровно двенадцать! В Испании в новогоднюю полночь под каждый удар часов съедают по виноградине — по одной на каждый месяц года. По традиции это приносит удачу."
+  },
+  {
+   "speaker": "second",
+   "text": "А двенадцатая где?"
+  },
+  {
+   "speaker": "main",
+   "text": "Кажется, декабрь я уже съел."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I had twelve grapes. I ate one before midnight. Then I found out why I needed all twelve! In Spain, people eat one grape with each stroke of midnight on New Year’s Eve — one for every month of the year. It’s supposed to bring good luck."
+  },
+  {
+   "speaker": "second",
+   "text": "Where’s number twelve?"
+  },
+  {
+   "speaker": "main",
+   "text": "I think I ate December."
+  }
+ ]
 }

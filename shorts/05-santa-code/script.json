@@ -1,31 +1,31 @@
 {
-  "id": "santa-code",
-  "ru": [
-    {
-      "speaker": "main",
-      "text": "Я думал, на конверте просто написали «Хо-хо-хо». А это настоящий канадский почтовый индекс для писем Санте! Смотри внимательно. После каждой английской буквы эйч стоит ноль. На вид — смех Санты, а для почты — адрес."
-    },
-    {
-      "speaker": "second",
-      "text": "А ты что написал?"
-    },
-    {
-      "speaker": "main",
-      "text": "Ха-ха-ха. Вот почему он не ответил."
-    }
-  ],
-  "en": [
-    {
-      "speaker": "main",
-      "text": "I thought someone wrote “Ho, ho, ho” on this envelope. Turns out it’s Santa’s real Canadian postal code! Look closely. Every H is followed by a zero. It looks like Santa’s laugh, but it’s part of a mailing address."
-    },
-    {
-      "speaker": "second",
-      "text": "What did you write?"
-    },
-    {
-      "speaker": "main",
-      "text": "Ha ha ha. That explains a lot."
-    }
-  ]
+ "id": "santa-code",
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Я думал, на конверте просто написали «Хо-хо-хо». А это настоящий канадский почтовый индекс для писем Санте! Смотри внимательно: после каждой буквы «эйч» стоит ноль. На вид — смех Санты, а для почты — часть адреса."
+  },
+  {
+   "speaker": "second",
+   "text": "А ты что написал?"
+  },
+  {
+   "speaker": "main",
+   "text": "Ха-ха-ха. Теперь понятно, почему оно вернулось."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I thought someone wrote “Ho, ho, ho” on this envelope. Turns out it’s Santa’s real Canadian postal code! Look closely. Every H is followed by a zero. It looks like Santa’s laugh, but it’s part of a mailing address."
+  },
+  {
+   "speaker": "second",
+   "text": "What did you write?"
+  },
+  {
+   "speaker": "main",
+   "text": "Ha ha ha. That explains a lot."
+  }
+ ]
 }
