@@ -49,7 +49,7 @@ def source_lines():
     x0, y0, x1, y1 = f.getbbox(text)
     w, h = x1 - x0, y1 - y0
     cx = (60 + W - zone["right_free"]) // 2
-    for name, bottom in (("low", zone["source_line_bottom_max"] - 2), ("final", 1258)):
+    for name, bottom in (("low", zone["source_line_bottom_max"] - 2),):
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         box = (cx - w // 2 - 22, bottom - h - 14, cx + w // 2 + 22, bottom)
         sh = Image.new("L", (W, H), 0)

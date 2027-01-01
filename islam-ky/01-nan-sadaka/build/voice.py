@@ -38,8 +38,8 @@ for d in ("audio/voice", "build"):
 HEARD = json.loads(Path(a.words).read_text(encoding="utf-8"))
 
 # ---------- паузы между репликами и внутри них, с ----------
-GAP = {"q": 0.70, "yes": 0.50, "what": 0.90, "prophet": 0.90, "meaning": 1.00, "hadith": 2.10, "home": 1.15}      # после реплики
-TAIL = 3.40                                      # тишина в конце: здесь появляется источник
+GAP = {"q": 0.70, "yes": 0.50, "what": 0.90, "prophet": 0.90, "meaning": 1.00, "hadith": 2.75, "home": 1.15}      # после реплики
+TAIL = 2.80                                      # тишина в конце: кивок и улыбка, без строки источника
 INNER = {"q": 0.40, "yes": 0.66, "what": 0.3, "prophet": None, "meaning": 0.6, "hadith": 0.90, "home": 0.7, "aim": 0.7}     # длиннее — ужать; None — не трогать
 
 
@@ -254,7 +254,7 @@ SC = {
     "hands": w("hadith", 0, -0.24),
     "door": w("hadith", find("hadith", "үйбүлөсүнө"), -0.14),
     "table": w("hadith", find("hadith", "бул"), -0.16),
-    "tea": L["hadith"]["end"] + 0.22,
+    "tea": L["hadith"]["end"] + 1.05,                          # источник успевают дочитать на общем столе
     "mother": w("home", 1, -0.10),
     "final": w("aim", 0, -0.26),
 }
@@ -278,7 +278,7 @@ EV = {
     "mother": {"see": w("home", 2), "done": L["home"]["end"]},
     "final": {"allah": w("aim", 1), "knows": w("aim", 2), "done": L["aim"]["end"]},
 }
-source = [[w("hadith", 0), L["hadith"]["end"] + 0.10], [L["aim"]["end"] + 0.45, END]]
+source = [[w("hadith", 0), L["hadith"]["end"] + 0.95]]          # только при хадисе: последняя фраза — вывод автора, под ней ссылки быть не должно
 times = {"fps": FPS, "frames": NF, "scenes": {n: {"f0": f0, "f1": f1, "ev": {k: round(v - f0 / FPS, 3) for k, v in EV[n].items()}} for n, f0, f1 in zip(names, F, F[1:])},
          "mouth": {k: [round(float(x), 2) for x in v] for k, v in MOUTH.items()},
          "speech": [[round(p, 3), round(q, 3), d["who"]] for d in L.values() for p, q in d["phrases"]],
@@ -354,8 +354,7 @@ cfg = {
     "style": {"font": "Inter ExtraBold", "size": min(BIG, q_size), "outline": 6, "shadow": 2, "top": TOP, "title_size": q_size, "title_top": TOP, "maxw": 4000, "title_maxw": 9000},
     "segments": [{"clip": "overlays/all.mp4", "frames": [0, "end"]}],
     "sfx": [{"file": "audio/sfx/nature.wav", "at": 0.0, "gain": 0}],
-    "overlays": [{"img": "overlays/source-low.png", "from": round(source[0][0], 3), "to": round(source[0][1], 3), "fade": 0.3},
-                 {"img": "overlays/source-final.png", "from": round(source[1][0], 3), "to": round(source[1][1], 3), "fade": 0.35}],
+    "overlays": [{"img": "overlays/source-low.png", "from": round(source[0][0], 3), "to": round(source[0][1], 3), "fade": 0.3}],
     "_notes": ["Собирает build/voice.py по словам голоса; правки — в нём."],
 }
 (OUT / "build/ky.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
