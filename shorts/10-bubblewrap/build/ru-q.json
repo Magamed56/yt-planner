@@ -1,0 +1,936 @@
+{
+ "file": "wrap-ru-q.mp4",
+ "narrator": "audio/voice/wrap-ru-main-q.wav",
+ "narrator_sha1": "62568f448427c4164952ec08c1bab13dc682c11c",
+ "puck": "audio/voice/wrap-ru-second.wav",
+ "cuts": [
+  [
+   5.17,
+   5.55
+  ],
+  [
+   6.09,
+   6.29
+  ],
+  [
+   7.17,
+   7.29
+  ],
+  [
+   8.59,
+   8.65
+  ],
+  [
+   9.67,
+   10.07
+  ],
+  [
+   14.05,
+   14.37
+  ],
+  [
+   15.54,
+   16.23
+  ],
+  [
+   18.79,
+   19.36
+  ],
+  [
+   21.64,
+   22.15
+  ],
+  [
+   24.22,
+   24.47
+  ],
+  [
+   24.91,
+   25.15
+  ],
+  [
+   25.83,
+   26.17
+  ],
+  [
+   27.09,
+   27.55
+  ],
+  [
+   30.47,
+   30.71
+  ],
+  [
+   31.75,
+   32.09
+  ]
+ ],
+ "a_end": 28.9,
+ "split": 29.75,
+ "speech_end": 32.87,
+ "puck_from": 0.0,
+ "puck_len": 1.9,
+ "puck_gap": 0.12,
+ "b_gap": 0.66,
+ "tail": 0.34,
+ "segments": [
+  {
+   "clip": "overlays/wall.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 5.1667
+  },
+  {
+   "clip": "overlays/clap.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 7.9167
+  },
+  {
+   "clip": "overlays/shop.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 12.9583
+  },
+  {
+   "clip": "overlays/flop.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 14.0833
+  },
+  {
+   "clip": "overlays/egg.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 16.6667
+  },
+  {
+   "clip": "overlays/pack.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 18.9583
+  },
+  {
+   "clip": "overlays/vase.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 22.625
+  },
+  {
+   "clip": "overlays/oops.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 24.375
+  },
+  {
+   "clip": "overlays/caught.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 26.5
+  },
+  {
+   "clip": "overlays/final.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/wrap-pop-big.wav",
+   "at": {
+    "src": 0.04
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/wrap-pop-b.wav",
+   "at": {
+    "src": 0.58
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-c.wav",
+   "at": {
+    "src": 0.86
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-d.wav",
+   "at": {
+    "src": 1.08
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-a.wav",
+   "at": {
+    "src": 1.3
+   },
+   "gain": -18
+  },
+  {
+   "file": "audio/sfx/wrap-pop-b.wav",
+   "at": {
+    "src": 1.54
+   },
+   "gain": -18
+  },
+  {
+   "file": "audio/sfx/wrap-avalanche.wav",
+   "at": {
+    "src": 1.68
+   },
+   "gain": -25
+  },
+  {
+   "file": "audio/sfx/wrap-smooth.wav",
+   "at": {
+    "src": 3.44
+   },
+   "gain": -24
+  },
+  {
+   "file": "audio/sfx/wrap-pop-big.wav",
+   "at": {
+    "src": 5.75
+   },
+   "gain": -8
+  },
+  {
+   "file": "audio/sfx/wrap-shine.wav",
+   "at": {
+    "src": 7.94
+   },
+   "gain": -27
+  },
+  {
+   "file": "audio/sfx/wrap-reel.wav",
+   "at": {
+    "src": 8.71
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-machine.wav",
+   "at": {
+    "src": 9.69
+   },
+   "gain": -28
+  },
+  {
+   "file": "audio/sfx/wrap-machine.wav",
+   "at": {
+    "src": 11.14
+   },
+   "gain": -31
+  },
+  {
+   "file": "audio/sfx/wrap-inflate.wav",
+   "at": {
+    "src": 12.81
+   },
+   "gain": -25
+  },
+  {
+   "file": "audio/sfx/wrap-peel.wav",
+   "at": {
+    "src": 14.81
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-flop.wav",
+   "at": {
+    "src": 15.19
+   },
+   "gain": -15
+  },
+  {
+   "file": "audio/sfx/wrap-fall.wav",
+   "at": {
+    "src": 16.39
+   },
+   "gain": -32
+  },
+  {
+   "file": "audio/sfx/wrap-boing.wav",
+   "at": {
+    "src": 17.89
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/wrap-roll.wav",
+   "at": {
+    "src": 19.64
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/wrap-thud.wav",
+   "at": {
+    "src": 21.16
+   },
+   "gain": -13
+  },
+  {
+   "file": "audio/sfx/wrap-wrap.wav",
+   "at": {
+    "src": 22.54
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/wrap-pop-a.wav",
+   "at": {
+    "src": 24.83
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/wrap-pop-c.wav",
+   "at": {
+    "src": 25.54
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/wrap-avalanche.wav",
+   "at": {
+    "src": 25.61
+   },
+   "gain": -6
+  },
+  {
+   "file": "audio/sfx/wrap-pop-d.wav",
+   "at": {
+    "src": 28.05
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-pop-b.wav",
+   "at": {
+    "src": 28.31
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-pop-a.wav",
+   "at": {
+    "src": 28.59
+   },
+   "gain": -18
+  },
+  {
+   "file": "audio/sfx/wrap-pop-c.wav",
+   "at": {
+    "src": 28.77
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/wrap-step-1.wav",
+   "at": {
+    "at": "puck",
+    "d": -0.09
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/wrap-step-3.wav",
+   "at": {
+    "at": "puck",
+    "d": 0.13
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/wrap-glint.wav",
+   "at": {
+    "src": 31.63
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-dive.wav",
+   "at": {
+    "at": "end",
+    "d": -0.62
+   },
+   "gain": -24
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Пузырчатую\\Nплёнку изобрели\\Nкак *обои?*",
+  "until": {
+   "src": 3.11
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.06
+  },
+  "to": {
+   "src": 2.99
+  },
+  "text": "Правда, что пузырчатую плёнку изобрели как обои?"
+ },
+ "captions": [
+  [
+   {
+    "src": 3.21,
+    "d": -0.05
+   },
+   "Клею"
+  ],
+  [
+   {
+    "src": 3.65,
+    "d": -0.05
+   },
+   "*пузырчатую* плёнку"
+  ],
+  [
+   {
+    "src": 4.69,
+    "d": -0.05
+   },
+   "на стену",
+   {
+    "end": {
+     "src": 5.05,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 5.77,
+    "d": -0.05
+   },
+   "*Хлоп!*",
+   {
+    "size": 160,
+    "end": {
+     "src": 6.01,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 6.51,
+    "d": -0.05
+   },
+   "*Да!*",
+   {
+    "size": 150,
+    "end": {
+     "src": 7.11,
+     "d": 0.05
+    }
+   }
+  ],
+  [
+   {
+    "src": 7.41,
+    "d": -0.05
+   },
+   "Хотели сделать *обои*",
+   {
+    "end": {
+     "src": 8.53,
+     "d": 0.08
+    }
+   }
+  ],
+  [
+   {
+    "src": 8.75,
+    "d": -0.05
+   },
+   "*Пятьдесят седьмой* год",
+   {
+    "end": {
+     "src": 9.59,
+     "d": 0.08
+    }
+   }
+  ],
+  [
+   {
+    "src": 10.21,
+    "d": -0.05
+   },
+   "Два *изобретателя*"
+  ],
+  [
+   {
+    "src": 11.17,
+    "d": -0.05
+   },
+   "склеили"
+  ],
+  [
+   {
+    "src": 11.73,
+    "d": -0.05
+   },
+   "две *шторки* для душа"
+  ],
+  [
+   {
+    "src": 12.81,
+    "d": -0.05
+   },
+   "а внутри остался *воздух*",
+   {
+    "end": {
+     "src": 13.96,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 14.53,
+    "d": -0.05
+   },
+   "Обои *провалились*",
+   {
+    "end": {
+     "src": 15.46,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 16.43,
+    "d": -0.05
+   },
+   "Зато *воздух*"
+  ],
+  [
+   {
+    "src": 17.21,
+    "d": -0.05
+   },
+   "в пузырьках"
+  ],
+  [
+   {
+    "src": 17.89,
+    "d": -0.05
+   },
+   "*гасит* удары!",
+   {
+    "end": {
+     "src": 18.64,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 19.49,
+    "d": -0.05
+   },
+   "И в *неудачные* обои"
+  ],
+  [
+   {
+    "src": 20.61,
+    "d": -0.05
+   },
+   "завернули *компьютеры*",
+   {
+    "end": {
+     "src": 21.54,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 22.33,
+    "d": -0.05
+   },
+   "А теперь —"
+  ],
+  [
+   {
+    "src": 22.97,
+    "d": -0.05
+   },
+   "*вазу* моего друга",
+   {
+    "end": {
+     "src": 24.12,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 24.65,
+    "d": -0.05
+   },
+   "Хлоп…",
+   {
+    "size": 140,
+    "end": {
+     "src": 24.82,
+     "d": 0.16
+    }
+   }
+  ],
+  [
+   {
+    "src": 25.35,
+    "d": -0.05
+   },
+   "*хлоп…*",
+   {
+    "size": 140,
+    "end": {
+     "src": 25.53,
+     "d": 0.14
+    }
+   }
+  ],
+  [
+   {
+    "src": 26.77,
+    "d": -0.05
+   },
+   "*Ой*",
+   {
+    "size": 170,
+    "end": {
+     "src": 26.96,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 27.85,
+    "d": -0.05
+   },
+   "Не могу *остановиться*"
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "Ты что,",
+   {
+    "tag": "{\\frz3}",
+    "size": 124
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": 0.62
+   },
+   "*всё полопал?!*",
+   {
+    "tag": "{\\frz3}",
+    "size": 124,
+    "end": {
+     "at": "puck_end",
+     "d": 0.22
+    }
+   }
+  ],
+  [
+   {
+    "src": 29.81,
+    "d": -0.05
+   },
+   "Нет.",
+   {
+    "end": {
+     "src": 30.39,
+     "d": 0.06
+    }
+   }
+  ],
+  [
+   {
+    "src": 30.91,
+    "d": -0.05
+   },
+   "*Один* оставил",
+   {
+    "end": {
+     "src": 31.62,
+     "d": 0.14
+    }
+   }
+  ],
+  [
+   {
+    "src": 32.26,
+    "d": -0.05
+   },
+   "На *завтра*",
+   {
+    "end": {
+     "src": 32.71
+    }
+   }
+  ]
+ ],
+ "_draw": {
+  "wall": {
+   "at": 0.0,
+   "beats": [
+    {
+     "src": 0.58
+    },
+    {
+     "src": 0.86
+    },
+    {
+     "src": 1.08
+    },
+    {
+     "src": 1.3
+    },
+    {
+     "src": 1.54
+    }
+   ],
+   "pull": [
+    {
+     "src": 1.48
+    },
+    {
+     "src": 2.52
+    }
+   ],
+   "smooth": [
+    {
+     "src": 3.39
+    },
+    {
+     "src": 5.04
+    }
+   ]
+  },
+  "clap": {
+   "at": {
+    "src": 5.75,
+    "d": -0.2
+   },
+   "pop": {
+    "src": 5.83
+   },
+   "yes": {
+    "src": 6.49,
+    "d": -0.05
+   },
+   "want": {
+    "src": 7.37,
+    "d": -0.06
+   },
+   "deco": [
+    {
+     "src": 7.84
+    },
+    {
+     "src": 8.51
+    }
+   ]
+  },
+  "shop": {
+   "at": {
+    "src": 8.74,
+    "d": -0.07
+   },
+   "land": {
+    "src": 9.43
+   },
+   "run": {
+    "src": 9.69
+   },
+   "close": {
+    "src": 11.71,
+    "d": -0.08
+   },
+   "air": {
+    "src": 12.81,
+    "d": -0.04
+   }
+  },
+  "flop": {
+   "at": {
+    "src": 14.51,
+    "d": -0.08
+   },
+   "peel": {
+    "src": 14.89,
+    "d": -0.05
+   },
+   "land": {
+    "src": 15.19
+   }
+  },
+  "egg": {
+   "at": {
+    "src": 16.37,
+    "d": -0.1
+   },
+   "hit": {
+    "src": 17.89
+   },
+   "flow": {
+    "src": 17.99
+   }
+  },
+  "pack": {
+   "at": {
+    "src": 19.45,
+    "d": -0.05
+   },
+   "roll": [
+    {
+     "src": 19.64
+    },
+    {
+     "src": 20.79
+    }
+   ],
+   "thud": {
+    "src": 21.17
+   }
+  },
+  "vase": {
+   "at": {
+    "src": 22.29,
+    "d": -0.08
+   },
+   "up": [
+    {
+     "src": 22.59
+    },
+    {
+     "src": 23.81
+    }
+   ],
+   "close": {
+    "src": 24.65,
+    "d": -0.14
+   },
+   "press": [
+    {
+     "src": 24.65,
+     "d": -0.01
+    },
+    {
+     "src": 25.35,
+     "d": -0.01
+    }
+   ],
+   "rush": {
+    "src": 25.53,
+    "d": 0.1
+   }
+  },
+  "oops": {
+   "at": {
+    "src": 26.75,
+    "d": -0.05
+   },
+   "press": [
+    {
+     "src": 28.05
+    },
+    {
+     "src": 28.31
+    },
+    {
+     "src": 28.59
+    },
+    {
+     "src": 28.77
+    }
+   ]
+  },
+  "caught": {
+   "at": {
+    "at": "puck",
+    "d": -0.1
+   },
+   "come": {
+    "at": "puck",
+    "d": -0.06
+   },
+   "close": {
+    "at": "puck",
+    "d": 0.64
+   }
+  },
+  "final": {
+   "at": {
+    "at": "b",
+    "d": -0.52
+   },
+   "blink": {
+    "at": "b",
+    "d": -0.26
+   },
+   "near": {
+    "src": 30.9,
+    "d": -0.08
+   },
+   "glint": {
+    "src": 31.04
+   },
+   "dive": {
+    "src": 32.64
+   }
+  }
+ },
+ "_notes": [
+  "Вопрос и рассказ склеены в wrap-ru-main-q.wav без изменения скорости и высоты; паузы подрезаны в cuts, перед «Ой» и перед «Нет» оставлены.",
+  "Видеоряд целиком из клипов build/draw.py (overlays/*.mp4). Времена событий — блок \"_draw\" по словам дубля: times.py считает из него times-<язык>.json и segments."
+ ]
+}
