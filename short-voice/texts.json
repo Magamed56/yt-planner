@@ -521,5 +521,153 @@
         "text": "Why does everything shock you in winter?"
       }
     ]
+  },
+  {
+    "id": "bubble-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Минус двадцать. Сажаю пузырь на снег. Снизу по нему ползут ледяные узоры. И вдруг кристаллы отрываются и кружат — как снег в стеклянном шаре! Это лёд, замерзая, греет пузырь снизу. Плёнка течёт вверх и уносит льдинки. Пара секунд — и шар ледяной."
+      },
+      {
+        "speaker": "second",
+        "text": "Ого! Дай потрогать!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Это был мой лучший пузырь."
+      }
+    ]
+  },
+  {
+    "id": "bubble-ru-q",
+    "language": "ru",
+    "styles": {
+      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "text": "Что будет с мыльным пузырём на морозе?"
+      }
+    ]
+  },
+  {
+    "id": "bubble-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "It’s four below zero. I set a soap bubble on the snow. Frost patterns creep up from the bottom. Then the crystals break loose and swirl around — like a snow globe! Freezing actually warms the bottom of the bubble. So the film flows upward and carries the ice along. A few seconds — and it’s a ball of ice."
+      },
+      {
+        "speaker": "second",
+        "text": "Whoa! Can I touch it?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "That was my best bubble."
+      }
+    ]
+  },
+  {
+    "id": "bubble-en-q",
+    "language": "en-US",
+    "styles": {
+      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "text": "What happens to a soap bubble in freezing cold?"
+      }
+    ]
+  },
+  {
+    "id": "ice-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Бросаю лёд в лимонад — крак! Он не ударился о стекло. Он треснул сам. Кубик из морозилки — минус восемнадцать. Лимонад тёплый: снаружи лёд мигом греется и расширяется. А середина ещё ледяная — и не пускает. Лёд хрупкий. И его рвёт изнутри."
+      },
+      {
+        "speaker": "second",
+        "text": "А если в горячий чай?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Будет громче. И недолго."
+      }
+    ]
+  },
+  {
+    "id": "ice-ru-q",
+    "language": "ru",
+    "styles": {
+      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "text": "Почему лёд трещит в стакане?"
+      }
+    ]
+  },
+  {
+    "id": "ice-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I drop ice in my lemonade — crack! It didn’t hit the glass. It cracked all by itself. Straight from the freezer, the cube is around zero Fahrenheit. The lemonade is warm, so the outside of the ice heats up fast and expands. But the middle is still frozen solid — and won’t budge. Ice is brittle. So it splits from the inside."
+      },
+      {
+        "speaker": "second",
+        "text": "What about hot tea?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Louder. And shorter."
+      }
+    ]
+  },
+  {
+    "id": "ice-en-q",
+    "language": "en-US",
+    "styles": {
+      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "text": "Why does ice crack in your drink?"
+      }
+    ]
   }
 ]

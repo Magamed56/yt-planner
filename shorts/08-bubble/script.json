@@ -1,0 +1,35 @@
+{
+ "id": "bubble",
+ "question": {
+  "ru": "Что будет с мыльным пузырём на морозе?",
+  "en": "What happens to a soap bubble in freezing cold?"
+ },
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Минус двадцать. Сажаю пузырь на снег. Снизу по нему ползут ледяные узоры. И вдруг кристаллы отрываются и кружат — как снег в стеклянном шаре! Это лёд, замерзая, греет пузырь снизу. Плёнка течёт вверх и уносит льдинки. Пара секунд — и шар ледяной."
+  },
+  {
+   "speaker": "second",
+   "text": "Ого! Дай потрогать!"
+  },
+  {
+   "speaker": "main",
+   "text": "Это был мой лучший пузырь."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "It’s four below zero. I set a soap bubble on the snow. Frost patterns creep up from the bottom. Then the crystals break loose and swirl around — like a snow globe! Freezing actually warms the bottom of the bubble. So the film flows upward and carries the ice along. A few seconds — and it’s a ball of ice."
+  },
+  {
+   "speaker": "second",
+   "text": "Whoa! Can I touch it?"
+  },
+  {
+   "speaker": "main",
+   "text": "That was my best bubble."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "ice",
+ "question": {
+  "ru": "Почему лёд трещит в стакане?",
+  "en": "Why does ice crack in your drink?"
+ },
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Бросаю лёд в лимонад — крак! Он не ударился о стекло. Он треснул сам. Кубик из морозилки — минус восемнадцать. Лимонад тёплый: снаружи лёд мигом греется и расширяется. А середина ещё ледяная — и не пускает. Лёд хрупкий. И его рвёт изнутри."
+  },
+  {
+   "speaker": "second",
+   "text": "А если в горячий чай?"
+  },
+  {
+   "speaker": "main",
+   "text": "Будет громче. И недолго."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I drop ice in my lemonade — crack! It didn’t hit the glass. It cracked all by itself. Straight from the freezer, the cube is around zero Fahrenheit. The lemonade is warm, so the outside of the ice heats up fast and expands. But the middle is still frozen solid — and won’t budge. Ice is brittle. So it splits from the inside."
+  },
+  {
+   "speaker": "second",
+   "text": "What about hot tea?"
+  },
+  {
+   "speaker": "main",
+   "text": "Louder. And shorter."
+  }
+ ]
+}
