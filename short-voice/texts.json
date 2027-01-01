@@ -669,5 +669,29 @@
         "text": "Why does ice crack in your drink?"
       }
     ]
+  },
+  {
+    "id": "suitcase-frag-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, curious and a little conspiratorial, speeds up with excitement",
+        "text": "Ставишь чемодан на ленту. Шторки — хлоп! И всё, он пропал. Куда? За стеной у него своя поездка. В лондонском Хитроу, в одном только пятом терминале, — восемнадцать километров лент! Первая остановка — рамка с лазерами. Они со всех сторон ищут бирку: десять цифр — это его билет. Дальше — томограф, как в больнице. Тут видно всё. Да. И утку тоже."
+      },
+      {
+        "speaker": "second",
+        "text": "Эй! Это моя утка!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused, brisk and confident",
+        "text": "А вот и развилка. Система уже знает рейс. Толкатель — раз! — и чемодан уходит на свою ветку."
+      }
+    ]
   }
 ]
