@@ -1,0 +1,12 @@
+{
+  "name": "long-render",
+  "private": true,
+  "type": "module",
+  "description": "Покадровый рендер программных Three.js-сцен в mp4 (headless Chromium + ffmpeg)",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  }
+}
