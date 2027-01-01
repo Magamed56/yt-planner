@@ -580,11 +580,6 @@
     "scenes": [
       {
         "speaker": "main",
-        "emotion": "intrigued question to the viewer, then a clear pause",
-        "text": "What happens to a soap bubble in freezing cold?"
-      },
-      {
-        "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
         "text": "It’s four below zero. I set a soap bubble on the snow. Frost patterns creep up from the bottom. Then the crystals break loose and swirl around — like a snow globe! Freezing actually warms the bottom of the bubble. So the film flows upward and carries the ice along. A few seconds — and it’s a ball of ice."
       },
@@ -600,6 +595,19 @@
     ]
   },
   {
+    "id": "bubble-en-q",
+    "language": "en-US",
+    "styles": {
+      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "text": "What happens to a soap bubble in freezing cold?"
+      }
+    ]
+  },
+  {
     "id": "ice-ru",
     "language": "ru",
     "styles": {
@@ -607,11 +615,6 @@
       "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
     },
     "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "intrigued question to the viewer, then a clear pause",
-        "text": "Почему лёд трещит в стакане?"
-      },
       {
         "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
@@ -625,6 +628,19 @@
         "speaker": "main",
         "emotion": "after a short pause, deadpan dry humor",
         "text": "Будет громче. И недолго."
+      }
+    ]
+  },
+  {
+    "id": "ice-ru-q",
+    "language": "ru",
+    "styles": {
+      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "text": "Почему лёд трещит в стакане?"
       }
     ]
   },
