@@ -1,0 +1,1007 @@
+{
+ "file": "barcode-ru-q.mp4",
+ "narrator": "audio/voice/barcode-ru-main-q.wav",
+ "narrator_sha1": "42d2970051b20290bf4edfff30a4773a2980dd2b",
+ "puck": "audio/voice/barcode-ru-second.wav",
+ "cuts": [
+  [
+   6.67,
+   7.25
+  ],
+  [
+   16.09,
+   16.35
+  ],
+  [
+   17.66,
+   18.31
+  ],
+  [
+   21.51,
+   21.79
+  ],
+  [
+   23.01,
+   23.33
+  ]
+ ],
+ "a_end": 26.48,
+ "split": 27.39,
+ "speech_end": 28.13,
+ "puck_from": 0.09,
+ "puck_len": 1.74,
+ "puck_gap": 0.66,
+ "b_gap": 1.02,
+ "tail": 1.02,
+ "segments": [
+  {
+   "clip": "overlays/hook-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 3.125
+  },
+  {
+   "clip": "overlays/beep-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 6.8333
+  },
+  {
+   "clip": "overlays/ride-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 8.5833
+  },
+  {
+   "clip": "overlays/bounce-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 11.3333
+  },
+  {
+   "clip": "overlays/signal-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 13.5833
+  },
+  {
+   "clip": "overlays/digits-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 16.7083
+  },
+  {
+   "clip": "overlays/void-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 21.25
+  },
+  {
+   "clip": "overlays/memory-ru.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 24.5
+  },
+  {
+   "clip": "overlays/friend-ru.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/bar-hum.wav",
+   "at": 0.0,
+   "gain": -30
+  },
+  {
+   "file": "audio/sfx/bar-laser.wav",
+   "at": 0.06,
+   "gain": -24
+  },
+  {
+   "file": "audio/sfx/bar-vision.wav",
+   "at": 0.3,
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/bar-vision.wav",
+   "at": 2.12,
+   "gain": -26
+  },
+  {
+   "file": "audio/sfx/bar-beep.wav",
+   "at": {
+    "src": 5.03,
+    "d": 0.06
+   },
+   "gain": -5
+  },
+  {
+   "file": "audio/sfx/bar-rush.wav",
+   "at": {
+    "src": 5.59,
+    "d": -0.1
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/bar-eye.wav",
+   "at": {
+    "src": 6.33,
+    "d": 0.04
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/bar-burst.wav",
+   "at": {
+    "src": 7.54,
+    "d": 0.02
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/bar-fly.wav",
+   "at": {
+    "src": 9.31,
+    "d": -1.55
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/sfx/bar-dive.wav",
+   "at": {
+    "src": 9.31,
+    "d": -0.44
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/sfx/bar-tink.wav",
+   "at": {
+    "src": 9.63,
+    "d": -0.12
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/bar-tink.wav",
+   "at": {
+    "src": 10.06,
+    "d": 0.3
+   },
+   "gain": -13,
+   "rate": 1.12
+  },
+  {
+   "file": "audio/sfx/bar-tink.wav",
+   "at": {
+    "src": 10.06,
+    "d": 0.47
+   },
+   "gain": -15,
+   "rate": 1.26
+  },
+  {
+   "file": "audio/sfx/bar-gulp.wav",
+   "at": {
+    "src": 11.47,
+    "d": 0.01
+   },
+   "gain": -6
+  },
+  {
+   "file": "audio/sfx/bar-hi.wav",
+   "at": {
+    "src": 12.0
+   },
+   "gain": -28
+  },
+  {
+   "file": "audio/sfx/bar-lo.wav",
+   "at": {
+    "src": 12.49
+   },
+   "gain": -28
+  },
+  {
+   "file": "audio/sfx/bar-hi.wav",
+   "at": {
+    "src": 12.87
+   },
+   "gain": -28
+  },
+  {
+   "file": "audio/sfx/bar-lo.wav",
+   "at": {
+    "src": 13.27
+   },
+   "gain": -28
+  },
+  {
+   "file": "audio/sfx/bar-code-ru.wav",
+   "at": {
+    "src": 13.51,
+    "d": 0.03
+   },
+   "gain": -15
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.31,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 0.84
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.397,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 0.875
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.483,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 0.91
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.57,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 0.945
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.657,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 0.98
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.743,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.015
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.83,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.05
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 14.917,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.085
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 15.003,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.12
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 15.09,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.155
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 15.177,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.19
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 15.263,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.225
+  },
+  {
+   "file": "audio/sfx/bar-tick.wav",
+   "at": {
+    "src": 15.597,
+    "d": 0.292
+   },
+   "gain": -19,
+   "rate": 1.26
+  },
+  {
+   "file": "audio/sfx/bar-run.wav",
+   "at": {
+    "src": 17.43,
+    "d": 0.03
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/bar-shut.wav",
+   "at": {
+    "src": 18.5,
+    "d": -0.32
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/bar-puff.wav",
+   "at": {
+    "src": 19.03,
+    "d": 0.36
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/bar-puff.wav",
+   "at": {
+    "src": 19.95,
+    "d": 0.24
+   },
+   "gain": -17,
+   "rate": 1.15
+  },
+  {
+   "file": "audio/sfx/bar-puff.wav",
+   "at": {
+    "src": 21.03,
+    "d": 0.24
+   },
+   "gain": -20,
+   "rate": 0.92
+  },
+  {
+   "file": "audio/sfx/bar-number.wav",
+   "at": {
+    "src": 22.78,
+    "d": -0.28
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 23.95
+   },
+   "gain": -21,
+   "rate": 0.9
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 24.106
+   },
+   "gain": -21,
+   "rate": 1.05
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 24.262
+   },
+   "gain": -21,
+   "rate": 0.95
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 24.418
+   },
+   "gain": -21,
+   "rate": 1.1
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 24.574
+   },
+   "gain": -21,
+   "rate": 1.0
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 24.73
+   },
+   "gain": -21,
+   "rate": 0.9
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 24.886
+   },
+   "gain": -21,
+   "rate": 1.05
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 25.042
+   },
+   "gain": -21,
+   "rate": 0.95
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 25.198
+   },
+   "gain": -21,
+   "rate": 1.1
+  },
+  {
+   "file": "audio/sfx/bar-hop.wav",
+   "at": {
+    "src": 25.354
+   },
+   "gain": -21,
+   "rate": 1.0
+  },
+  {
+   "file": "audio/sfx/bar-ding.wav",
+   "at": {
+    "src": 25.51,
+    "d": 0.02
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/bar-motor.wav",
+   "at": {
+    "at": "puck",
+    "d": -0.72
+   },
+   "gain": -15
+  },
+  {
+   "file": "audio/sfx/bar-stop.wav",
+   "at": {
+    "at": "puck",
+    "d": -0.04
+   },
+   "gain": -11
+  },
+  {
+   "file": "audio/sfx/bar-scan.wav",
+   "at": {
+    "at": "puck_end",
+    "d": -0.08
+   },
+   "gain": -24
+  },
+  {
+   "file": "audio/sfx/bar-deny.wav",
+   "at": {
+    "at": "puck_end",
+    "d": 0.5
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/bar-motor.wav",
+   "at": {
+    "at": "speech_end",
+    "d": 0.08
+   },
+   "gain": -14,
+   "rate": 1.2
+  },
+  {
+   "file": "audio/sfx/bar-wipe.wav",
+   "at": {
+    "at": "end",
+    "d": -0.78
+   },
+   "gain": -12
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Что *видит*\\Nсканер?",
+  "until": {
+   "src": 3.04
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.0
+  },
+  "to": {
+   "src": 2.83
+  },
+  "text": "Что видит сканер, когда ты покупаешь шоколадку?"
+ },
+ "captions": [
+  [
+   {
+    "src": 3.21,
+    "d": -0.03
+   },
+   "Подношу *шоколадку*",
+   {
+    "size": 86
+   }
+  ],
+  [
+   {
+    "src": 4.07,
+    "d": -0.03
+   },
+   "к *сканеру*",
+   {
+    "end": {
+     "src": 4.5,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 4.78,
+    "d": -0.04
+   },
+   "*Пик!*",
+   {
+    "size": 124,
+    "end": {
+     "src": 5.03,
+     "d": 0.5
+    }
+   }
+  ],
+  [
+   {
+    "src": 5.59,
+    "d": -0.05
+   },
+   "Что он *увидел?*",
+   {
+    "end": {
+     "src": 6.33,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 7.54,
+    "d": -0.05
+   },
+   "Летим вместе\\Nс *лучом!*",
+   {
+    "end": {
+     "src": 8.57,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 9.31,
+    "d": -0.05
+   },
+   "*Белое*\\Nотражает свет",
+   {
+    "end": {
+     "src": 10.33,
+     "d": 0.22
+    }
+   }
+  ],
+  [
+   {
+    "src": 10.64,
+    "d": -0.05
+   },
+   "*Чёрное* глотает",
+   {
+    "end": {
+     "src": 11.47,
+     "d": 0.25
+    }
+   }
+  ],
+  [
+   {
+    "src": 12.0,
+    "d": -0.05
+   },
+   "*Светло*"
+  ],
+  [
+   {
+    "src": 12.49,
+    "d": -0.05
+   },
+   "Светло, *темно*"
+  ],
+  [
+   {
+    "src": 12.87,
+    "d": -0.05
+   },
+   "Светло, темно,\\N*светло*"
+  ],
+  [
+   {
+    "src": 13.27,
+    "d": -0.05
+   },
+   "Светло, темно,\\Nсветло, *темно*"
+  ],
+  [
+   {
+    "src": 14.15,
+    "d": -0.05
+   },
+   "И *полоски*"
+  ],
+  [
+   {
+    "src": 14.83,
+    "d": -0.03
+   },
+   "превращаются\\Nв *цифры!*",
+   {
+    "end": {
+     "src": 15.93,
+     "d": 0.25
+    }
+   }
+  ],
+  [
+   {
+    "src": 16.59,
+    "d": -0.05
+   },
+   "*Тринадцать* цифр",
+   {
+    "end": {
+     "src": 17.43,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 18.5,
+    "d": -0.05
+   },
+   "Ни *шоколада*"
+  ],
+  [
+   {
+    "src": 19.57,
+    "d": -0.03
+   },
+   "ни *орехов*"
+  ],
+  [
+   {
+    "src": 20.35,
+    "d": -0.05
+   },
+   "ни даже *цены*",
+   {
+    "end": {
+     "src": 21.29,
+     "d": 0.15
+    }
+   }
+  ],
+  [
+   {
+    "src": 21.99,
+    "d": -0.05
+   },
+   "Только *номер!*",
+   {
+    "end": {
+     "src": 22.78,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 23.61,
+    "d": -0.05
+   },
+   "А цену касса"
+  ],
+  [
+   {
+    "src": 24.67,
+    "d": -0.05
+   },
+   "находит *по номеру*"
+  ],
+  [
+   {
+    "src": 26.13,
+    "d": -0.45
+   },
+   "у себя *в памяти*",
+   {
+    "end": {
+     "src": 26.48,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "А ну-ка,\\N*просканируй меня!*",
+   {
+    "tag": "{\\frz4}",
+    "size": 100,
+    "end": {
+     "at": "puck_end",
+     "d": 0.25
+    }
+   }
+  ],
+  [
+   {
+    "src": 27.51,
+    "d": -0.05
+   },
+   "Товар *не найден*",
+   {
+    "end": {
+     "at": "end",
+     "d": -0.62
+    }
+   }
+  ]
+ ],
+ "_draw": {
+  "hook": {
+   "at": 0.0,
+   "see": 0.38
+  },
+  "beep": {
+   "at": {
+    "src": 3.11
+   },
+   "beep": {
+    "src": 4.78
+   },
+   "pik": {
+    "src": 5.03,
+    "d": 0.06
+   },
+   "rush": {
+    "src": 5.59,
+    "d": -0.06
+   },
+   "see": {
+    "src": 6.07
+   }
+  },
+  "ride": {
+   "at": {
+    "src": 7.54,
+    "d": -0.12
+   },
+   "burst": {
+    "src": 7.54
+   }
+  },
+  "bounce": {
+   "at": {
+    "src": 9.31,
+    "d": -0.13
+   },
+   "white": {
+    "src": 9.31
+   },
+   "black": {
+    "src": 10.64
+   },
+   "gulp": {
+    "src": 11.47,
+    "d": -0.33
+   }
+  },
+  "signal": {
+   "at": {
+    "src": 12.0,
+    "d": -0.1
+   },
+   "steps": [
+    {
+     "src": 12.0
+    },
+    {
+     "src": 12.49
+    },
+    {
+     "src": 12.87
+    },
+    {
+     "src": 13.27
+    }
+   ],
+   "out": {
+    "src": 13.51,
+    "d": 0.02
+   },
+   "done": {
+    "src": 14.15,
+    "d": -0.02
+   }
+  },
+  "digits": {
+   "at": {
+    "src": 14.15
+   },
+   "fall": {
+    "src": 14.31
+   },
+   "last": {
+    "src": 15.93
+   },
+   "count": {
+    "src": 16.59
+   }
+  },
+  "void": {
+   "at": {
+    "src": 18.5,
+    "d": -0.3
+   },
+   "items": [
+    [
+     {
+      "src": 18.5,
+      "d": -0.02
+     },
+     {
+      "src": 19.03,
+      "d": 0.36
+     }
+    ],
+    [
+     {
+      "src": 19.57
+     },
+     {
+      "src": 19.95,
+      "d": 0.24
+     }
+    ],
+    [
+     {
+      "src": 20.35,
+      "d": 0.02
+     },
+     {
+      "src": 21.03,
+      "d": 0.2
+     }
+    ]
+   ],
+   "number": {
+    "src": 21.99,
+    "d": 0.06
+   }
+  },
+  "memory": {
+   "at": {
+    "src": 23.61,
+    "d": -0.26
+   },
+   "go": {
+    "src": 23.95
+   },
+   "found": {
+    "src": 25.51
+   },
+   "tag": {
+    "src": 25.51,
+    "d": 0.12
+   },
+   "raw": {
+    "price": "89 ₽"
+   }
+  },
+  "friend": {
+   "at": {
+    "at": "a_end",
+    "d": 0.12
+   },
+   "arrive": {
+    "at": "puck",
+    "d": -0.02
+   },
+   "scan": {
+    "at": "puck_end",
+    "d": -0.3
+   },
+   "deny": {
+    "at": "puck_end",
+    "d": 0.5
+   },
+   "go": {
+    "at": "speech_end",
+    "d": 0.1
+   },
+   "wipe": {
+    "at": "end",
+    "d": -0.76
+   }
+  }
+ },
+ "_notes": [
+  "lead_in.py: вопрос 2.83 с + пауза 0.28 с, выброшено с начала дубля 0.0 с, времена сдвинуты на 3.11 с; на вопросе — первый кадр клипа с лёгким отъездом; если этот кадр тёмный или пустой, поставь другой",
+  "Собрано make_cfg.py по временам слов; видеоряд целиком из клипов draw.py (overlays/*-<язык>.mp4), времена событий — блок _draw (times.py)."
+ ]
+}

@@ -1,0 +1,904 @@
+{
+ "file": "zipper-en.mp4",
+ "narrator": "audio/voice/zipper-en-main.wav",
+ "narrator_sha1": "3b065697421e9a1a03f795668b9f44cee3591d10",
+ "puck": "audio/voice/zipper-en-second.wav",
+ "cuts": [
+  [
+   0.0,
+   0.63
+  ],
+  [
+   1.735,
+   1.935
+  ],
+  [
+   2.285,
+   2.355
+  ],
+  [
+   2.62,
+   2.86
+  ],
+  [
+   4.24,
+   4.62
+  ],
+  [
+   6.16,
+   6.23
+  ],
+  [
+   7.19,
+   7.29
+  ],
+  [
+   8.88,
+   8.99
+  ],
+  [
+   10.66,
+   10.76
+  ],
+  [
+   13.47,
+   13.73
+  ],
+  [
+   15.705,
+   15.805
+  ],
+  [
+   17.26,
+   17.51
+  ],
+  [
+   18.705,
+   18.945
+  ],
+  [
+   20.115,
+   20.185
+  ],
+  [
+   21.03,
+   21.19
+  ]
+ ],
+ "a_end": 26.18,
+ "split": 26.97,
+ "speech_end": 28.8,
+ "puck_from": 0.0,
+ "puck_len": 1.28,
+ "puck_gap": 0.55,
+ "b_gap": 1.05,
+ "tail": 1.45,
+ "segments": [
+  {
+   "clip": "overlays/zip-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 5.625
+  },
+  {
+   "clip": "overlays/pair-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 8.9167
+  },
+  {
+   "clip": "overlays/jam-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 11.5
+  },
+  {
+   "clip": "overlays/slider-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 18.375
+  },
+  {
+   "clip": "overlays/tug-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 20.0417
+  },
+  {
+   "clip": "overlays/unzip-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 23.4167
+  },
+  {
+   "clip": "overlays/scarf-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 25.7917
+  },
+  {
+   "clip": "overlays/final-en.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/zipper-zip-en.wav",
+   "at": {
+    "src": 0.69,
+    "d": -0.06
+   },
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/zipper-pair-en.wav",
+   "at": {
+    "src": 7.43,
+    "d": -0.1
+   },
+   "gain": -4
+  },
+  {
+   "file": "audio/sfx/zipper-jam-en.wav",
+   "at": {
+    "src": 10.91,
+    "d": -0.08
+   },
+   "gain": -4
+  },
+  {
+   "file": "audio/sfx/zipper-slider-en.wav",
+   "at": {
+    "src": 13.77,
+    "d": -0.12
+   },
+   "gain": -4
+  },
+  {
+   "file": "audio/sfx/zipper-tug-en.wav",
+   "at": {
+    "src": 21.42,
+    "d": -0.08
+   },
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/zipper-unzip-en.wav",
+   "at": {
+    "src": 23.13,
+    "d": -0.1
+   },
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/zipper-scarf-en.wav",
+   "at": {
+    "at": "puck",
+    "d": -0.32
+   },
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/zipper-final-en.wav",
+   "at": {
+    "at": "b",
+    "d": -0.3
+   },
+   "gain": -4
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "How does a *zipper*\\Nlock hundreds of\\Nteeth together?",
+  "until": {
+   "src": 3.02,
+   "d": -0.1
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.69,
+   "d": 0.0
+  },
+  "to": {
+   "src": 2.21
+  },
+  "text": "I pull up my jacket zipper — zip!"
+ },
+ "captions": [
+  [
+   {
+    "src": 3.02,
+    "d": -0.05
+   },
+   "Again"
+  ],
+  [
+   {
+    "src": 3.52,
+    "d": -0.05
+   },
+   "*slowly…*"
+  ],
+  [
+   {
+    "src": 4.77,
+    "d": -0.05
+   },
+   "in we *go*",
+   {
+    "end": {
+     "src": 7.05,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 7.43,
+    "d": -0.05
+   },
+   "Every tooth has"
+  ],
+  [
+   {
+    "src": 8.24,
+    "d": -0.05
+   },
+   "a *bump*"
+  ],
+  [
+   {
+    "src": 9.04,
+    "d": -0.05
+   },
+   "The one across"
+  ],
+  [
+   {
+    "src": 9.68,
+    "d": -0.05
+   },
+   "has a *dip*",
+   {
+    "end": {
+     "src": 10.19,
+     "d": 0.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 10.91,
+    "d": -0.05
+   },
+   "By hand"
+  ],
+  [
+   {
+    "src": 11.68,
+    "d": -0.05
+   },
+   "they *won’t fit*"
+  ],
+  [
+   {
+    "src": 12.45,
+    "d": -0.05
+   },
+   "the gaps are"
+  ],
+  [
+   {
+    "src": 12.96,
+    "d": -0.05
+   },
+   "too *tight!*",
+   {
+    "end": {
+     "src": 13.2,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 13.77,
+    "d": -0.05
+   },
+   "But the *slider*"
+  ],
+  [
+   {
+    "src": 14.71,
+    "d": -0.05
+   },
+   "*bends* the row"
+  ],
+  [
+   {
+    "src": 15.88,
+    "d": -0.05
+   },
+   "and the gaps"
+  ],
+  [
+   {
+    "src": 16.64,
+    "d": -0.05
+   },
+   "*open up*",
+   {
+    "end": {
+     "src": 16.99,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 17.56,
+    "d": -0.05
+   },
+   "A tooth"
+  ],
+  [
+   {
+    "src": 18.1,
+    "d": -0.05
+   },
+   "*slips* in",
+   {
+    "end": {
+     "src": 18.57,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 19.09,
+    "d": -0.05
+   },
+   "The row *straightens*"
+  ],
+  [
+   {
+    "src": 20.33,
+    "d": -0.05
+   },
+   "*trapped!*",
+   {
+    "end": {
+     "src": 20.81,
+     "d": 0.45
+    }
+   }
+  ],
+  [
+   {
+    "src": 21.42,
+    "d": -0.05
+   },
+   "I tug"
+  ],
+  [
+   {
+    "src": 22.0,
+    "d": -0.05
+   },
+   "It *holds!*",
+   {
+    "size": 150,
+    "end": {
+     "src": 22.47,
+     "d": 0.25
+    }
+   }
+  ],
+  [
+   {
+    "src": 23.13,
+    "d": -0.05
+   },
+   "Slide back *down*"
+  ],
+  [
+   {
+    "src": 24.12,
+    "d": -0.05
+   },
+   "and one little"
+  ],
+  [
+   {
+    "src": 24.88,
+    "d": -0.05
+   },
+   "*wedge*"
+  ],
+  [
+   {
+    "src": 25.56,
+    "d": -0.05
+   },
+   "pushes them *apart*",
+   {
+    "end": {
+     "src": 26.18,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "It *ate*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": 0.45
+   },
+   "my *scarf!*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": {
+     "at": "puck_end",
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 27.03,
+    "d": -0.05
+   },
+   "Well…"
+  ],
+  [
+   {
+    "src": 27.46,
+    "d": -0.05
+   },
+   "it does have"
+  ],
+  [
+   {
+    "src": 28.0,
+    "d": -0.05
+   },
+   "*hundreds* of teeth",
+   {
+    "end": {
+     "at": "speech_end",
+     "d": 0.4
+    }
+   }
+  ]
+ ],
+ "_notes": [
+  "Всё здесь пересобирает build/cue.py по словам голоса; правки руками — в нём."
+ ],
+ "_draw": {
+  "hook": {
+   "at": 0.0,
+   "run": 1.47,
+   "raw": {
+    "zip": 0.22
+   }
+  },
+  "zip": {
+   "at": {
+    "src": 0.69,
+    "d": -0.06
+   },
+   "zip": {
+    "src": 2.08,
+    "d": -0.3
+   },
+   "back": {
+    "src": 3.02,
+    "d": -0.4
+   },
+   "slow": {
+    "src": 3.52,
+    "d": 0.0
+   },
+   "dive": {
+    "src": 4.77,
+    "d": 0.02
+   }
+  },
+  "pair": {
+   "at": {
+    "src": 7.43,
+    "d": -0.1
+   },
+   "bump": {
+    "src": 8.32,
+    "d": -0.02
+   },
+   "other": {
+    "src": 9.28,
+    "d": -0.25
+   },
+   "dent": {
+    "src": 10.08,
+    "d": -0.02
+   }
+  },
+  "jam": {
+   "at": {
+    "src": 10.91,
+    "d": -0.08
+   },
+   "hits": [
+    {
+     "src": 10.91,
+     "d": 0.42
+    },
+    {
+     "src": 12.45,
+     "d": -0.2
+    }
+   ],
+   "narrow": {
+    "src": 12.48,
+    "d": -0.02
+   }
+  },
+  "slider": {
+   "at": {
+    "src": 13.77,
+    "d": -0.12
+   },
+   "bend": {
+    "src": 14.71,
+    "d": -0.06
+   },
+   "gaps": {
+    "src": 16.64,
+    "d": -0.04
+   },
+   "dive": {
+    "src": 18.1,
+    "d": 0.0
+   },
+   "straight": {
+    "src": 19.44,
+    "d": 0.25
+   },
+   "trap": {
+    "src": 20.33,
+    "d": 0.05
+   }
+  },
+  "tug": {
+   "at": {
+    "src": 21.42,
+    "d": -0.08
+   },
+   "pull": {
+    "src": 21.44,
+    "d": 0.02
+   },
+   "hold": {
+    "src": 22.0,
+    "d": -0.16
+   }
+  },
+  "unzip": {
+   "at": {
+    "src": 23.13,
+    "d": -0.1
+   },
+   "down": {
+    "src": 23.44,
+    "d": 0.0
+   },
+   "wedge": {
+    "src": 24.88,
+    "d": -0.05
+   },
+   "part": {
+    "src": 25.56,
+    "d": -0.02
+   }
+  },
+  "scarf": {
+   "at": {
+    "at": "puck",
+    "d": -0.32
+   },
+   "eat": [
+    {
+     "at": "puck",
+     "d": 0.18
+    },
+    {
+     "at": "puck",
+     "d": 0.5
+    },
+    {
+     "at": "puck",
+     "d": 0.66
+    }
+   ],
+   "gone": {
+    "at": "puck_end",
+    "d": 0.16
+   }
+  },
+  "final": {
+   "at": {
+    "at": "b",
+    "d": -0.3
+   },
+   "slurp": {
+    "at": "speech_end",
+    "d": 0.12
+   },
+   "open": {
+    "at": "speech_end",
+    "d": 0.55
+   }
+  }
+ },
+ "_speech": [
+  [
+   {
+    "src": 0.69
+   },
+   {
+    "src": 1.6
+   }
+  ],
+  [
+   {
+    "src": 2.08
+   },
+   {
+    "src": 2.21
+   }
+  ],
+  [
+   {
+    "src": 3.02
+   },
+   {
+    "src": 4.11
+   }
+  ],
+  [
+   {
+    "src": 4.77
+   },
+   {
+    "src": 5.45
+   }
+  ],
+  [
+   {
+    "src": 5.53
+   },
+   {
+    "src": 6.04
+   }
+  ],
+  [
+   {
+    "src": 6.39
+   },
+   {
+    "src": 7.05
+   }
+  ],
+  [
+   {
+    "src": 7.43
+   },
+   {
+    "src": 8.46
+   }
+  ],
+  [
+   {
+    "src": 9.04
+   },
+   {
+    "src": 9.74
+   }
+  ],
+  [
+   {
+    "src": 9.84
+   },
+   {
+    "src": 10.19
+   }
+  ],
+  [
+   {
+    "src": 10.91
+   },
+   {
+    "src": 11.43
+   }
+  ],
+  [
+   {
+    "src": 11.68
+   },
+   {
+    "src": 12.28
+   }
+  ],
+  [
+   {
+    "src": 12.45
+   },
+   {
+    "src": 13.2
+   }
+  ],
+  [
+   {
+    "src": 13.77
+   },
+   {
+    "src": 14.46
+   }
+  ],
+  [
+   {
+    "src": 14.71
+   },
+   {
+    "src": 15.5
+   }
+  ],
+  [
+   {
+    "src": 15.88
+   },
+   {
+    "src": 16.99
+   }
+  ],
+  [
+   {
+    "src": 17.56
+   },
+   {
+    "src": 17.91
+   }
+  ],
+  [
+   {
+    "src": 18.1
+   },
+   {
+    "src": 18.57
+   }
+  ],
+  [
+   {
+    "src": 19.09
+   },
+   {
+    "src": 19.98
+   }
+  ],
+  [
+   {
+    "src": 20.33
+   },
+   {
+    "src": 20.81
+   }
+  ],
+  [
+   {
+    "src": 21.42
+   },
+   {
+    "src": 21.78
+   }
+  ],
+  [
+   {
+    "src": 22.0
+   },
+   {
+    "src": 22.47
+   }
+  ],
+  [
+   {
+    "src": 23.13
+   },
+   {
+    "src": 23.81
+   }
+  ],
+  [
+   {
+    "src": 24.12
+   },
+   {
+    "src": 25.32
+   }
+  ],
+  [
+   {
+    "src": 25.56
+   },
+   {
+    "src": 26.18
+   }
+  ],
+  [
+   {
+    "src": 27.03
+   },
+   {
+    "src": 27.2
+   }
+  ],
+  [
+   {
+    "src": 27.46
+   },
+   {
+    "src": 28.8
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": 0.01
+   },
+   {
+    "at": "puck_end"
+   }
+  ],
+  [
+   0.0,
+   2.74
+  ]
+ ]
+}

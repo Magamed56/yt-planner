@@ -225,12 +225,29 @@ def view(img, cx, cy, z, size=(W, H)):
 
 
 def push(img, cams):
-    """Средний кадр по нескольким положениям камеры — смаз на быстром наезде."""
-    acc = None
-    for c in cams:
-        v = view(img, *c)
-        acc = v if acc is None else acc + v
-    return acc / len(cams)
+    """Средний кадр по нескольким положениям камеры — смаз на быстром наезде.
+
+    Чем длиннее путь точек на краю кадра, тем больше выборок: при редких на лице и ткани видна рябь."""
+    if len(cams) < 2:
+        return view(img, *cams[0])
+    path = abs(cams[-1][2] / cams[0][2] - 1) * 1100
+    n = int(min(max(path / 5, len(cams)), 56))
+    half = n > 14                                                 # кадр всё равно размыт — хватает половинного размера
+    size = (W // 2, H // 2) if half else (W, H)
+    src = img.resize((img.width // 2, img.height // 2), Image.BOX) if half and max(c[2] for c in cams) < 2.2 else img
+    at = np.linspace(0, len(cams) - 1, n)
+    acc = np.zeros((size[1], size[0], 3), np.float32)
+    for t in at:
+        i = min(int(t), len(cams) - 2)
+        cx, cy, z = (p + (q - p) * (t - i) for p, q in zip(cams[i], cams[i + 1]))
+        w, h = W / z, H / z
+        x0, y0 = min(max(cx - w / 2, 0), img.width - w), min(max(cy - h / 2, 0), img.height - h)
+        k = src.width / img.width
+        acc += np.asarray(src.resize(size, Image.BILINEAR, box=(x0 * k, y0 * k, (x0 + w) * k, (y0 + h) * k)), np.float32)
+    acc /= n
+    if not half:
+        return acc
+    return np.asarray(Image.fromarray(done(acc)).resize((W, H), Image.BICUBIC), np.float32).copy()
 
 
 def cam_path(f, keys):
@@ -557,13 +574,16 @@ def hook(pics, p):
 
     def draw(f):
         t = f / FPS
-        dx = core.track([(0, 0.0), (see, 34.0), (max(n - 4, see + 12), 14.0)], f)
-        lean = core.track([(0, 0.0), (see, 1.5), (max(n - 4, see + 12), 0.5)], f)
+        rest = n - 4 - see
+        dx = core.track([(0, 0.0), (see, 34.0), (see + rest * 0.38, 2.0, "in_out"), (see + rest * 0.72, 44.0, "in_out"), (n - 4, 14.0, "in_out")], f)
+        lean = core.track([(0, 0.0), (see, 1.5), (see + rest * 0.38, -0.6, "in_out"), (see + rest * 0.72, 1.8, "in_out"), (n - 4, 0.5, "in_out")], f)
         a = hold_pose(pics, dx, lean)
         DUST.draw(a, t)
         k = e_io(span(f, 2, 8)) * (1 if f > 9 or f % 2 else 0.4)
         rect = (LABEL1[0] + dx, LABEL1[1] + PAD, LABEL1[2] + dx, LABEL1[3] + PAD)
         v = pulse(f, see - 2, 3, 9, 6)                            # «глаза сканера»: мир гаснет, видны только полоски
+        if rest > 50:
+            v = max(v, pulse(f, int(see + rest * 0.72) - 2, 3, 6, 6))
         if v > 0:
             a *= 1 - 0.86 * v
             a[..., 0] += 9 * v
@@ -729,7 +749,9 @@ def bounce(pics, p):
     white, black = fr(p["white"]), fr(p["black"])
     src = np.asarray(pics.stripes, np.float32)
     hits_w = list(range(white + 7, black - 1, 6)) or [white + 7]
-    hits_b = list(range(black + 7, n - 8, 11)) or [black + 7]
+    gulp = fr(p["gulp"]) if "gulp" in p else black + 12
+    hits_b = [black + 7, max(gulp, black + 11)]
+    gulp, glen = hits_b[1], min(26, max(n - 5 - hits_b[1], 8))
     spots = [(150, 1010), (905, 880), (190, 1240), (900, 1180), (120, 820), (925, 1020), (170, 1120), (890, 1300)]
     items = [(t, *spots[i % len(spots)], True) for i, t in enumerate(hits_w)] + \
             [(t, 540 + 60 * (-1) ** i, (800, 900, 760, 860)[i % 4], False) for i, t in enumerate(hits_b)]
@@ -740,8 +762,8 @@ def bounce(pics, p):
         amp = np.zeros(H, np.float32)
         ys = np.arange(H, dtype=np.float32)
         for t, x, y, wh in items:
-            if not wh and t <= f < t + 26:
-                age = (f - t) / 26
+            if not wh and t == gulp and t <= f < t + glen:
+                age = (f - t) / glen
                 yb = y + 60 + 1250 * age ** 1.5
                 amp += 88 * math.sin(math.pi * min(age * 2.2 + 0.12, 1) * 0.5) * (1 - age ** 3) * np.exp(-(ys - yb) ** 2 / (2 * 105 ** 2))
         if amp.max() > 0.5:
