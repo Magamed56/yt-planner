@@ -24,11 +24,23 @@
  ],
  "sfx": [
   {
+   "file": "../audio/sfx/hall.wav",
+   "at": 0,
+   "to": 6.1,
+   "loop": true,
+   "gain": -14,
+   "duck": true,
+   "fade": [
+    0.3,
+    0.5
+   ]
+  },
+  {
    "file": "../audio/sfx/belt.wav",
    "at": 0,
    "to": 6.1,
    "loop": true,
-   "gain": -17,
+   "gain": -20,
    "duck": true,
    "fade": [
     0.3,
@@ -354,5 +366,6 @@
    33.56,
    "на *свою* ветку"
   ]
- ]
+ ],
+ "_cut": "Видео: 0–2,3 с картинка s01 (stills.py), 2,3–4,3 с 3D «шторки», 4,3–6,0 с картинка s02, дальше 3D. Склейка — build/cut.sh"
 }

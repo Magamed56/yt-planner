@@ -1,0 +1,464 @@
+{
+ "file": "bubble-en-q.mp4",
+ "narrator": "audio/voice/bubble-en-main-q.wav",
+ "narrator_sha1": "5a2ccf903c34066f2a701e10734a2ab640e3976f",
+ "puck": "audio/voice/bubble-en-second.wav",
+ "cuts": [
+  [
+   3.84,
+   3.93
+  ],
+  [
+   5.19,
+   5.57
+  ],
+  [
+   7.42,
+   8.11
+  ],
+  [
+   10.35,
+   11.19
+  ],
+  [
+   13.645,
+   13.905
+  ],
+  [
+   15.06,
+   15.66
+  ],
+  [
+   18.77,
+   18.86
+  ],
+  [
+   22.15,
+   22.86
+  ],
+  [
+   23.855,
+   24.235
+  ]
+ ],
+ "a_end": 25.46,
+ "split": 27.2,
+ "speech_end": 28.67,
+ "puck_from": 0.0,
+ "puck_len": 1.74,
+ "puck_gap": 0.22,
+ "b_gap": 0.45,
+ "tail": 0.85,
+ "segments": [
+  {
+   "clip": "overlays/hook-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 3.31
+   }
+  },
+  {
+   "clip": "overlays/b01-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 6.78
+   }
+  },
+  {
+   "clip": "overlays/front.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 11.24,
+    "d": -0.05
+   }
+  },
+  {
+   "clip": "overlays/globe-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 15.8,
+    "d": -0.05
+   }
+  },
+  {
+   "clip": "overlays/heat-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 22.9,
+    "d": -0.05
+   }
+  },
+  {
+   "clip": "overlays/fast.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "at": "puck",
+    "d": -0.05
+   }
+  },
+  {
+   "clip": "overlays/b06.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "at": "puck_end",
+    "d": -0.12
+   }
+  },
+  {
+   "clip": "overlays/shatter.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "at": "b",
+    "d": 0.22
+   }
+  },
+  {
+   "clip": "overlays/b07.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/bubble-wind.wav",
+   "at": 0.0,
+   "gain": -18
+  },
+  {
+   "file": "audio/sfx/bubble-crackle.wav",
+   "at": {
+    "src": 6.78,
+    "d": 0.7
+   },
+   "gain": -12
+  },
+  {
+   "file": "audio/sfx/bubble-chime.wav",
+   "at": {
+    "src": 11.24,
+    "d": -0.14
+   },
+   "gain": -13
+  },
+  {
+   "file": "audio/sfx/bubble-chime.wav",
+   "at": {
+    "at": "a_end",
+    "d": -0.02
+   },
+   "gain": -15,
+   "rate": 1.19
+  },
+  {
+   "file": "audio/sfx/bubble-crack.wav",
+   "at": {
+    "at": "puck_end",
+    "d": 0.0
+   },
+   "gain": -4
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "What happens to a\\Nsoap bubble in\\N*freezing cold?*",
+  "until": {
+   "src": 3.24
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.0
+  },
+  "to": {
+   "src": 3.03
+  },
+  "text": "What happens to a soap bubble in freezing cold?"
+ },
+ "captions": [
+  [
+   {
+    "src": 3.31,
+    "d": -0.05
+   },
+   "It’s *four* below zero"
+  ],
+  [
+   {
+    "src": 5.62,
+    "d": -0.05
+   },
+   "I set"
+  ],
+  [
+   {
+    "src": 5.95,
+    "d": 0.03
+   },
+   "a *soap bubble*"
+  ],
+  [
+   {
+    "src": 6.75,
+    "d": 0.03
+   },
+   "on the *snow*"
+  ],
+  [
+   {
+    "src": 8.31,
+    "d": -0.05
+   },
+   "*Frost* patterns creep up"
+  ],
+  [
+   {
+    "src": 9.55,
+    "d": 0.03
+   },
+   "from the *bottom*"
+  ],
+  [
+   {
+    "src": 11.24,
+    "d": -0.05
+   },
+   "Then the *crystals*"
+  ],
+  [
+   {
+    "src": 12.05,
+    "d": -0.05
+   },
+   "*break* loose"
+  ],
+  [
+   {
+    "src": 12.59,
+    "d": 0.03
+   },
+   "and *swirl* around"
+  ],
+  [
+   {
+    "src": 14.05,
+    "d": -0.05
+   },
+   "like a *snow globe!*"
+  ],
+  [
+   {
+    "src": 15.8,
+    "d": -0.05
+   },
+   "*Freezing* actually"
+  ],
+  [
+   {
+    "src": 16.99,
+    "d": 0.03
+   },
+   "*warms* the bottom"
+  ],
+  [
+   {
+    "src": 17.95,
+    "d": 0.03
+   },
+   "of the bubble"
+  ],
+  [
+   {
+    "src": 19.02,
+    "d": -0.05
+   },
+   "So the film"
+  ],
+  [
+   {
+    "src": 19.79,
+    "d": 0.03
+   },
+   "flows *upward*"
+  ],
+  [
+   {
+    "src": 20.51,
+    "d": 0.03
+   },
+   "and carries"
+  ],
+  [
+   {
+    "src": 21.15,
+    "d": 0.03
+   },
+   "the *ice* along"
+  ],
+  [
+   {
+    "src": 22.9,
+    "d": -0.05
+   },
+   "A few *seconds*"
+  ],
+  [
+   {
+    "src": 24.38,
+    "d": -0.05
+   },
+   "and it’s a *ball*"
+  ],
+  [
+   {
+    "src": 24.99,
+    "d": 0.03
+   },
+   "of *ice*",
+   {
+    "end": {
+     "src": 25.46,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "*Whoa!*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": 1.13
+   },
+   "Can I *touch* it?",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": {
+     "at": "puck_end",
+     "d": 0.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 27.26,
+    "d": -0.05
+   },
+   "That was"
+  ],
+  [
+   {
+    "src": 27.55,
+    "d": 0.03
+   },
+   "my *best* bubble",
+   {
+    "end": {
+     "src": 28.67,
+     "d": 0.45
+    }
+   }
+  ]
+ ],
+ "_notes": [
+  "lead_in.py: вопрос 3.03 с + пауза 0.28 с, выброшено с начала дубля 0.0 с, времена сдвинуты на 3.31 с; на вопросе — первый кадр клипа с лёгким отъездом; если этот кадр тёмный или пустой, поставь другой",
+  "Английская версия: клипы b01, globe, heat нарисованы под английские времена (блок _draw), остальные общие с русской.",
+  "На значке −4° — это «four below zero» по Фаренгейту (≈ −20 °C)."
+ ],
+ "_draw": {
+  "tag": "en",
+  "b01": {
+   "len": 3.5,
+   "low": -4,
+   "breath": [
+    [
+     0.0,
+     0.75
+    ],
+    [
+     1.35,
+     2.0
+    ],
+    [
+     2.5,
+     3.1
+    ]
+   ]
+  },
+  "globe": {
+   "len": 4.2,
+   "first": 0.5,
+   "full": 2.2
+  },
+  "heat": {
+   "len": 6.7,
+   "warm": 1.0,
+   "flow": 3.3,
+   "ice": 4.7
+  },
+  "hook": {
+   "len": 3.6,
+   "keys": [
+    [
+     0.0,
+     0.25
+    ],
+    [
+     0.8,
+     0.32
+    ],
+    [
+     1.3,
+     0.34
+    ],
+    [
+     3.4,
+     0.48
+    ]
+   ]
+  }
+ }
+}

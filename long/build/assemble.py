@@ -32,7 +32,7 @@ FONT_FILE = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 cfg_path = Path(sys.argv[1]).resolve()
 CFG = json.loads(cfg_path.read_text(encoding="utf-8"))
 BASE = cfg_path.parent
-S = {"size": 68, "bottom": 84, "outline": 5, "shadow": 2, "maxw": 1500, **CFG.get("style", {})}
+S = {"size": 80, "bottom": 80, "outline": 7, "shadow": 3, "maxw": 1560, **CFG.get("style", {})}
 
 
 def path(p):
