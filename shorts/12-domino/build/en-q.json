@@ -1,0 +1,499 @@
+{
+ "file": "domino-en-q.mp4",
+ "narrator": "audio/voice/domino-en-main-q.wav",
+ "narrator_sha1": "030b1bc0e8ccfd76770f1419b2d808e413691c82",
+ "puck": "audio/voice/domino-en-second.wav",
+ "cuts": [],
+ "a_end": 28.24,
+ "split": 28.68,
+ "speech_end": 29.31,
+ "puck_from": 0,
+ "puck_len": 1.75,
+ "puck_gap": 0.62,
+ "b_gap": 0.38,
+ "tail": 1.3,
+ "segments": [
+  {
+   "clip": "overlays/hook-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 3.2917
+  },
+  {
+   "clip": "overlays/tap-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 6.3333
+  },
+  {
+   "clip": "overlays/chain-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 18.4583
+  },
+  {
+   "clip": "overlays/boom-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 22.2917
+  },
+  {
+   "clip": "overlays/city-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 26.125
+  },
+  {
+   "clip": "overlays/only-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 28.75
+  },
+  {
+   "clip": "overlays/friend-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 30.8333
+  },
+  {
+   "clip": "overlays/final-en.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/domino-tok00.wav",
+   "at": 0.66,
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/domino-pull.wav",
+   "at": 1.65,
+   "gain": -16
+  },
+  {
+   "file": "audio/sfx/domino-land.wav",
+   "at": 2.63,
+   "gain": -11
+  },
+  {
+   "file": "audio/sfx/domino-ping.wav",
+   "at": 4.74,
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/domino-tok00.wav",
+   "at": 5.68,
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/domino-tok01.wav",
+   "at": 5.94,
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/domino-tok02.wav",
+   "at": 7.27,
+   "gain": -9
+  },
+  {
+   "file": "audio/sfx/domino-tok03.wav",
+   "at": 8.5,
+   "gain": -4
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 9.86,
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 11.77,
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/domino-glow.wav",
+   "at": 13.47,
+   "gain": -26,
+   "len": 2.39
+  },
+  {
+   "file": "audio/sfx/domino-rise.wav",
+   "at": 14.38,
+   "gain": -27,
+   "rate": 0.763
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 17.0,
+   "gain": -8
+  },
+  {
+   "file": "audio/sfx/domino-spark.wav",
+   "at": 17.0,
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/domino-tok02.wav",
+   "at": 18.529,
+   "gain": -17.6
+  },
+  {
+   "file": "audio/sfx/domino-tok03.wav",
+   "at": 18.662,
+   "gain": -16.9
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 18.783,
+   "gain": -16.2
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 18.893,
+   "gain": -15.5
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 18.993,
+   "gain": -14.8
+  },
+  {
+   "file": "audio/sfx/domino-tok07.wav",
+   "at": 19.084,
+   "gain": -14.1
+  },
+  {
+   "file": "audio/sfx/domino-tok08.wav",
+   "at": 19.166,
+   "gain": -13.4
+  },
+  {
+   "file": "audio/sfx/domino-tok09.wav",
+   "at": 19.241,
+   "gain": -12
+  },
+  {
+   "file": "audio/sfx/domino-tok10.wav",
+   "at": 19.705,
+   "gain": -10.0
+  },
+  {
+   "file": "audio/sfx/domino-tok11.wav",
+   "at": 20.111,
+   "gain": -8.0
+  },
+  {
+   "file": "audio/sfx/domino-tok12.wav",
+   "at": 20.43,
+   "gain": -6.0
+  },
+  {
+   "file": "audio/sfx/domino-boom.wav",
+   "at": 21.15,
+   "gain": 1.5
+  },
+  {
+   "file": "audio/sfx/domino-wind.wav",
+   "at": 21.28,
+   "gain": -12
+  },
+  {
+   "file": "audio/sfx/domino-tok03.wav",
+   "at": 22.38,
+   "gain": -21.0
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 22.501,
+   "gain": -20.6
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 22.623,
+   "gain": -20.2
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 22.744,
+   "gain": -19.8
+  },
+  {
+   "file": "audio/sfx/domino-tok07.wav",
+   "at": 22.866,
+   "gain": -19.4
+  },
+  {
+   "file": "audio/sfx/domino-tok08.wav",
+   "at": 22.987,
+   "gain": -19.0
+  },
+  {
+   "file": "audio/sfx/domino-tok09.wav",
+   "at": 23.109,
+   "gain": -18.6
+  },
+  {
+   "file": "audio/sfx/domino-slab.wav",
+   "at": 23.23,
+   "gain": -9
+  },
+  {
+   "file": "audio/sfx/domino-city.wav",
+   "at": 22.28,
+   "gain": -25,
+   "len": 3.84
+  },
+  {
+   "file": "audio/sfx/domino-tok00.wav",
+   "at": 27.4,
+   "gain": -5
+  },
+  {
+   "file": "audio/sfx/domino-tok01.wav",
+   "at": 27.55,
+   "gain": -22.0
+  },
+  {
+   "file": "audio/sfx/domino-tok02.wav",
+   "at": 27.61,
+   "gain": -23.4
+  },
+  {
+   "file": "audio/sfx/domino-tok03.wav",
+   "at": 27.67,
+   "gain": -24.8
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 27.73,
+   "gain": -26.2
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 27.79,
+   "gain": -27.6
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 27.85,
+   "gain": -29.0
+  },
+  {
+   "file": "audio/sfx/domino-tok07.wav",
+   "at": 27.91,
+   "gain": -30.4
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 28.59,
+   "gain": -15,
+   "pan": [
+    1.0,
+    0.25
+   ]
+  },
+  {
+   "file": "audio/sfx/domino-strain.wav",
+   "at": 30.97,
+   "gain": -19,
+   "pan": [
+    0.7,
+    1.0
+   ]
+  },
+  {
+   "file": "audio/sfx/domino-strain.wav",
+   "at": 31.64,
+   "gain": -15,
+   "pan": [
+    0.7,
+    1.0
+   ],
+   "len": 0.5
+  },
+  {
+   "file": "audio/sfx/domino-dive.wav",
+   "at": 31.9,
+   "gain": -19
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "How can a *tiny*\\Ndomino knock down\\Na *giant* one?",
+  "until": 3.28
+ },
+ "first_line": {
+  "from": 0.0,
+  "to": 2.98,
+  "text": "How can a tiny domino knock down a giant one?"
+ },
+ "captions": [
+  [
+   3.33,
+   "I tap a *domino*"
+  ],
+  [
+   4.36,
+   "*smaller* than"
+  ],
+  [
+   4.76,
+   "my *fingernail*",
+   {
+    "end": 5.41
+   }
+  ],
+  [
+   5.69,
+   "*Tick!*",
+   {
+    "size": 160,
+    "end": 6.06
+   }
+  ],
+  [
+   6.39,
+   "The next one is"
+  ],
+  [
+   7.12,
+   "*one and a half* times bigger",
+   {
+    "end": 8.4
+   }
+  ],
+  [
+   8.75,
+   "And the *next*",
+   {
+    "end": 9.74
+   }
+  ],
+  [
+   10.13,
+   "And the *next!*",
+   {
+    "end": 11.74
+   }
+  ],
+  [
+   12.03,
+   "A standing domino"
+  ],
+  [
+   13.15,
+   "already holds *energy*"
+  ],
+  [
+   14.43,
+   "somebody *lifted* it",
+   {
+    "end": 15.73
+   }
+  ],
+  [
+   15.96,
+   "*Falling,*"
+  ],
+  [
+   16.59,
+   "it *passes* that on",
+   {
+    "end": 18.18
+   }
+  ],
+  [
+   18.47,
+   "The *bigger* the domino"
+  ],
+  [
+   19.85,
+   "the *bigger* the hit!",
+   {
+    "end": 21.16
+   }
+  ],
+  [
+   22.48,
+   "Number *twenty-nine*"
+  ],
+  [
+   23.3,
+   "would be as tall as"
+  ],
+  [
+   24.18,
+   "the *Empire State* Building",
+   {
+    "end": 25.74
+   }
+  ],
+  [
+   26.19,
+   "And I only tapped"
+  ],
+  [
+   27.25,
+   "the *first* one",
+   {
+    "end": 28.36
+   }
+  ],
+  [
+   28.84,
+   "Who's gonna set",
+   {
+    "tag": "{\\frz4}",
+    "size": 130
+   }
+  ],
+  [
+   29.7,
+   "them back *up?*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": 30.81
+   }
+  ],
+  [
+   31.0,
+   "*Whoever* asked",
+   {
+    "end": 32.02
+   }
+  ]
+ ],
+ "_notes": [
+  "Файл пишет build/cfg.py по словам дубля — руками не править: поправки времён — в build/tune-<язык>.json.",
+  "Видеоряд целиком из клипов build/draw.py (overlays/*.mp4), времена событий — times-<язык>-q.json.",
+  "Паузы дубля: внутри фраз вырезано 1.04 с (2 пауз); перед «Tick» 0.64→0.45; перед «The» 0.83→0.50; перед «And» 0.59→0.56; перед «A» 0.16→0.46; перед «The» 0.48→0.46; перед «Number» 0.59→1.42; перед «And» 0.67→0.62; перед «Whoever» 0.33→0.50. Голос не ускорен."
+ ]
+}

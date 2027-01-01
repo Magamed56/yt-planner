@@ -1,0 +1,489 @@
+{
+ "file": "domino-ru-q.mp4",
+ "narrator": "audio/voice/domino-ru-main-q.wav",
+ "narrator_sha1": "578614344b65897fc58063adc710f7e01ac16f90",
+ "puck": "audio/voice/domino-ru-second.wav",
+ "cuts": [],
+ "a_end": 29.14,
+ "split": 30.4,
+ "speech_end": 31.2,
+ "puck_from": 0,
+ "puck_len": 1.16,
+ "puck_gap": 0.62,
+ "b_gap": 0.38,
+ "tail": 1.3,
+ "segments": [
+  {
+   "clip": "overlays/hook.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 3.7083
+  },
+  {
+   "clip": "overlays/tap.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 8.25
+  },
+  {
+   "clip": "overlays/chain.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 20.5
+  },
+  {
+   "clip": "overlays/boom.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 24.0
+  },
+  {
+   "clip": "overlays/city.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 27.3333
+  },
+  {
+   "clip": "overlays/only.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 29.6667
+  },
+  {
+   "clip": "overlays/friend.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 31.1667
+  },
+  {
+   "clip": "overlays/final.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/domino-tok00.wav",
+   "at": 0.66,
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/domino-pull.wav",
+   "at": 2.01,
+   "gain": -16
+  },
+  {
+   "file": "audio/sfx/domino-land.wav",
+   "at": 2.99,
+   "gain": -11
+  },
+  {
+   "file": "audio/sfx/domino-ping.wav",
+   "at": 6.79,
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/domino-tok00.wav",
+   "at": 7.6,
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/domino-tok01.wav",
+   "at": 7.86,
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/domino-tok02.wav",
+   "at": 9.22,
+   "gain": -9
+  },
+  {
+   "file": "audio/sfx/domino-tok03.wav",
+   "at": 10.2,
+   "gain": -4
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 11.64,
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 13.87,
+   "gain": -3
+  },
+  {
+   "file": "audio/sfx/domino-glow.wav",
+   "at": 15.59,
+   "gain": -26,
+   "len": 2.49
+  },
+  {
+   "file": "audio/sfx/domino-rise.wav",
+   "at": 16.54,
+   "gain": -27,
+   "rate": 0.709
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 19.11,
+   "gain": -8
+  },
+  {
+   "file": "audio/sfx/domino-spark.wav",
+   "at": 19.11,
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 20.493,
+   "gain": -16.2
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 20.603,
+   "gain": -15.5
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 20.703,
+   "gain": -14.8
+  },
+  {
+   "file": "audio/sfx/domino-tok07.wav",
+   "at": 20.794,
+   "gain": -14.1
+  },
+  {
+   "file": "audio/sfx/domino-tok08.wav",
+   "at": 20.876,
+   "gain": -13.4
+  },
+  {
+   "file": "audio/sfx/domino-tok09.wav",
+   "at": 20.951,
+   "gain": -12
+  },
+  {
+   "file": "audio/sfx/domino-tok10.wav",
+   "at": 21.415,
+   "gain": -10.0
+  },
+  {
+   "file": "audio/sfx/domino-tok11.wav",
+   "at": 21.821,
+   "gain": -8.0
+  },
+  {
+   "file": "audio/sfx/domino-tok12.wav",
+   "at": 22.14,
+   "gain": -6.0
+  },
+  {
+   "file": "audio/sfx/domino-boom.wav",
+   "at": 22.86,
+   "gain": 1.5
+  },
+  {
+   "file": "audio/sfx/domino-wind.wav",
+   "at": 22.99,
+   "gain": -12
+  },
+  {
+   "file": "audio/sfx/domino-tok03.wav",
+   "at": 24.09,
+   "gain": -21.0
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 24.223,
+   "gain": -20.6
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 24.356,
+   "gain": -20.2
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 24.489,
+   "gain": -19.8
+  },
+  {
+   "file": "audio/sfx/domino-tok07.wav",
+   "at": 24.621,
+   "gain": -19.4
+  },
+  {
+   "file": "audio/sfx/domino-tok08.wav",
+   "at": 24.754,
+   "gain": -19.0
+  },
+  {
+   "file": "audio/sfx/domino-tok09.wav",
+   "at": 24.887,
+   "gain": -18.6
+  },
+  {
+   "file": "audio/sfx/domino-slab.wav",
+   "at": 25.02,
+   "gain": -9
+  },
+  {
+   "file": "audio/sfx/domino-city.wav",
+   "at": 23.99,
+   "gain": -25,
+   "len": 3.35
+  },
+  {
+   "file": "audio/sfx/domino-tok00.wav",
+   "at": 28.72,
+   "gain": -5
+  },
+  {
+   "file": "audio/sfx/domino-tok01.wav",
+   "at": 28.87,
+   "gain": -22.0
+  },
+  {
+   "file": "audio/sfx/domino-tok02.wav",
+   "at": 28.93,
+   "gain": -23.4
+  },
+  {
+   "file": "audio/sfx/domino-tok03.wav",
+   "at": 28.99,
+   "gain": -24.8
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 29.05,
+   "gain": -26.2
+  },
+  {
+   "file": "audio/sfx/domino-tok05.wav",
+   "at": 29.11,
+   "gain": -27.6
+  },
+  {
+   "file": "audio/sfx/domino-tok06.wav",
+   "at": 29.17,
+   "gain": -29.0
+  },
+  {
+   "file": "audio/sfx/domino-tok07.wav",
+   "at": 29.23,
+   "gain": -30.4
+  },
+  {
+   "file": "audio/sfx/domino-tok04.wav",
+   "at": 29.49,
+   "gain": -15,
+   "pan": [
+    1.0,
+    0.25
+   ]
+  },
+  {
+   "file": "audio/sfx/domino-strain.wav",
+   "at": 31.28,
+   "gain": -19,
+   "pan": [
+    0.7,
+    1.0
+   ]
+  },
+  {
+   "file": "audio/sfx/domino-strain.wav",
+   "at": 32.12,
+   "gain": -15,
+   "pan": [
+    0.7,
+    1.0
+   ],
+   "len": 0.5
+  },
+  {
+   "file": "audio/sfx/domino-dive.wav",
+   "at": 32.38,
+   "gain": -19
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Как *маленькая*\\Nкостяшка повалит\\N*огромную*?",
+  "until": 3.7
+ },
+ "first_line": {
+  "from": 0.0,
+  "to": 3.4,
+  "text": "Как маленькая костяшка домино может повалить огромную?"
+ },
+ "captions": [
+  [
+   3.75,
+   "Толкаю *пальцем*"
+  ],
+  [
+   5.09,
+   "костяшку домино"
+  ],
+  [
+   6.41,
+   "*меньше* ногтя",
+   {
+    "end": 7.33
+   }
+  ],
+  [
+   7.61,
+   "*Тук!*",
+   {
+    "size": 160,
+    "end": 7.99
+   }
+  ],
+  [
+   8.32,
+   "Следующая"
+  ],
+  [
+   8.95,
+   "в *полтора* раза больше",
+   {
+    "end": 10.08
+   }
+  ],
+  [
+   10.47,
+   "И *следующая*",
+   {
+    "end": 11.52
+   }
+  ],
+  [
+   11.91,
+   "И *следующая!*",
+   {
+    "end": 13.84
+   }
+  ],
+  [
+   14.13,
+   "Стоячая костяшка"
+  ],
+  [
+   15.27,
+   "уже хранит *энергию*"
+  ],
+  [
+   16.59,
+   "её ведь *подняли*",
+   {
+    "end": 17.98
+   }
+  ],
+  [
+   18.15,
+   "Падая, она"
+  ],
+  [
+   18.94,
+   "*отдаёт* её соседке",
+   {
+    "end": 20.32
+   }
+  ],
+  [
+   20.53,
+   "И чем *больше* костяшка"
+  ],
+  [
+   21.86,
+   "тем *сильнее* удар!",
+   {
+    "end": 22.87
+   }
+  ],
+  [
+   24.19,
+   "*Двадцать девятая*"
+  ],
+  [
+   25.31,
+   "была бы ростом"
+  ],
+  [
+   26.27,
+   "с *небоскрёб*",
+   {
+    "end": 26.96
+   }
+  ],
+  [
+   27.41,
+   "А толкал я"
+  ],
+  [
+   28.37,
+   "только *первую*",
+   {
+    "end": 29.26
+   }
+  ],
+  [
+   29.74,
+   "А *обратно*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130
+   }
+  ],
+  [
+   30.317,
+   "кто *поставит?*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": 31.12
+   }
+  ],
+  [
+   31.31,
+   "Тот, кто *спросил*",
+   {
+    "end": 32.5
+   }
+  ]
+ ],
+ "_notes": [
+  "Файл пишет build/cfg.py по словам дубля — руками не править: поправки времён — в build/tune-<язык>.json.",
+  "Видеоряд целиком из клипов build/draw.py (overlays/*.mp4), времена событий — times-<язык>-q.json.",
+  "Паузы дубля: перед «Тук» 0.85→0.45; перед «Следующая» 0.64→0.50; перед «И» 0.73→0.56; перед «И» 0.63→0.56; перед «Стоячая» 0.10→0.46; перед «Падая» 0.15→0.34; перед «Двадцать» 0.33→1.42; перед «А» 0.88→0.62. Голос не ускорен."
+ ]
+}
