@@ -38,9 +38,9 @@ for d in ("audio/voice", "build"):
 HEARD = json.loads(Path(a.words).read_text(encoding="utf-8"))
 
 # ---------- паузы между репликами и внутри них, с ----------
-GAP = {"q": 0.36, "yes": 0.28, "what": 0.62, "prophet": 0.50, "meaning": 0.60, "hadith": 1.25, "home": 0.62}      # после реплики
-TAIL = 2.35                                      # тишина в конце: здесь появляется источник
-INNER = {"q": 0.30, "yes": 0.48, "what": 0.3, "prophet": None, "meaning": 0.4, "hadith": 0.50, "home": 0.5, "aim": 0.5}     # длиннее — ужать; None — не трогать
+GAP = {"q": 0.70, "yes": 0.50, "what": 0.90, "prophet": 0.90, "meaning": 1.00, "hadith": 2.10, "home": 1.15}      # после реплики
+TAIL = 3.40                                      # тишина в конце: здесь появляется источник
+INNER = {"q": 0.40, "yes": 0.66, "what": 0.3, "prophet": None, "meaning": 0.6, "hadith": 0.90, "home": 0.7, "aim": 0.7}     # длиннее — ужать; None — не трогать
 
 
 # ---------- слова сценария во времени записи ----------
