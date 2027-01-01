@@ -1,0 +1,57 @@
+{
+ "id": "transfer", "lang": "ru",
+ "voice": {"main": "../audio/voice/suitcase-transfer-ru-main.wav", "second": "../audio/voice/suitcase-transfer-ru-second.wav"},
+ "words": {"main": "../words/suitcase-transfer-ru-main.json", "second": "../words/suitcase-transfer-ru-second.json"},
+ "lead": 0.35, "tail": 0.55,
+ "lines": [
+  {"speaker": "main", "text": "А теперь — | {@most}самое *опасное* место. | {@belt}Не лента. | {@jet}Не самолёт. | {+0.2}{@transfer}*Пересадка!* | {+0.3}{@you}У тебя | {@you40}*сорок минут* — | {@him}и у него | {@him40}*сорок минут*. | {@yourun}*Ты* бежишь. | {@hruns}И *он* бежит: | {@offjet}из самолёта | {@onbelt}на ленту, | {@offbelt}с ленты | {@laser}под *лазер*, | {@fast}и бегом | {@newjet}к *новому самолёту*. | {+0.3}{@late}Кто-то | *не успевает*. | {+0.5}{@almost}Почти | {@four}*четыре* беды | с багажом | {@ten}из *десяти* | {@happen}случаются | {@here}*именно здесь*."},
+  {"speaker": "second", "gap": 0.6, "pan": 0.32, "gain": -1, "text": "{@phew}Фух… | {@made}Мы *успели!* | {@whatof}А *чемодан?*"},
+  {"speaker": "main", "gap": 0.7, "text": "{@this}Вот это… | {@soon}мы сейчас | {@know}и *узнаем*."}
+ ],
+ "timelines": {
+  "../scene-transfer/timeline-ru.json": {"origin": "him-0.15", "start": "him-0.15", "wall": "onbelt+0.25", "scan": "laser+0.2", "fork": "fast+0.1", "race": "newjet", "merge": "newjet+0.8", "final": "late-0.1", "stop": "late+1.0", "end": "almost+0.1"}
+ },
+ "shots": [
+  {"at": 0, "clip": "../render/transfer-ru-alarm.mp4", "from": 0},
+  {"at": "transfer-0.1", "clip": "../render/transfer-ru-burst.mp4", "from": 0},
+  {"at": "you-0.1", "clip": "../render/transfer-ru-split.mp4", "from": 0},
+  {"at": "almost-0.1", "clip": "../render/transfer-ru-ten.mp4", "from": 0},
+  {"at": "phew-0.25", "clip": "../render/transfer-ru-gate.mp4", "from": 0}
+ ],
+ "sfx": [
+  {"file": "../audio/sfx/transfer_alarm.wav", "at": 0, "to": "belt", "loop": true, "gain": -15, "duck": true, "fade": [0.2, 0.2]},
+  {"file": "../audio/sfx/belt.wav", "at": 0, "to": "belt", "loop": true, "gain": -20, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/transfer_boom.wav", "at": "most-0.1", "gain": -12},
+  {"file": "../audio/sfx/belt.wav", "at": "belt-0.1", "to": "jet", "loop": true, "gain": -12, "duck": true, "fade": [0.05, 0.1]},
+  {"file": "../audio/sfx/deny.wav", "at": "belt+0.3", "gain": -14},
+  {"file": "../audio/sfx/apron.wav", "at": "jet-0.1", "to": "transfer", "loop": true, "gain": -16, "duck": true, "fade": [0.05, 0.1]},
+  {"file": "../audio/sfx/tug.wav", "at": "jet-0.1", "to": "transfer", "loop": true, "gain": -14, "duck": true, "fade": [0.05, 0.1]},
+  {"file": "../audio/sfx/deny.wav", "at": "jet+0.33", "gain": -14},
+  {"file": "../audio/sfx/transfer_boom.wav", "at": "transfer-0.1", "gain": -11},
+  {"file": "../audio/sfx/whoosh.wav", "at": "transfer-0.15", "gain": -9},
+  {"file": "../audio/sfx/hall.wav", "at": "transfer-0.1", "to": "hruns", "loop": true, "gain": -19, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/transfer_steps.wav", "at": "transfer-0.1", "to": "hruns+0.2", "loop": true, "gain": -12, "duck": true, "fade": [0.02, 0.25], "pan": -0.2},
+  {"file": "../audio/sfx/whoosh.wav", "at": "you-0.1", "gain": -12, "pan": 0.3},
+  {"file": "../audio/sfx/latch.wav", "at": "you40-0.05", "gain": -15, "pan": -0.35},
+  {"file": "../audio/sfx/latch.wav", "at": "him40-0.05", "gain": -15, "pan": 0.35},
+  {"file": "../audio/sfx/belt.wav", "at": "him-0.15", "to": "late", "loop": true, "gain": -15, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/transfer_pulse.wav", "at": "yourun-0.1", "gain": -12},
+  {"file": "../audio/sfx/whoosh.wav", "at": "hruns-0.1", "gain": -11, "pan": 0.2},
+  {"file": "../audio/sfx/whoosh.wav", "at": "onbelt", "gain": -13},
+  {"file": "../audio/sfx/whoosh.wav", "at": "offbelt", "gain": -14, "pan": -0.4},
+  {"file": "../audio/sfx/laser.wav", "at": "laser+0.1", "gain": -19, "duck": true},
+  {"file": "../audio/sfx/pusher.wav", "at": "fast+0.1", "gain": -13, "pan": 0.3},
+  {"file": "../audio/sfx/whoosh.wav", "at": "newjet", "gain": -12},
+  {"file": "../audio/sfx/apron.wav", "at": "newjet+0.6", "to": "almost", "loop": true, "gain": -16, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/transfer_zero.wav", "at": "late+1.0", "gain": -11},
+  {"file": "../audio/sfx/transfer_boom.wav", "at": "late+1.0", "gain": -14},
+  {"file": "../audio/sfx/belt.wav", "at": "almost-0.1", "to": "phew-0.2", "loop": true, "gain": -13, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/transfer_ten.wav", "at": "almost-0.1", "gain": -8},
+  {"file": "../audio/sfx/latch.wav", "at": "ten-0.1", "gain": -13},
+  {"file": "../audio/sfx/transfer_boom.wav", "at": "here-0.05", "gain": -14},
+  {"file": "../audio/sfx/hall.wav", "at": "phew-0.25", "to": "END", "loop": true, "gain": -15, "duck": true, "fade": [0.2, 0.3]},
+  {"file": "../audio/sfx/transfer_pant.wav", "at": "phew-0.2", "gain": -5},
+  {"file": "../audio/sfx/transfer_rise.wav", "at": "this-0.15", "gain": -14}
+ ],
+ "out": "../out/chapters/transfer-ru.mp4"
+}

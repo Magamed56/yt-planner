@@ -1,0 +1,53 @@
+{
+ "id": "plane", "lang": "ru",
+ "voice": {"main": "../audio/voice/suitcase-plane-ru-main.wav", "second": "../audio/voice/suitcase-plane-ru-second.wav"},
+ "words": {"main": "../words/suitcase-plane-ru-main.json", "second": "../words/suitcase-plane-ru-second.json"},
+ "lead": 0.35, "tail": 0.7,
+ "lines": [
+  {"speaker": "main", "text": "{@ready}Рейс *готов*. | {@cart}*Тележка*, | {@air}свежий воздух — | {@jet}и *самолёт!* | {@big}В *большие* самолёты | багаж грузят | {@cont}*контейнерами*: | {@packed}сложили заранее, | {@closed}*закрыли*, | {+0.9}{@pushed}*задвинули*. | {+0.7}{@small}А в *маленьких* | всё честно. | {@loader}*Грузчик* | забирается внутрь | {@stacks}и складывает чемоданы | {@hands}*руками*. | {@one}Один | {@other}к другому. | {+0.1}{@tight}*Плотно*. | {+0.1}{@level}*Ровно*. | {+0.15}{@tetris}Это {@game}*тетрис!* | {+0.35}{@only}Только {@heavy}*тяжёлый*."},
+  {"speaker": "second", "gap": 0.6, "pan": 0.32, "gain": -1, "text": "{@there}*Вон он!* | {@ours}Наш! | {@waves}Он мне *машет!*"},
+  {"speaker": "main", "gap": 0.6, "text": "{@dont}Чемоданы | *не машут*. | {+0.3}{@was}Это была *бирка*."}
+ ],
+ "timelines": {
+  "../scene-load/timeline-ru.json": {"origin": "big-0.1", "pack": "big-0.1", "hero_in": "packed+0.1", "close": "closed-0.1", "lift": "closed+0.7", "roll_in": "pushed", "next": "small-0.6", "end": "small+0.1"}
+ },
+ "shots": [
+  {"at": 0, "clip": "../render/plane-ru-cart.mp4", "from": 0},
+  {"at": "big-0.1", "clip": "../render/plane-ru-3d.mp4", "from": 0},
+  {"at": "small-0.1", "clip": "../render/plane-ru-stack.mp4", "from": 0},
+  {"at": "game-0.05", "clip": "../render/plane-ru-tetris.mp4", "from": 0},
+  {"at": "there-0.1", "clip": "../render/plane-ru-window.mp4", "from": 0},
+  {"at": "waves-0.1", "clip": "../render/plane-ru-wave.mp4", "from": 0},
+  {"at": "dont-0.3", "clip": "../render/plane-ru-bye.mp4", "from": 0}
+ ],
+ "sfx": [
+  {"file": "../audio/sfx/apron.wav", "at": 0, "to": "big", "loop": true, "gain": -17, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/tug.wav", "at": 0, "to": "big", "loop": true, "gain": -13, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/whoosh.wav", "at": "big-0.15", "gain": -15},
+  {"file": "../audio/sfx/apron.wav", "at": "big-0.1", "to": "small", "loop": true, "gain": -8, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/plane_thunk1.wav", "at": "big+0.45", "gain": -16, "pan": -0.3},
+  {"file": "../audio/sfx/plane_thunk2.wav", "at": "big+1.05", "gain": -16, "pan": -0.1},
+  {"file": "../audio/sfx/plane_thunk3.wav", "at": "big+1.65", "gain": -16, "pan": 0.3},
+  {"file": "../audio/sfx/plane_thunk4.wav", "at": "packed+0.55", "gain": -11},
+  {"file": "../audio/sfx/plane_curtain.wav", "at": "closed-0.1", "gain": -10},
+  {"file": "../audio/sfx/lift.wav", "at": "closed+0.7", "gain": -14, "duck": true},
+  {"file": "../audio/sfx/rollers.wav", "at": "pushed", "gain": -11},
+  {"file": "../audio/sfx/latch.wav", "at": "pushed+1.1", "gain": -13},
+  {"file": "../audio/sfx/apron.wav", "at": "small-0.1", "to": "there", "loop": true, "gain": -9, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/whoosh.wav", "at": "hands-0.2", "gain": -20},
+  {"file": "../audio/sfx/plane_thunk1.wav", "at": "one+0.12", "gain": -8, "pan": 0.3},
+  {"file": "../audio/sfx/plane_thunk2.wav", "at": "other+0.2", "gain": -8, "pan": 0.3},
+  {"file": "../audio/sfx/plane_thunk3.wav", "at": "tight+0.1", "gain": -8, "pan": 0.3},
+  {"file": "../audio/sfx/plane_thunk4.wav", "at": "level+0.1", "gain": -8, "pan": 0.45},
+  {"file": "../audio/sfx/plane_thunk2.wav", "at": "game-0.05", "gain": -8},
+  {"file": "../audio/sfx/plane_line.wav", "at": "game", "gain": -11},
+  {"file": "../audio/sfx/plane_creak.wav", "at": "heavy", "gain": -11},
+  {"file": "../audio/sfx/cabin.wav", "at": "there-0.15", "to": "waves", "loop": true, "gain": -8, "duck": true, "fade": [0.15, 0.2]},
+  {"file": "../audio/sfx/tug.wav", "at": "there-0.1", "to": "ours+0.6", "loop": true, "gain": -22, "duck": true, "fade": [0.3, 0.4], "pan": -0.5},
+  {"file": "../audio/sfx/apron.wav", "at": "waves-0.1", "to": "dont-0.3", "loop": true, "gain": -10, "duck": true, "fade": [0.1, 0.15]},
+  {"file": "../audio/sfx/plane_flutter.wav", "at": "waves-0.1", "gain": -11},
+  {"file": "../audio/sfx/cabin.wav", "at": "dont-0.35", "to": "END", "loop": true, "gain": -8, "duck": true, "fade": [0.15, 0.4]},
+  {"file": "../audio/sfx/plane_sad.wav", "at": "was+0.4", "gain": -11, "pan": -0.2}
+ ],
+ "out": "../out/chapters/plane-ru.mp4"
+}
