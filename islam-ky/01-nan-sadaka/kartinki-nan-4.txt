@@ -1,13 +1,25 @@
-НАН: 2 КАРТИНКИ «РАДОСТЬ СЕМЬИ» (вместо кадра с чайником)
-Зачем: на словах «Нанды үйдөгүлөр көрөт» показать, как родители и сестра радуются хлебу.
-Рисовать по порядку. Размер 1080×1920.
+НАН: 4 КАРТИНКИ ДЛЯ ВТОРОЙ ВЕРСИИ РОЛИКА
+Рисовать строго по порядку, по одной. Размер 1080×1920. Имена файлов не менять.
+Образцы приложены рядом: n13-ardi.png, n10b-table.png, 00-ardi-ky.png, 00-family-ky.png.
+Картинки 1 и 2 — спокойное лицо Арди в финале (главные). Картинки 3 и 4 — радость семьи вместо чайника.
+Перед отправкой проверить: по четыре пальца и одному большому на каждой видимой руке, ровные брови, взгляд не косит, волосы мамы закрыты, нет букв.
 
-■ 1. n14-joy.png
+■ 1. n13-ardi.png
+Приложить: прежний n13-ardi.png
+Запрос:
+Edit the attached image. Keep the camera, framing, room, lighting, clothes, hair, kalpak, hand, pose and character design exactly the same, pixel-aligned. Change only two things. First, the face: both eyebrows are relaxed and level, at the same height, none of them raised; both eyes are open equally, calm and kind, looking straight into the camera, with the irises centred in the eyes and parallel, not crossed; the mouth is closed in a soft, small, symmetrical smile, both corners at the same height. The expression is sincere, humble and peaceful, with no smirk, no irony and no sly look. Second, the blurred tablecloth in the background is plain white linen with a thin embroidered edge, with no checks or squares. Hands must be anatomically correct: the visible hand has exactly four fingers and one thumb. No text, no letters, no watermark. Vertical 9:16, 1080x1920.
+
+■ 2. n13b-ardi.png
+Приложить: НОВЫЙ n13-ardi.png из пункта 1 (не прежний)
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: his mouth is naturally half open in the middle of a quiet word, symmetrical, and both eyes are gently closed as in a blink. The eyebrows stay relaxed and level. Head, shoulders and the hand on his chest stay exactly where they were. Hands must be anatomically correct: the visible hand has exactly four fingers and one thumb. No text, no letters, no watermark. Vertical 9:16, 1080x1920.
+
+■ 3. n14-joy.png
 Приложить: 00-ardi-ky.png, 00-family-ky.png и готовый n10b-table.png (место, посуда, хлеб и свет)
 Запрос:
 The same family room, the same low round table with the plain white tablecloth with a thin embroidered edge, the same dishes, the same people, clothes and warm morning light as in the attached earlier frame n10b-table.png. A few moments later: the round flatbread in the centre of the table is already broken, and the family shares it. Camera at the eye level of the sitting people, a little closer than before, all four faces clearly visible. On the left in front sits the little sister in three-quarter view: she holds one piece of bread in both hands close to her chest and looks at Ardi with a big happy open smile. Behind the table on the left sits the father: he holds one piece of bread in his right hand just above the table and looks at Ardi with a warm proud smile; his other hand rests on his knee. In the centre sits the mother in the ivory headscarf that covers all her hair and neck: her hands are folded in her lap, she looks at Ardi with a tender smile. On the right kneels Ardi (the dark-haired boy from 00-ardi-ky.png, same face, age, freckles, hair and clothes, the same low rounded white Kyrgyz ak kalpak with a dark-blue turned-up brim): his hands rest on his knees, he looks at his little sister with a shy, sincere, happy smile, both eyebrows relaxed and level. Nobody looks at the camera. The rest of the bread lies on the cloth, whole side toward the camera, with the same smooth thick golden rim, dotted centre and a few sesame seeds. All faces are between 38% and 58% from the top. The whole kalpak is visible, and its tip is no higher than 27% from the top of the frame; above it there is only calm empty background. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no logos, no watermark, no halos, no supernatural light.
 
-■ 2. n14b-joy.png
-Приложить: готовый n14-joy.png
+■ 4. n14b-joy.png
+Приложить: готовый n14-joy.png из пункта 3
 Запрос:
 Edit the attached image. Keep the camera, framing, background, lighting, clothes, bread, hands, character design and everything else exactly the same, pixel-aligned; change only the faces: the little sister has just blinked and laughs happily with her eyes closed; the father's and the mother's eyes are gently closed as in a blink and their smiles are slightly wider; Ardi's eyes are gently closed as in a blink. Heads, shoulders and hands stay exactly where they were. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb. No text, no letters, no watermark. Vertical 9:16, 1080x1920.
