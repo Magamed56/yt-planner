@@ -1,0 +1,227 @@
+{
+  "about": [
+    "Указатель звуков, которые уже лежат в проекте. Файлы не скопированы и не перемещены — пути ведут туда, где они лежат.",
+    "Подключение в настройках монтажа (build/<язык>.json), блок \"sfx\": {\"file\": \"audio/sfx/pop.wav\", \"at\": {…}, \"gain\": -16}. Путь в настройках — от папки выпуска: нужный файл сначала кладётся в <выпуск>/audio/sfx/.",
+    "Громкости в поле gain — те, с которыми звук уже стоял в выпусках; на слух их проверял только владелец.",
+    "Лицензии чужих звуков взяты из shorts/mandarin/credits/credits.md и заново не проверялись (сети в сборочной сессии нет).",
+    "Пути — от корня репозитория. Синтезированные звуки можно не хранить: shorts/fx/sound.py делает их заново отсчёт в отсчёт."
+  ],
+  "sounds": [
+    {
+      "name": "footstep_carpet_000",
+      "file": "shorts/mandarin/audio/sfx/footstep_carpet_000.mp3",
+      "seconds": 0.209,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по ковру или мягкому полу: тихие шаги в комнате, герой крадётся",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "footstep_carpet_001",
+      "file": "shorts/mandarin/audio/sfx/footstep_carpet_001.mp3",
+      "seconds": 0.183,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по ковру или мягкому полу: тихие шаги в комнате, герой крадётся",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "footstep_carpet_002",
+      "file": "shorts/mandarin/audio/sfx/footstep_carpet_002.mp3",
+      "seconds": 0.183,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по ковру или мягкому полу: тихие шаги в комнате, герой крадётся",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось",
+      "note": "тот же звук, что footstep_carpet_001 (файлы совпадают байт в байт)"
+    },
+    {
+      "name": "footstep_carpet_003",
+      "file": "shorts/mandarin/audio/sfx/footstep_carpet_003.mp3",
+      "seconds": 0.183,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по ковру или мягкому полу: тихие шаги в комнате, герой крадётся",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "footstep_carpet_004",
+      "file": "shorts/mandarin/audio/sfx/footstep_carpet_004.mp3",
+      "seconds": 0.183,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по ковру или мягкому полу: тихие шаги в комнате, герой крадётся",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось",
+      "note": "тот же звук, что footstep_carpet_003 (файлы совпадают байт в байт)"
+    },
+    {
+      "name": "footstep_wood_000",
+      "file": "shorts/mandarin/audio/sfx/footstep_wood_000.mp3",
+      "seconds": 0.313,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по деревянному полу: обычная ходьба в доме, чётче и громче ковра",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "footstep_wood_001",
+      "file": "shorts/mandarin/audio/sfx/footstep_wood_001.mp3",
+      "seconds": 0.287,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по деревянному полу: обычная ходьба в доме, чётче и громче ковра",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "footstep_wood_002",
+      "file": "shorts/mandarin/audio/sfx/footstep_wood_002.mp3",
+      "seconds": 0.287,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по деревянному полу: обычная ходьба в доме, чётче и громче ковра",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "footstep_wood_003",
+      "file": "shorts/mandarin/audio/sfx/footstep_wood_003.mp3",
+      "seconds": 0.287,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по деревянному полу: обычная ходьба в доме, чётче и громче ковра",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "footstep_wood_004",
+      "file": "shorts/mandarin/audio/sfx/footstep_wood_004.mp3",
+      "seconds": 0.287,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "шаг по деревянному полу: обычная ходьба в доме, чётче и громче ковра",
+      "source": "npm-пакет game-sound-effects@0.2.6 (шаги — Kenney)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "squish-5",
+      "file": "shorts/mandarin/audio/sfx/squish-5.mp3",
+      "seconds": 0.313,
+      "format": "mp3, 44,1 кГц, моно",
+      "use": "влажный «чвяк»: сжатие мягкого или сочного (долька мандарина), комедийный акцент",
+      "source": "npm-пакет game-sound-effects@0.2.6",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "swish-soft",
+      "file": "shorts/mandarin/audio/sfx/swish-soft.flac",
+      "seconds": 0.223,
+      "format": "flac, 48 кГц, стерео",
+      "use": "мягкий взмах: смена кадра, появление карточки, быстрое движение предмета; в выпусках стоял с gain −2…−3 дБ, иногда с rate 0.8 или 1.12",
+      "source": "npm-пакет @fastmotion/sfx@0.7.0 (SFX Kit by Wyzowl)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось",
+      "copies": [
+        "shorts/01-orbit/audio/sfx/swish-soft.flac",
+        "shorts/02-reindeer/audio/sfx/swish-soft.flac"
+      ],
+      "note": "три одинаковых файла (байт в байт) в трёх выпусках"
+    },
+    {
+      "name": "swish-medium",
+      "file": "shorts/mandarin/audio/sfx/swish-medium.flac",
+      "seconds": 0.2,
+      "format": "flac, 48 кГц, стерео",
+      "use": "взмах покрепче: резкое движение, рывок, бросок",
+      "source": "npm-пакет @fastmotion/sfx@0.7.0 (SFX Kit by Wyzowl)",
+      "license": "CC0 1.0 — так записано в shorts/mandarin/credits/credits.md; заново по сети не сверялось"
+    },
+    {
+      "name": "pop",
+      "file": "shorts/03-grapes/audio/sfx/pop.wav",
+      "seconds": 0.16,
+      "format": "wav, 48 кГц, моно",
+      "use": "«поп» пузырька: появление цифры, значка, ягоды; в выпуске gain −16 дБ",
+      "source": "сгенерирован кодом проекта: shorts/03-grapes/build/draw.py; то же даёт shorts/fx/sound.py pop()",
+      "license": "своё, чужих записей нет"
+    },
+    {
+      "name": "bell",
+      "file": "shorts/03-grapes/audio/sfx/bell.wav",
+      "seconds": 0.95,
+      "format": "wav, 48 кГц, моно",
+      "use": "удар колокола или курантов: бой часов, «дзынь» на открытии; в выпуске gain −18 дБ, len 0.54",
+      "source": "сгенерирован кодом проекта: shorts/03-grapes/build/draw.py; то же даёт shorts/fx/sound.py bell()",
+      "license": "своё, чужих записей нет"
+    },
+    {
+      "name": "stamp-thud",
+      "file": "shorts/05-santa-code/audio/sfx/stamp-thud.wav",
+      "seconds": 0.085,
+      "format": "wav, 48 кГц, моно",
+      "use": "глухой стук: штемпель, печать, предмет лёг на стол; в выпуске gain −10…−11 дБ",
+      "source": "сгенерирован кодом проекта: shorts/05-santa-code/build/draw.py; то же даёт shorts/fx/sound.py thud()",
+      "license": "своё, чужих записей нет"
+    },
+    {
+      "name": "drip",
+      "file": "shorts/06-nose/overlays/drip.wav",
+      "seconds": 0.17,
+      "format": "wav, 48 кГц, моно",
+      "use": "капля упала в воду: капель, насморк, кран; в выпуске gain −16 дБ",
+      "source": "сгенерирован кодом проекта: shorts/06-nose/build/drip.py; то же даёт shorts/fx/sound.py drip()",
+      "license": "своё, чужих записей нет"
+    }
+  ],
+  "synth": {
+    "about": "Звуки, которых в виде файлов в проекте нет: их делает код. Команда пишет WAV 48 кГц моно с пиком −6 дБ в указанную папку.",
+    "make": "python3 -I shorts/fx/sound.py <папка> [pop bell thud drip whoosh click]",
+    "sounds": [
+      {
+        "name": "whoosh",
+        "function": "shorts/fx/sound.py whoosh()",
+        "seconds": 0.32,
+        "use": "взмах воздуха: пролёт камеры (микромир, макромир), быстрая панорама, въезд разделённого экрана",
+        "source": "сгенерирован кодом проекта",
+        "license": "своё, чужих записей нет",
+        "note": "новый звук; на слух никем не проверен"
+      },
+      {
+        "name": "click",
+        "function": "shorts/fx/sound.py click()",
+        "seconds": 0.045,
+        "use": "тихий щелчок: появление схемы, подписи, деления шкалы, смена цифры счётчика",
+        "source": "сгенерирован кодом проекта",
+        "license": "своё, чужих записей нет",
+        "note": "новый звук; на слух никем не проверен"
+      },
+      {
+        "name": "pop",
+        "function": "shorts/fx/sound.py pop()",
+        "seconds": 0.16,
+        "use": "см. pop выше",
+        "source": "сгенерирован кодом проекта",
+        "license": "своё, чужих записей нет"
+      },
+      {
+        "name": "bell",
+        "function": "shorts/fx/sound.py bell()",
+        "seconds": 0.95,
+        "use": "см. bell выше",
+        "source": "сгенерирован кодом проекта",
+        "license": "своё, чужих записей нет"
+      },
+      {
+        "name": "thud",
+        "function": "shorts/fx/sound.py thud()",
+        "seconds": 0.085,
+        "use": "см. stamp-thud выше",
+        "source": "сгенерирован кодом проекта",
+        "license": "своё, чужих записей нет"
+      },
+      {
+        "name": "drip",
+        "function": "shorts/fx/sound.py drip()",
+        "seconds": 0.17,
+        "use": "см. drip выше",
+        "source": "сгенерирован кодом проекта",
+        "license": "своё, чужих записей нет"
+      }
+    ]
+  }
+}

@@ -46,3 +46,9 @@ next-env.d.ts
 
 # временные рабочие копии фоновых агентов Claude Code (git worktree) — не код проекта
 /.claude/worktrees/
+
+# python
+__pycache__/
+
+# вложенные node_modules (long/render)
+node_modules/
