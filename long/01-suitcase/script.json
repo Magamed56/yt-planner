@@ -1,0 +1,345 @@
+{
+ "id": "suitcase",
+ "title": {
+  "ru": "Куда исчезает твой чемодан в аэропорту?",
+  "en": "Where does your suitcase go at the airport?"
+ },
+ "chapters": [
+  {
+   "id": "frag",
+   "name": "Лента, лазеры, томограф, развилка (готовый фрагмент)",
+   "ru": [
+    {
+     "speaker": "main",
+     "text": "Ставишь чемодан на ленту. Шторки — хлоп! И всё, он пропал. Куда? За стеной у него своя поездка. В лондонском Хитроу, в одном только пятом терминале, — восемнадцать километров лент! Первая остановка — рамка с лазерами. Они со всех сторон ищут бирку: десять цифр — это его билет. Дальше — томограф, как в больнице. Тут видно всё. Да. И утку тоже."
+    },
+    {
+     "speaker": "second",
+     "text": "Эй! Это моя утка!"
+    },
+    {
+     "speaker": "main",
+     "text": "А вот и развилка. Система уже знает рейс. Толкатель — раз! — и чемодан уходит на свою ветку."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "lively storyteller, curious and a little conspiratorial, speeds up with excitement",
+     "text": "You put your suitcase on the belt. The flaps go — whap! And it’s gone. Where to? Behind that wall, it takes a ride of its own. At London Heathrow, Terminal Five alone has eleven miles of belts! First stop — a gate full of lasers. They hunt for the tag from every side: ten digits, that’s its ticket. Next — a CT scanner, just like in a hospital. It sees everything. Yep. The duck, too."
+    },
+    {
+     "speaker": "second",
+     "text": "Hey! That’s my duck!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "amused, brisk and confident",
+     "text": "And here’s the junction. The system already knows the flight. The pusher goes — bam! — and the suitcase slides onto its own line."
+    }
+   ],
+   "words": {
+    "ru": 76,
+    "en": 99
+   }
+  },
+  {
+   "id": "hotel",
+   "name": "Гостиница для чемоданов",
+   "ru": [
+    {
+     "speaker": "main",
+     "emotion": "lively storyteller, curious and a little conspiratorial",
+     "text": "Только вот беда: до вылета ещё пять часов. Куда девать чемодан? На пол не поставишь — их тут тысячи. И тогда… лифт наверх, полка, темнота. Это гостиница для чемоданов! Роботы-краны ставят каждый на своё место и помнят, кто где. В Сингапуре, в одном только терминале, таких мест — две тысячи четыреста."
+    },
+    {
+     "speaker": "second",
+     "text": "А утке дали номер с видом?"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor, then warm and lively again",
+     "text": "Дали. С видом на другой чемодан. Зато рейс никто не проспит: подойдёт время — и кран сам разбудит."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "lively storyteller, curious and a little conspiratorial",
+     "text": "One problem: the flight isn’t for another five hours. So where does the suitcase go? Not on the floor — there are thousands of them. So… up the lift, onto a shelf, lights out. It’s a hotel for suitcases! Robot cranes tuck each one into its own spot and remember who’s where. In Singapore, one terminal alone has room for twenty-four hundred."
+    },
+    {
+     "speaker": "second",
+     "text": "Did my duck get a room with a view?"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor, then warm and lively again",
+     "text": "Sure. A view of another suitcase. But nobody sleeps through their flight: when it’s time, the crane comes with a wake-up call."
+    }
+   ],
+   "words": {
+    "ru": 72,
+    "en": 92
+   }
+  },
+  {
+   "id": "tag",
+   "name": "Мятая бирка",
+   "ru": [
+    {
+     "speaker": "main",
+     "emotion": "worried at first, then pleasantly surprised",
+     "text": "А теперь — неприятность. Бирка помялась. Лазеры светят, светят… и ничего. Чемодан без имени! Таких — два-три на каждую сотню. И куда их? К человеку! Он расправляет бирку и вводит номер сам. Пара минут — и чемодан снова в пути. Вот так: вокруг лазеры, роботы, томографы… а спас всех человек с клавиатурой."
+    },
+    {
+     "speaker": "second",
+     "text": "А старые бирки? Я их собираю!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "friendly warning, clear and quick",
+     "text": "Снимай! Старая бирка — это старый билет. Сканер может прочесть её — и чемодан уедет в прошлый отпуск. Без тебя."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "worried at first, then pleasantly surprised",
+     "text": "Now for some trouble. The tag got crumpled. The lasers try, and try… and nothing. A suitcase with no name! That’s two or three in every hundred. So where do they go? To a human! He smooths out the tag and types the number in himself. A couple of minutes — and it’s back on the road. Lasers, robots, CT scanners everywhere… and the hero is a guy with a keyboard."
+    },
+    {
+     "speaker": "second",
+     "text": "What about old tags? I collect them!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "friendly warning, clear and quick",
+     "text": "Take them off! An old tag is an old ticket. The scanner might read that one — and your suitcase goes on last year’s vacation. Without you."
+    }
+   ],
+   "words": {
+    "ru": 72,
+    "en": 101
+   }
+  },
+  {
+   "id": "plane",
+   "name": "Погрузка",
+   "ru": [
+    {
+     "speaker": "main",
+     "emotion": "lively storyteller, curious and a little conspiratorial",
+     "text": "Рейс готов. Тележка, свежий воздух — и самолёт! В большие самолёты багаж грузят контейнерами: сложили заранее, закрыли, задвинули. А в маленьких всё честно. Грузчик забирается внутрь и складывает чемоданы руками. Один к другому. Плотно. Ровно. Это тетрис! Только тяжёлый."
+    },
+    {
+     "speaker": "second",
+     "text": "Вон он! Наш! Он мне машет!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "Чемоданы не машут. Это была бирка."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "lively storyteller, curious and a little conspiratorial",
+     "text": "The flight’s ready. A cart, some fresh air — and the plane! On big jets, bags go in by the container: packed early, closed up, rolled in. Small planes do it the honest way. A loader climbs inside and stacks the suitcases by hand. Side by side. Tight. Level. It’s Tetris! Just heavier."
+    },
+    {
+     "speaker": "second",
+     "text": "There it is! Ours! It’s waving at me!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "Suitcases don’t wave. That was the tag."
+    }
+   ],
+   "words": {
+    "ru": 50,
+    "en": 67
+   }
+  },
+  {
+   "id": "transfer",
+   "name": "Пересадка",
+   "ru": [
+    {
+     "speaker": "main",
+     "emotion": "tense, fast, like a chase, then a sudden stop",
+     "text": "А теперь — самое опасное место. Не лента. Не самолёт. Пересадка! У тебя сорок минут — и у него сорок минут. Ты бежишь. И он бежит: из самолёта на ленту, с ленты под лазер, и бегом к новому самолёту. Кто-то не успевает. Почти четыре беды с багажом из десяти случаются именно здесь."
+    },
+    {
+     "speaker": "second",
+     "text": "Фух… Мы успели! А чемодан?"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "Вот это… мы сейчас и узнаем."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "tense, fast, like a chase, then a sudden stop",
+     "text": "And now — the most dangerous place of all. Not the belt. Not the plane. The layover! You’ve got forty minutes — and so does your suitcase. You run. It runs, too: off the plane, onto the belt, under the laser, and off to the next plane. Some don’t make it. Nearly four in ten baggage mishaps happen right here."
+    },
+    {
+     "speaker": "second",
+     "text": "Phew… We made it! Did the suitcase?"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "Well… we’re about to find out."
+    }
+   ],
+   "words": {
+    "ru": 61,
+    "en": 71
+   }
+  },
+  {
+   "id": "lost",
+   "name": "Потерялся?",
+   "ru": [
+    {
+     "speaker": "main",
+     "emotion": "quiet suspense, then calm and reassuring",
+     "text": "Лента крутится. Нашего нет. Паника? Спокойно, считаем! На тысячу пассажиров — примерно пять неприятностей с багажом. И три из каждых четырёх — это просто опоздание: чемодан прилетит позже. А насовсем пропадает примерно один… на пять тысяч пассажиров. Но искать надо. Идём к стойке. Есть общая база, ею пользуются больше пятисот компаний по всему миру. Вопрос простой: какой у вас чемодан?"
+    },
+    {
+     "speaker": "second",
+     "text": "Чёрный! На колёсиках!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "teasing, then helpful and warm",
+     "text": "Поздравляю. Таких тут — половина зала. А наш — жёлтый, с двумя наклейками. И с уткой! Поэтому запомни две вещи. Сфотографируй чемодан до полёта. И положи внутрь записку с телефоном. Бирка снаружи оторвётся — а записка останется."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "quiet suspense, then calm and reassuring",
+     "text": "The carousel turns. No sign of ours. Panic? Easy — let’s do the math! For every thousand passengers, there are about five baggage mishaps. Three out of four are just delays: the suitcase shows up later. The ones gone for good? About one… in five thousand passengers. Still, we have to look. So, to the desk. There’s a shared database used by more than five hundred companies around the world. And one simple question: what does your suitcase look like?"
+    },
+    {
+     "speaker": "second",
+     "text": "It’s black! It has wheels!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "teasing, then helpful and warm",
+     "text": "Congratulations. So does half this room. Ours is yellow, with two stickers. And a duck! So remember two things. Take a photo of your suitcase before you fly. And put a note with your phone number inside. The tag outside can tear off — the note stays."
+    }
+   ],
+   "words": {
+    "ru": 93,
+    "en": 130
+   }
+  },
+  {
+   "id": "store",
+   "name": "Магазин потерянных вещей",
+   "ru": [
+    {
+     "speaker": "main",
+     "emotion": "lively storyteller, curious and a little conspiratorial, building up to a surprise",
+     "text": "А если хозяина так и не нашли? В Америке ищут до трёх месяцев. Потом платят за потерю. А чемодан уезжает… в магазин! Он стоит в штате Алабама и покупает потерянный багаж не глядя. На вес! Однажды внутри нашли платиновые часы. Оценили их в шестьдесят четыре тысячи долларов."
+    },
+    {
+     "speaker": "second",
+     "text": "А утки у них есть?"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "Вот и проверим… когда потеряем тебя."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "lively storyteller, curious and a little conspiratorial, building up to a surprise",
+     "text": "And what if they never find the owner? In the U.S., they search for up to three months. Then they pay you for the loss. And the suitcase goes… to a store! It’s in Alabama, and it buys lost luggage without looking inside. By the pound! One time, they found a platinum watch. It was appraised at sixty-four thousand dollars."
+    },
+    {
+     "speaker": "second",
+     "text": "Do they have ducks?"
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "We’ll find out… when we lose you."
+    }
+   ],
+   "words": {
+    "ru": 58,
+    "en": 72
+   }
+  },
+  {
+   "id": "final",
+   "name": "Выдача и финал",
+   "ru": [
+    {
+     "speaker": "main",
+     "emotion": "hopeful whisper, then joyful",
+     "text": "Стоп. Тихо. Лента дёрнулась. Шторки… хлоп! Жёлтый! Две наклейки! Наш!"
+    },
+    {
+     "speaker": "second",
+     "text": "Открывай! Скорее! Ура, она цела!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "amazed, slowly counting, then deadpan",
+     "text": "Подожди. Лазеры, томограф, гостиница, два самолёта… И всё это — чтобы твоя утка съездила в отпуск?"
+    },
+    {
+     "speaker": "second",
+     "text": "Она устала. Ей нужен ещё один."
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "Хорошо. Но пусть берёт свой чемодан."
+    }
+   ],
+   "en": [
+    {
+     "speaker": "main",
+     "emotion": "hopeful whisper, then joyful",
+     "text": "Wait. Shh. The belt just jerked. The flaps… whap! Yellow! Two stickers! It’s ours!"
+    },
+    {
+     "speaker": "second",
+     "text": "Open it! Hurry! Yay, she’s okay!"
+    },
+    {
+     "speaker": "main",
+     "emotion": "amazed, slowly counting, then deadpan",
+     "text": "Hold on. Lasers, a CT scanner, a hotel, two planes… All of that — so your duck could go on vacation?"
+    },
+    {
+     "speaker": "second",
+     "text": "She’s tired. She needs another one."
+    },
+    {
+     "speaker": "main",
+     "emotion": "after a short pause, deadpan dry humor",
+     "text": "Fine. But she brings her own suitcase."
+    }
+   ],
+   "words": {
+    "ru": 42,
+    "en": 53
+   }
+  }
+ ]
+}
