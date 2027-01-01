@@ -3,7 +3,7 @@
 //
 //   node long/render/render.mjs <папка сцены> --out <file.mp4>
 //        [--fps 30] [--from 0 --to 30.5] [--workers 3] [--width 1920 --height 1080]
-//        [--crf 16] [--tmp <папка для кадров>] [--keep]
+//        [--crf 16] [--tmp <папка для кадров>] [--keep] [--query "tl=timeline-ru.json"]
 //
 // Доп. режимы для проверки глазами (без сборки mp4):
 //   --stills "0.5,2.2,7"  --out <папка>     отдельные кадры t_<сек>.jpg
@@ -90,7 +90,7 @@ async function openWorker(base) {
   const page = await browser.newPage({ viewport: { width, height } });
   page.on('console', (m) => { if (m.type() === 'error' || m.type() === 'warning' || args.verbose) console.log(`[page ${m.type()}]`, m.text()); });
   page.on('pageerror', (e) => console.log('[page error]', e.message));
-  await page.goto(`${base}/index.html?w=${width}&h=${height}`);
+  await page.goto(`${base}/index.html?w=${width}&h=${height}${args.query ? '&' + args.query : ''}`);
   await page.waitForFunction('window.ready === true', null, { timeout: 120000 });
   return { browser, page };
 }
