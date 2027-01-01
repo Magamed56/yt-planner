@@ -4,56 +4,409 @@
  "narrator_sha1": "9e95a1f30bc50db667aa8352394c1e459988ff71",
  "puck": "audio/voice/static-en-second.wav",
  "cuts": [
-  [1.24, 1.32],
-  [2.15, 2.26],
-  [4.62, 4.8],
-  [6.835, 7.275],
-  [11.47, 11.59],
-  [13.55, 13.67],
-  [14.92, 15.37]
+  [
+   2.15,
+   2.26
+  ],
+  [
+   6.835,
+   7.175
+  ],
+  [
+   13.55,
+   13.67
+  ],
+  [
+   14.95,
+   15.17
+  ],
+  [
+   18.35,
+   18.75
+  ]
  ],
- "a_end": 16.3,
+ "a_end": 16.29,
  "split": 17.95,
  "speech_end": 19.77,
  "puck_from": 0.02,
  "puck_len": 1.33,
- "puck_gap": 0.22,
- "b_gap": 0.45,
- "tail": 0.85,
- "segments": [],
+ "puck_gap": 0.65,
+ "b_gap": 0.8,
+ "tail": 1.0,
+ "segments": [
+  {
+   "clip": "overlays/s1-sweater-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 2.4,
+    "d": -0.08
+   }
+  },
+  {
+   "clip": "overlays/s2-knob-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 4.84,
+    "d": -0.14
+   }
+  },
+  {
+   "clip": "overlays/s3-charged-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "src": 15.45,
+    "d": -0.06
+   }
+  },
+  {
+   "clip": "overlays/s4-finger-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "at": "puck",
+    "d": -0.2
+   }
+  },
+  {
+   "clip": "overlays/s5-highfive-en.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
  "overlays": [],
- "sfx": [],
- "style": {"font": "Inter ExtraBold", "size": 88, "outline": 5, "shadow": 2, "top": 166, "title_size": 98, "title_top": 112},
- "title": {"text": "I pull off my\\Nsweater — crackle", "until": {"src": 2.4, "d": -0.15}},
- "first_line": {"from": {"src": 0.03}, "to": {"src": 2.01}, "text": "I pull off my sweater — crackle."},
+ "sfx": [
+  {
+   "file": "audio/sfx/crackle.wav",
+   "at": {
+    "src": 1.14
+   },
+   "gain": -13,
+   "len": 0.24
+  },
+  {
+   "file": "audio/sfx/zap.wav",
+   "at": {
+    "src": 3.54
+   },
+   "gain": -6,
+   "len": 0.18,
+   "rate": 1.08
+  },
+  {
+   "file": "audio/sfx/click.wav",
+   "at": {
+    "src": 4.84,
+    "d": -0.13
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/whoosh.wav",
+   "at": {
+    "src": 7.42,
+    "d": -0.32
+   },
+   "gain": -19,
+   "len": 0.3
+  },
+  {
+   "file": "audio/sfx/zap.wav",
+   "at": {
+    "at": "a_end",
+    "d": 0.08
+   },
+   "gain": -7.5,
+   "len": 0.24
+  },
+  {
+   "file": "audio/sfx/zap.wav",
+   "at": {
+    "at": "puck_end",
+    "d": 0.15
+   },
+   "gain": -5.5,
+   "rate": 0.88
+  },
+  {
+   "file": "audio/sfx/crackle.wav",
+   "at": {
+    "at": "puck_end",
+    "d": 0.34
+   },
+   "gain": -15.5,
+   "len": 0.3
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Why does\\Neverything *shock*\\Nyou in winter?",
+  "until": {
+   "src": 2.4,
+   "d": -0.15
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.03
+  },
+  "to": {
+   "src": 2.01
+  },
+  "text": "I pull off my sweater — crackle."
+ },
  "captions": [
-  [{"src": 2.4, "d": -0.05}, "I touch the doorknob — *zap!*", {"end": {"src": 4.19, "d": 0.2}}],
-  [{"src": 4.84, "d": -0.05}, "My *sweater* rubbed"],
-  [{"src": 6.0, "d": 0.03}, "a *charge* onto me"],
-  [{"src": 7.45, "d": -0.05}, "In *summer,* humid air"],
-  [{"src": 8.48, "d": 0.03}, "lets it quietly *drain away*"],
-  [{"src": 9.83, "d": -0.05}, "But *winter* air is dry"],
-  [{"src": 11.65, "d": -0.05}, "so the charge just *builds up*"],
-  [{"src": 13.73, "d": -0.05}, "Until it finds a *way out*"],
-  [{"src": 15.55, "d": -0.05}, "Through my *finger*", {"end": {"src": 16.3, "d": 0.12}}],
-  [{"at": "puck", "d": -0.02}, "Yo, *high five!*", {"tag": "{\\frz4}", "size": 104, "end": {"at": "puck_end", "d": 0.35}}],
-  [{"src": 17.99, "d": -0.05}, "Well… you *asked* for it", {"end": {"src": 19.77, "d": 0.45}}]
+  [
+   {
+    "src": 2.4,
+    "d": -0.05
+   },
+   "I touch the *doorknob*"
+  ],
+  [
+   {
+    "src": 3.6,
+    "d": -0.03
+   },
+   "*zap!*",
+   {
+    "end": {
+     "src": 4.04,
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 4.84,
+    "d": -0.05
+   },
+   "My *sweater* rubbed"
+  ],
+  [
+   {
+    "src": 6.0,
+    "d": -0.05
+   },
+   "a *charge* onto me",
+   {
+    "end": {
+     "src": 6.72,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 7.42,
+    "d": -0.05
+   },
+   "In *summer,* humid air"
+  ],
+  [
+   {
+    "src": 8.5,
+    "d": -0.05
+   },
+   "lets it quietly"
+  ],
+  [
+   {
+    "src": 9.12,
+    "d": -0.05
+   },
+   "*drain away*",
+   {
+    "end": {
+     "src": 9.71,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 9.82,
+    "d": -0.05
+   },
+   "But *winter* air is dry"
+  ],
+  [
+   {
+    "src": 11.63,
+    "d": -0.05
+   },
+   "so the charge"
+  ],
+  [
+   {
+    "src": 12.24,
+    "d": -0.05
+   },
+   "just *builds up*",
+   {
+    "end": {
+     "src": 13.31,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 13.71,
+    "d": -0.05
+   },
+   "Until it finds"
+  ],
+  [
+   {
+    "src": 14.32,
+    "d": -0.05
+   },
+   "a *way out*",
+   {
+    "end": {
+     "src": 14.81,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 15.45,
+    "d": -0.05
+   },
+   "Through my *finger*",
+   {
+    "end": {
+     "src": 16.29,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "Yo, *high five!*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": {
+     "at": "puck_end",
+     "d": 0.3
+    }
+   }
+  ],
+  [
+   {
+    "src": 17.99,
+    "d": -0.05
+   },
+   "Well…",
+   {
+    "end": {
+     "src": 18.13,
+     "d": 0.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 19.15,
+    "d": -0.05
+   },
+   "you *asked* for it",
+   {
+    "end": {
+     "src": 19.77,
+     "d": 0.45
+    }
+   }
+  ]
  ],
  "_notes": [
-  "рассказчик, сверка с текстом: в тексте «a» — распознано «the»",
-  "рассказчик: в 11.06–11.43 с звук без слов (-19 дБ — вдох или щелчок), речью не считается",
-  "рассказчик: в 18.00–18.15 с звук без слов (-22 дБ — вдох или щелчок), речью не считается",
-  "часть Б начинается тихим звуком в 17.99 с (смешок, вздох?) — он тише речи, послушай и проверь split",
-  "подпись 1 «I touch the doorknob — *zap!*» длинная: кегль сожмётся до 68 вместо 88 — можно разбить на две подписи или строки (\\N)",
-  "подпись 1 «I touch the doorknob — *zap!*»: 5 сл. — правило 2–4 слова",
-  "подпись 5 «lets it quietly *drain away*»: 5 сл. — правило 2–4 слова",
-  "подпись 6 «But *winter* air is dry»: 5 сл. — правило 2–4 слова",
-  "подпись 7 «so the charge just *builds up*» длинная: кегль сожмётся до 70 вместо 88 — можно разбить на две подписи или строки (\\N)",
-  "подпись 7 «so the charge just *builds up*»: 6 сл. — правило 2–4 слова",
-  "подпись 8 «Until it finds a *way out*»: 6 сл. — правило 2–4 слова",
-  "подпись 11 «Well… you *asked* for it»: 5 сл. — правило 2–4 слова",
-  "сцены в plan.md не разобраны — картинки из frames.md расставлены поровну, проверь segments",
-  "все картинки подряд: своей картинки нет (не указана) — пока держится предыдущая",
-  "картинок нет ни в plan.md, ни в frames.md — впиши segments руками"
- ]
+  "видеоряд — пять клипов build/draw.py; времена событий в клипах — блок _draw (слова дубля), после правки времени клипы пересобрать",
+  "резы: пауза после «zap!» не тронута (стоп-кадр с кольцом и отдёрнутая рука), перед «Through my finger» — 0,42 с (камера влетает в руку), между «Well…» и «you asked» — 0,6 с вместо 1,0; перед «Yo, high five!» 0,65 с, после него 0,8 с — там искра «пятюни»",
+  "«Well…» в дубле сказано тихо — поднято на 5 дБ (sigh_boost)",
+  "звуки: треск — в паузе перед словом «crackle», щелчок искры — вплотную к «zap!» (слово начинается в 3,60 с дубля, щелчок в 3,54), после «finger» и после «high five!»; на слух не проверялись"
+ ],
+ "sigh_boost": [
+  0,
+  0.25,
+  5
+ ],
+ "_draw": {
+  "swap": {
+   "src": 0.72,
+   "d": -0.04
+  },
+  "crackle": {
+   "src": 1.16
+  },
+  "spark": {
+   "src": 3.56
+  },
+  "release": {
+   "src": 4.04,
+   "d": 0.12
+  },
+  "charge": {
+   "src": 6.1
+  },
+  "summer": {
+   "src": 7.42,
+   "d": -0.3
+  },
+  "drain": {
+   "src": 8.6
+  },
+  "winter": {
+   "src": 9.82,
+   "d": -0.08
+  },
+  "build": {
+   "src": 12.57
+  },
+  "out": {
+   "src": 13.71,
+   "d": -0.05
+  },
+  "whip": {
+   "src": 14.81,
+   "d": 0.12
+  },
+  "spark2": {
+   "at": "a_end",
+   "d": 0.08
+  },
+  "zap": {
+   "at": "puck_end",
+   "d": 0.15
+  },
+  "you": {
+   "src": 19.15,
+   "d": -0.1
+  }
+ }
 }

@@ -17,10 +17,11 @@ from pathlib import Path
 EP = Path(__file__).resolve().parent.parent
 FIRST = {        # подписи первой фразы рассказа: [время в дубле без вопроса, текст]
     "ru": [[0.0, "Снимаю *свитер*"], [1.3, "*треск*"]],
-    "en": [[0.0, "I pull off my *sweater*"], [1.75, "*crackle*"]],
+    "en": [[0.0, "I pull off"], [0.56, "my *sweater*"], [1.46, "*crackle*"]],
 }
-LEAD = {         # подводка в конце записи вопроса: до какого времени стоит заголовок, конец вопроса (для SRT), подписи подводки
-    "ru": {"title": 3.1, "asked": 2.84, "captions": [[3.24, "*Смотри*"]]},
+LEAD = {         # до какого времени стоит заголовок, конец вопроса (для SRT), наезд камеры к глазам, подписи подводки («Смотри.»)
+    "ru": {"title": 3.1, "asked": 2.84, "look": 3.19, "captions": [[3.24, "*Смотри*"]]},
+    "en": {"title": 2.6, "asked": 2.46, "look": 2.6, "captions": []},        # подводки в записи пока нет: наезд сразу после вопроса
 }
 if len(sys.argv) != 3 or sys.argv[1] not in FIRST:
     sys.exit(__doc__)
@@ -36,7 +37,7 @@ if lang in LEAD:
     cfg["title"]["until"] = {"src": LEAD[lang]["title"]}
     cfg["first_line"]["to"] = {"src": LEAD[lang]["asked"]}
     cfg["captions"] = [[{"src": t, "d": -0.05}, text] for t, text in LEAD[lang]["captions"]] + cfg["captions"]
-    cfg["_draw"]["look"] = {"src": LEAD[lang]["captions"][0][0], "d": -0.05}        # на подводке камера подъезжает к глазам
+    cfg["_draw"]["look"] = {"src": LEAD[lang]["look"]}
 cfg["_notes"][0] = cfg["_notes"][0].split(";")[0] + "; стоп-кадр вопроса убран: первый клип идёт с нулевой секунды"
 p.write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(f"{p.name}: сегментов {len(cfg['segments'])}, первый — {cfg['segments'][0]['clip']}")

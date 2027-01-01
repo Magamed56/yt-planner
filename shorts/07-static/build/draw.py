@@ -759,7 +759,7 @@ def scene_charged(n, F):
     def winter():
         """Правая (зимняя) половина и весь кадр вне сравнения: моргание, холодный тон, волосы дыбом на пределе."""
         if bl is not None:
-            yield from keyframes.blink(img, bl, f_su, at=[a for a in (12, f_su - 16) if 0 < a < f_su - 8], mask=mask)
+            yield from keyframes.blink(img, bl, f_su, at=[12] + [a for a in (f_su - 16,) if 40 < a < f_su - 8], mask=mask)
         else:
             yield from core.as_frames(img, f_su)
         for i in range(f_su, n):
