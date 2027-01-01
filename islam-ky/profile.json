@@ -8,9 +8,12 @@
     "second": {"name": "Тимрик", "short": "Тим", "voice": "Puck", "reference": "shorts/characters/00-friend.png",
       "style": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."}
   },
-  "salawat": "саллаллаху алейхи ва саллям",
+  "salawat": "саллаллаху алейхи ва саллам",
   "prophets_formula": "алейхис салам",
-  "frame": {"size": [1080, 1920], "fps": 24, "captions_top": 250, "captions_bottom_max": 422, "caption_size": 110, "title_size": 116, "source_line_bottom_max": 1440, "right_free": 192},
+  "frame": {"size": [1080, 1920], "fps": 24, "captions_top": 1394, "captions_bottom_max": 1566, "captions_center_x": 485, "captions_right_max": 895, "caption_size": 110, "title_size": 116, "source_top": 250, "source_center_x": 540, "right_free": 192,
+    "_captions": "Полоса подписей одна на весь ролик, на каждом кадре в одном месте: центр строки x 485, y 1480, ширина до 820 (выбор владельца 01.01.2027: «ещё ниже»; одна высота для всех каналов, как в shorts/build/recap.py). Закрывать руки и предметы можно, лица — нельзя. Плашка источника — вверху, от source_top.",
+    "old_captions_under_face": {"captions_top": 1104, "captions_bottom_max": 1276, "captions_center_x": 540, "captions_right_max": 900, "captions_drop_max": 80},
+    "old_captions_on_top": {"captions_top": 250, "captions_bottom_max": 422, "source_line_bottom_max": 1440}},
   "music": false,
   "platforms": ["YouTube Shorts", "Instagram Reels", "TikTok"]
 }

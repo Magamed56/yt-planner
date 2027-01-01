@@ -216,9 +216,10 @@ class Lids:
 
 
 class Mouth:
-    """Рот из пары: шаги от закрытого (a) до открытого (b). lips — пары точек (на a, на b): углы, губы, подбородок."""
+    """Рот из пары: шаги от закрытого (a) до открытого (b). lips — пары точек (на a, на b): углы, губы, подбородок.
+    mix — на какой доле пути картинка a сменяется картинкой b: рту — сразу, закрывающимся глазам — в самом конце."""
 
-    def __init__(self, a, b, lips, ellipses=(), polys=(), blur=9, steps=8):
+    def __init__(self, a, b, lips, ellipses=(), polys=(), blur=9, steps=8, mix=(0.02, 0.32)):
         self.N = steps
         box = x0, y0, x1, y1 = _box(ellipses, polys, blur)
         A, B = (np.asarray(i) for i in (a, b))
@@ -236,7 +237,7 @@ class Mouth:
             da = _tps(pts, np.vstack([pa - mid, np.zeros((len(hold), 2))]), X, Y)
             db = _tps(pts, np.vstack([pb - mid, np.zeros((len(hold), 2))]), X, Y)
             fa, fb = _pick(A, X + da[..., 0], Y + da[..., 1]), _pick(Bt, X + db[..., 0], Y + db[..., 1])
-            w = ease((u - 0.02) / 0.30)                            # рот быстро становится «настоящим открытым», только ниже
+            w = ease((u - mix[0]) / (mix[1] - mix[0]))                            # рот быстро становится «настоящим открытым», только ниже
             self.steps.append(Patch(box, fa + (fb - fa) * w, m))
 
     def on(self, im, u):

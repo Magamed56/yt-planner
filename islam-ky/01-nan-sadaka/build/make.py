@@ -2,14 +2,15 @@
 """Весь выпуск одной командой: голос → времена → сцены → звуки → подписи → ролик и проверка.
 
     python3 -I islam-ky/01-nan-sadaka/build/make.py <папка с голосом> <папка сборки> [--asr <python> <папка модели>]
-                                                     [--question 2] [--salawat 2] [--stub]
+                                                     [--question 1|2] [--salawat 1|2] [--stub]
 
 В папке с голосом — ky-nan-sadaka-main.wav и ky-nan-sadaka-second.wav. Времена слов берутся из words.json рядом с ними; нет его —
-распознаёт asr_ky.py (нужен --asr). --stub — собрать на заглушке вместо голоса. Повторный запуск перерисовывает только те сцены,
-у которых поменялись времена, картинки или код. Готовое: <папка сборки>/KY/ky-nan-sadaka.mp4, лист кадров — <папка сборки>/sheet.jpg.
+распознаёт asr_ky.py (нужен --asr). Вопрос и салават по умолчанию — вторые варианты записи. --stub — собрать на заглушке вместо голоса. Повторный запуск перерисовывает только те сцены,
+у которых поменялись времена, картинки или их код. Готовое: <папка сборки>/KY/ky-nan-sadaka.mp4, лист кадров — <папка сборки>/sheet.jpg.
 """
 import argparse
 import hashlib
+import inspect
 import json
 import subprocess
 import sys
@@ -27,7 +28,7 @@ FONT = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("voice"), ap.add_argument("out")
 ap.add_argument("--asr", nargs=2, metavar=("PYTHON", "MODEL"))
-ap.add_argument("--question", default="1"), ap.add_argument("--salawat", default="1"), ap.add_argument("--stub", action="store_true")
+ap.add_argument("--question", default="2"), ap.add_argument("--salawat", default="2"), ap.add_argument("--stub", action="store_true")
 ap.add_argument("--check", action="store_true", help="только проверка готового ролика")
 a = ap.parse_args()
 VOICE, OUT = Path(a.voice).resolve(), Path(a.out).resolve()
@@ -41,24 +42,22 @@ def run(*cmd):
         sys.exit(f"остановка: {Path(str(cmd[2] if str(cmd[0]) == sys.executable else cmd[0])).name}")
 
 
-def source_lines():
-    """Строка источника: одна и та же плашка, внизу (пересказ хадиса) и между подбородком и кистью (финал)."""
+def source_plate():
+    """Плашка источника вверху кадра: «Хадистин мааниси» (пометка, что это пересказ) и под ней — откуда хадис."""
     zone = json.loads((ROOT / "islam-ky/profile.json").read_text(encoding="utf-8"))["frame"]
-    text = json.loads((EP / "script.json").read_text(encoding="utf-8"))["source_line"]
-    f = ImageFont.truetype(FONT, 42)
-    x0, y0, x1, y1 = f.getbbox(text)
-    w, h = x1 - x0, y1 - y0
-    cx = (60 + W - zone["right_free"]) // 2
-    for name, bottom in (("low", zone["source_line_bottom_max"] - 2),):
-        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        box = (cx - w // 2 - 22, bottom - h - 14, cx + w // 2 + 22, bottom)
-        sh = Image.new("L", (W, H), 0)
-        ImageDraw.Draw(sh).rounded_rectangle(box, 20, fill=150)
-        im.paste(Image.new("RGBA", (W, H), (22, 20, 34, 255)), (0, 0), sh.filter(ImageFilter.GaussianBlur(1)))
-        im.putalpha(sh.filter(ImageFilter.GaussianBlur(1)))
-        ImageDraw.Draw(im).text((cx - w / 2 - x0, box[1] + 7 - y0), text, font=f, fill=(255, 244, 226, 255))
-        im.save(WORK / f"overlays/source-{name}.png")
-        print(f"источник {name}: y {box[1]}–{box[3]}, x {box[0]}–{box[2]}")
+    rows = [("Хадистин мааниси", 36, (255, 222, 150, 255)), (json.loads((EP / "script.json").read_text(encoding="utf-8"))["source_line"], 46, (255, 244, 226, 255))]
+    fonts = [ImageFont.truetype(FONT, size) for _, size, _ in rows]
+    cx, top = zone["source_center_x"], zone["source_top"]
+    half = max(f.getlength(t) for f, (t, _, _) in zip(fonts, rows)) / 2 + 30
+    box = (round(cx - half), top, round(cx + half), top + 142)
+    sh = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(sh).rounded_rectangle(box, 28, fill=158)
+    im = Image.new("RGBA", (W, H), (22, 20, 34, 0))
+    im.putalpha(sh.filter(ImageFilter.GaussianBlur(1)))
+    for f, (text, _, color), y in zip(fonts, rows, (top + 50, top + 111)):
+        ImageDraw.Draw(im).text((cx, y), text, font=f, fill=color, anchor="ms")
+    im.save(WORK / "overlays/source.png")
+    print(f"плашка источника: y {box[1]}–{box[3]}, x {box[0]}–{box[2]}")
 
 
 def scenes():
@@ -66,12 +65,20 @@ def scenes():
     import draw
     T = json.loads((WORK / "build/times.json").read_text(encoding="utf-8"))
     draw.check_pictures(T["scenes"])
-    code = hashlib.sha1((HERE / "draw.py").read_bytes() + (HERE / "kit.py").read_bytes()).hexdigest()
+    own = {n: inspect.getsource(c) for n, c in draw.SCENES.items()}
+    common = (HERE / "draw.py").read_text(encoding="utf-8") + (HERE / "kit.py").read_text(encoding="utf-8")
+    for src in own.values():
+        common = common.replace(src, "")                     # код самой сцены считается отдельно: правка одной не перерисовывает остальные
     (WORK / "overlays").mkdir(exist_ok=True)
+    order = list(T["scenes"])
     for name, s in T["scenes"].items():
+        near = [name] + ([order[order.index(name) - 1]] if name in draw.DISSOLVE else [])      # при мягком входе в сцене виден и конец предыдущей
+        near += [u for n in near for u in draw.USES.get(n, [])]
         mp4, mark = WORK / f"overlays/{name}.mp4", WORK / f"overlays/{name}.mark"
-        pics = [(p, hashlib.sha1((EP / f"frames/{p}.png").read_bytes()).hexdigest()) for p in draw.NEED[name]] + [(c.name, hashlib.sha1(c.read_bytes()).hexdigest()) for c in sorted((HERE / "cut").glob(f"{draw.NEED[name][0][:3]}*.png"))]
-        key = hashlib.sha1(json.dumps([code, s, pics, {k: v[s["f0"]:s["f1"]] for k, v in T["mouth"].items()}]).encode()).hexdigest()
+        pics = [(p, hashlib.sha1((EP / f"frames/{p}.png").read_bytes()).hexdigest()) for n in near for p in draw.NEED[n]]
+        pics += [(c.name, hashlib.sha1(c.read_bytes()).hexdigest()) for n in near for c in sorted((HERE / "cut").glob(f"{draw.NEED[n][0][:3]}*.png"))]
+        talk = {k: v[min(T["scenes"][n]["f0"] for n in near):s["f1"]] for k, v in T["mouth"].items()}
+        key = hashlib.sha1(json.dumps([common, [own[n] for n in near], [T["scenes"][n] for n in near], pics, talk]).encode()).hexdigest()
         if mp4.exists() and mark.exists() and mark.read_text() == key:
             continue
         run(*PY, HERE / "draw.py", OUT, name)
@@ -100,13 +107,15 @@ def check():
     print("чёрные кадры:", "есть!" if "black_start" in err else "нет", "· громкость", tail.split("I:")[1].split("LUFS")[0].strip(), "LUFS · пик", tail.split("Peak:")[1].split("dBFS")[0].strip(), "dBFS")
     shots = [round((cfg["title"]["until"] * 0.5) * FPS_)] + [round((c[0] + 0.15) * FPS_) for c in cfg["captions"]]
     clean, full = grab(OUT / "master/video-ky.mp4", shots), grab(mp4, shots)
+    zone = json.loads((ROOT / "islam-ky/profile.json").read_text(encoding="utf-8"))["frame"]
     top, low, left, right = H, 0, W, 0
+    y0, y1 = zone["captions_top"] - 60, zone["captions_bottom_max"] + 60
     for m, f in zip(clean, full):
-        d = np.abs(m[:700].astype(int) - f[:700].astype(int)).max(2) > 70
-        ys, xs = np.where(d)
+        ys, xs = np.where(np.abs(m[y0:y1].astype(int) - f[y0:y1].astype(int)).max(2) > 70)
         if len(ys):
-            top, low, left, right = min(top, ys.min()), max(low, ys.max()), min(left, xs.min()), max(right, xs.max())
-    print(f"подписи на кадрах: y {top}–{low} (надо 250–422), x {left}–{right} (надо до 888)", "" if top >= 244 and low <= 424 and right <= 892 else "  ! вне зоны")
+            top, low, left, right = min(top, ys.min() + y0), max(low, ys.max() + y0), min(left, xs.min()), max(right, xs.max())
+    good = top >= zone["captions_top"] and low <= zone["captions_bottom_max"] + 6 and right <= zone["captions_right_max"]
+    print(f"подписи на кадрах: y {top}–{low} (полоса {zone['captions_top']}–{zone['captions_bottom_max']} и обводка 6), x {left}–{right} (надо до {zone['captions_right_max']})", "" if good else "  ! вне зоны")
     f0s = [s["f0"] for s in T["scenes"].values()] + [T["frames"]]
     pick = sorted({min(a_ + round((b_ - a_) * q), T["frames"] - 1) for a_, b_ in zip(f0s, f0s[1:]) for q in (0.12, 0.5, 0.88)})
     tiles = grab(mp4, pick, (270, 480))
@@ -134,7 +143,7 @@ if not a.check:
         run(a.asr[0], "-I", HERE / "asr_ky.py", a.asr[1], VOICE, words)
     run(*PY, HERE / "voice.py", VOICE, words, OUT, "--question", a.question, "--salawat", a.salawat)
     scenes()
-    source_lines()
+    source_plate()
     run(*PY, HERE / "sounds.py", OUT)
     run(*PY, "-X", "cpu_count=1", ROOT / "shorts/build/story.py", "ky", WORK, OUT)
 check()

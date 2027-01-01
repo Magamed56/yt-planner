@@ -1,6 +1,6 @@
 """Переставить субтитры готового ролика: берёт чистое видео без подписей и его .ass, звук — из готового ролика без пересжатия.
 
-recap.py <чистое.mp4> <подписи.ass> <готовый.mp4> <куда.mp4> [--y 1400] [--x 485] [--w 820] [--text "слово|word=1040" …] [--sheet лист.jpg]
+recap.py <чистое.mp4> <подписи.ass> <готовый.mp4> <куда.mp4> [--y 1480] [--x 485] [--w 820] [--text "слово|word=1040" …] [--sheet лист.jpg]
 --y — центр подписи по высоте; --text — другая высота для подписей с этими словами (выше 1500 — в одну строку); --w — наибольшая ширина строки (шире — кегль меньше).
 --sheet — только лист: по одному кадру на подпись, ролик не собирается.
 """
@@ -9,7 +9,7 @@ from PIL import ImageFont
 
 p = argparse.ArgumentParser()
 p.add_argument("clean"); p.add_argument("ass"); p.add_argument("done"); p.add_argument("out")
-p.add_argument("--y", type=int, default=1400); p.add_argument("--x", type=int, default=485); p.add_argument("--w", type=int, default=820)
+p.add_argument("--y", type=int, default=1480); p.add_argument("--x", type=int, default=485); p.add_argument("--w", type=int, default=820)
 p.add_argument("--text", nargs="*", default=[]); p.add_argument("--sheet")
 a = p.parse_args()
 FONT = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"

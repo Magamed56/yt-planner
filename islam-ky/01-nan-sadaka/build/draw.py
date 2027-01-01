@@ -4,7 +4,8 @@
     python3 -I build/draw.py <папка сборки> [сцена …]            # клипы → <папка сборки>/ep/overlays/<сцена>.mp4
     python3 -I build/draw.py <папка сборки> <сцена> 0.5,12f --at  # только кадры (секунды или номера кадров с f) → look/*.png
 
-Нет картинки — честная остановка со списком. Камера в каждой сцене своя; выше CEILING (верх кадра) ничего важного не поднимается.
+Нет картинки — честная остановка со списком. Камера в каждой сцене своя. Подписи стоят под лицом (полоса y 1104–1276 из profile.json):
+подбородки держим выше CHIN. Мягкие переходы — DISSOLVE: первые кадры сцены смешиваются с продолжением предыдущей.
 """
 import json
 import math
@@ -21,10 +22,12 @@ from fx import core  # noqa: E402
 import kit as K  # noqa: E402
 from kit import Cam, Mouth, Rays, Rig, Specks, W, H, FPS, blink_at, breath, bump, eyes, flicker, halo, ramp, shoot, steam, sway, u8, up, warm, zone  # noqa: E402
 
-CEILING = 430                                                # ниже подписей (нижний край подписей — 422 px)
+CHIN = 1108                                                  # ниже этой строки лиц нет: там подписи
 NEED = {"hook": ["n01-ask", "n01b-ask"], "oven": ["n02-tandoor"], "crust": ["n03-crust"], "answer": ["n04-ardi", "n04b-ardi"], "friend": ["n05-friend", "n05b-friend"],
-        "town": ["n07-morning"], "walk": ["n06-walk", "n06b-walk", "n06c-empty"], "hands": ["n08-hands"], "door": ["n09-door"], "table": ["n10-table", "n10b-table"],
-        "tea": ["n11-tea"], "mother": ["n12-mother", "n12b-mother"], "final": ["n13-ardi", "n13b-ardi"]}
+        "town": ["n07-morning"], "walk": ["n06-walk", "n06b-walk", "n06c-empty"], "hands": ["n08-hands"], "door": ["n09-door"], "table": ["n10b-table"],
+        "joy": ["n14-joy", "n14b-joy", "n10b-table"], "mother": ["n12-mother", "n12b-mother"], "final": ["n13-ardi", "n13b-ardi"]}
+DISSOLVE = {"town": 8, "walk": 8, "door": 7, "table": 7, "joy": 10, "mother": 7, "final": 8}      # кадров; остальные стыки — пар или склейка
+USES = {"oven": ["hook"], "joy": ["table"]}                 # чьим кодом ещё пользуется сцена (для отпечатка в make.py)
 
 
 def check_pictures(names):
@@ -63,19 +66,27 @@ class Scene:
 
 
 class Fire:
-    """Живой огонь в настоящем зеве печи: картинка дрожит светом, поверх — языки по форме зева."""
+    """Живой огонь в настоящем зеве печи: картинка дрожит светом, поверх — языки по форме зева, размытые как фон.
+    Низ пламени тает у порога зева (base), всё, что стоит перед печью (front), огонь не трогает."""
 
-    def __init__(self, src, arch, blur, seed, power):
+    def __init__(self, src, arch, blur, seed, power, base, front=()):
         xs, ys = [p[0] for p in arch], [p[1] for p in arch]
-        x0, y0, x1, y1 = self.box = (min(xs) - 10, min(ys) - 10, max(xs) + 10, max(ys) + 6)
+        pad = round(blur * 3)
+        x0, y0, x1, y1 = self.box = (min(xs) - pad, min(ys) - pad, max(xs) + pad, max(ys) + pad)
         self.size = ((x1 - x0) * 2, (y1 - y0) * 2)
-        self.m = np.asarray(Image.fromarray(zone(polys=[arch], blur=blur)[y0:y1, x0:x1]).resize(self.size, Image.BICUBIC))
+        m = zone(polys=[arch], blur=blur) * np.clip((base + 3 - K.FY) / 20, 0, 1) ** 1.2
+        if front:
+            m = m * (1 - zone(polys=[front], blur=4))
+        self.m = np.asarray(Image.fromarray(m[y0:y1, x0:x1]).resize(self.size, Image.BICUBIC))
         self.under = np.asarray(src.crop((x0 * 2, y0 * 2, x1 * 2, y1 * 2)), np.float32)
-        self.seed, self.power = seed, power
+        self.seed, self.power, self.soft = seed, power, blur * 1.5
+        self.to = round((base - y0) * 2)                     # языки растут от порога
 
     def on(self, im, t):
         fl = flicker(t, self.seed)
-        col, _ = K.fire(self.size, t, seed=self.seed + 2)
+        col = np.zeros((self.size[1], self.size[0], 3), np.float32)
+        col[:self.to] = K.fire((self.size[0], self.to), t, seed=self.seed + 2)[0]
+        col = np.asarray(Image.fromarray(u8(col)).filter(ImageFilter.GaussianBlur(self.soft)), np.float32)
         im.paste(Image.fromarray(u8(self.under * (1 + (fl - 1) * 2 * self.m[..., None]) + col * (self.m * self.power * fl)[..., None])), (self.box[0] * 2, self.box[1] * 2))
         return fl
 
@@ -102,13 +113,13 @@ class Hook(Scene):
                        bread=(zone(polys=[bread], grow=6, blur=16), (745, 1420)), chest=(zone(ellipses=[(790, 1230, 190, 110), (240, 1260, 190, 120)], blur=46), (790, 1400)),
                        tassel=(zone(polys=[[(868, 755), (900, 770), (930, 815), (905, 850), (880, 820)]], grow=6, blur=9), (868, 764)),
                        oven=(zone(boxes=[(330, 920, 700, 1360)], blur=60), (560, 1100)))
-        self.fire = Fire(self.src, self.ARCH, 7, 3, 0.55)
+        self.fire = Fire(self.src, self.ARCH, 7, 3, 0.52, 1138, front=[(380, 1126), (440, 1131), (490, 1137), (520, 1147), (545, 1170), (545, 1260), (380, 1260)])
         self.rays = Rays((1120, 560), angle=139, spread=26, length=1500)
         self.dust = Specks(46, (380, 560, 1080, 1300), "dust", seed=4)
 
     def cam(self, t):
         d = ramp(t, -1.2, max(self.sec, 1.0) + 1.0)
-        return Cam(556 - 34 * d, 1000 - 6 * d, 1.055 + 0.03 * d)
+        return Cam(552 - 26 * d, 1038 - 4 * d, 1.10 + 0.03 * d)      # подбородок Тима — над подписью
 
     def render(self, t, cam=None, light=True):
         im = self.src.copy()
@@ -285,7 +296,7 @@ class Answer(Scene):
                        bread=(zone(polys=[bread], grow=6, blur=22), (600, 1560)), chest=(zone(ellipses=[(620, 1210, 250, 110)], blur=50), (620, 1400)),
                        tassel=(zone(polys=[[(795, 620), (830, 620), (875, 720), (830, 745), (805, 700)]], grow=8, blur=10), (805, 628)),
                        oven=(zone(boxes=[(-50, 860, 460, 1380)], blur=60), (330, 1100)))
-        self.fire = Fire(self.src, self.ARCH, 9, 21, 0.42)
+        self.fire = Fire(self.src, self.ARCH, 9, 21, 0.40, 1155)
         self.rays = Rays((1150, 480), angle=134, spread=24, length=1600, seed=8)
         self.dust = Specks(44, (120, 480, 1080, 1300), "dust", seed=6)
 
@@ -345,7 +356,7 @@ class Friend(Scene):
         band = np.exp(-((self.diag - g) / 46) ** 2) * 0.34 + np.exp(-((self.diag - g + 120) / 20) ** 2) * 0.22
         im.paste(Image.new("RGB", (820, 540), (255, 250, 240)), (840, 1660), Image.fromarray(u8(self.lens * band)))
         s = ramp(t, -0.5, self.sec + 0.5)
-        c = Cam(548 - 10 * s, 948 - 4 * s, 1.03 + 0.03 * s, -0.5 * s)
+        c = Cam(502 - 10 * s, 1068 + 4 * s, 1.17 + 0.03 * s, -0.5 * s)      # лицо Тима целиком над подписью (она здесь опущена)
         talk, br = self.talk("second", t), breath(t, 2.9, 0.2)
         ask = ramp(t, ev["ask"] - 0.12, ev["ask"] + 0.45)
         rig = lambda X, Y: self.rig.field(X, Y, tim=dict(dx=-9 * s), chest=dict(dy=-4 * br),                                      # noqa: E731
@@ -440,7 +451,7 @@ class Walk(Scene):
         ph = math.pi * t / self.STEP
         zb = 1.17 - 0.085 * u                                    # улица уходит назад — они идут на нас
         bob_cam = 1.3 * math.sin(2 * ph + 0.6)
-        f = np.asarray(shoot(self.back, Cam(540 - 12 * u + 3 * math.sin(ph), 930 + bob_cam, zb)), np.float32)
+        f = np.asarray(shoot(self.back, Cam(540 - 12 * u + 3 * math.sin(ph), 994 + bob_cam, zb)), np.float32)
         shade = self.dapple(t)
         for who in ("tim", "ardi"):
             p = ph if who == "ardi" else ph * 0.97 + 1.35
@@ -449,15 +460,15 @@ class Walk(Scene):
             talk = self.talk("main", t)
             if who == "ardi":
                 im = self.ardi.copy()
-                self.a_lids.on(im, blink_at(t, [0.50, 2.55, 4.6]))
+                self.a_lids.on(im, blink_at(t, [0.62, 2.75, 4.6]))
                 self.say.on(im, self.mouth("main", t))
-                c = Cam(540, 960, 1.0 + 0.012 * u)
+                c = Cam(540, 1032, 1.085 + 0.012 * u)
                 fld = lambda X, Y: self.arig.field(X, Y, head=dict(dy=4.5 * (late - 0.6) + 2.5 * talk, rot=-0.7 * side + 0.8 * sway(t, 6, 2.9) + 0.9 * talk), chest=dict(dy=1.5 * late),      # noqa: E731
                                                    bread=dict(dy=5 * (late - 0.5), rot=0.7 * side), tassel=dict(rot=9 * math.cos(p - 0.9)), low=dict(dx=7 * side))
             else:
                 im = self.tim.copy()
-                self.t_lids.on(im, blink_at(t, [1.45, 3.7]))
-                c = Cam(540, 960, 1.0 + 0.016 * u)
+                self.t_lids.on(im, blink_at(t, [1.20, 3.5]))
+                c = Cam(540, 1032, 1.085 + 0.016 * u)
                 fld = lambda X, Y: self.trig.field(X, Y, head=dict(dy=4.5 * (late - 0.6), rot=0.8 * side + 1.5 * ramp(t, 0.1, 0.9) + 0.5 * sway(t, 7, 2.2)), curls=dict(dy=3.5 * (late - up_), dx=1.5 * side),      # noqa: E731
                                                    arm=dict(rot=1.6 * side), low=dict(dx=-7 * side))
             dy, dx, roll = -7.0 * (up_ - 0.62), 4.0 * side, 0.32 * side
@@ -492,7 +503,7 @@ class Hands(Scene):
         ph = math.pi * (t + 0.2) / self.STEP
         bob, side, late = abs(math.sin(ph)), math.cos(ph), abs(math.sin(ph - 0.45))
         z = 1.174 + 0.004 * u
-        c = Cam(540 + 30 - 60 * u + 5 * side, 0, z, 0.0)          # верх картинки прижат: хлеб не поднимается выше CEILING
+        c = Cam(540 + 30 - 60 * u + 5 * side, 0, z, 0.0)          # верх картинки прижат: хлеб не уходит под плашку источника
         s = 15
         Y, X = np.mgrid[0:H:s, 0:W:s].astype(np.float32)
         n = K.noise(X * 0.050 + 7, Y * 0.045 - t * 15, 95) * 0.6 + K.noise(X * 0.12, Y * 0.10 - t * 26, 96) * 0.4
@@ -556,44 +567,33 @@ class Door(Scene):
 
 
 class Table(Scene):
-    """n10 → n10b: Арди опускает хлеб на скатерть. Крупно — руки несут хлеб вниз (n10), склейка на движении, общий план — хлеб ложится,
-    семья смотрит на него (n10b). Хлеб в кадре всегда один; лица родителей меняются только на склейке."""
-    LAND = 0.86                                                # сколько длится опускание, с
-    CUT = 0.47                                                 # на какой доле пути склейка
-    WAY = np.array([-93.0, 175.0])                             # путь хлеба от n10 до n10b
+    """n10b: сразу общий план. Арди держит хлеб над скатертью и мягко кладёт, семья смотрит на хлеб. Хлеб в кадре один, склеек нет."""
+    LAND = 1.00                                                # сколько длится опускание, с
+    FROM = 0.45                                                # с какой доли пути начинаем: хлеб в руках над столом
+    WAY = np.array([-93.0, 175.0])                             # полный путь хлеба до его места на картинке
 
     def __init__(self, T, name="table"):
         super().__init__(T, name)
-        a, b = pic("n10-table"), pic("n10b-table")
-        self.a, self.b = cut_layer("n10-ardi").convert("RGBa"), cut_layer("n10b-ardi").convert("RGBa")
-        self.pot = cut_layer("n10-pot").convert("RGBa")
+        b = pic("n10b-table")
+        self.b, self.pot = cut_layer("n10b-ardi").convert("RGBa"), cut_layer("n10-pot").convert("RGBa")
         plate = Image.open(EP / "build/cut/n10-plate.png").convert("RGB")
-        self.pa = big(plate)
         m = np.asarray(self.b.resize((W, H)), np.float32)[..., 3] / 255
         m = np.maximum(np.asarray(Image.fromarray(u8(m * 255)).filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(3)), np.float32) / 255,
                        zone(polys=[[(690, 1330), (845, 1330), (845, 1395), (760, 1445), (690, 1445)]], blur=4))[..., None]      # пальцы за носиком чайника — тоже убрать
         self.done = big(b)
         self.pb = big(Image.fromarray(u8(np.asarray(b, np.float32) * (1 - m) + np.asarray(plate, np.float32) * m)))
-        self.arm_a = self.bones([((686 + 114 * math.cos(i * math.pi / 4), 1206 + 49 * math.sin(i * math.pi / 4)), 1.0) for i in range(8)] +
-                                [((780, 1245), 1), ((845, 1215), 1), ((557, 1205), 1), ((578, 1250), 1), ((600, 1160), 1), ((860, 1196), .96), ((862, 1243), .96), ((935, 1168), .62), ((935, 1232), .66), ((1000, 1190), .30),
-                                 ((690, 1138), .93), ((745, 1108), .66), ((790, 1170), .72), ((790, 1062), .34), ((862, 1288), .62)],
-                                [(850, 1130), (835, 1040), (1020, 1070), (1040, 1130), (900, 1045), (890, 1150)], [(865, 1004), (845, 920), (805, 860), (910, 752), (1010, 870), (1010, 940), (965, 990)],
-                                [(1075, 1260), (990, 1300), (1000, 1335), (850, 1345), (1079, 1335)])
         self.arm_b = self.bones([((593 + 126 * math.cos(i * math.pi / 4), 1381 + 58 * math.sin(i * math.pi / 4)), 1.0) for i in range(8)] +
                                 [((640, 1308), 1), ((610, 1322), 1), ((740, 1388), 1), ((715, 1402), 1), ((790, 1350), 1), ((668, 1265), .95), ((712, 1296), .95), ((722, 1180), .62), ((795, 1203), .58), ((765, 1085), .30),
-                                 ((800, 1330), .94), ((842, 1348), .94), ((845, 1262), .68), ((935, 1242), .44), ((900, 1200), .40)],
+                                 ((800, 1330), .94), ((818, 1364), .94), ((842, 1352), .93), ((872, 1331), .84), ((906, 1302), .68), ((845, 1262), .68), ((935, 1242), .44), ((900, 1200), .40)],
                                 [(842, 1145), (815, 1045), (995, 1085), (1020, 1150), (880, 1055), (880, 1180)], [(853, 1020), (822, 945), (778, 878), (905, 766), (988, 880), (995, 940), (945, 997)],
-                                [(1073, 1255), (980, 1302), (1000, 1335), (900, 1335), (1079, 1335)])
-        fam = dict(dad_h=(zone(polys=[[(150, 870), (155, 760), (220, 715), (310, 730), (345, 830), (335, 930), (280, 950), (210, 930)]], grow=6, blur=14), (255, 955)),
-                   mom_h=(zone(polys=[[(425, 900), (430, 800), (480, 750), (540, 752), (585, 820), (585, 910), (555, 945), (470, 950)]], grow=6, blur=14), (510, 965)),
-                   dad=(zone(ellipses=[(250, 1060, 170, 130)], blur=50), (250, 1250)), mom=(zone(ellipses=[(540, 1040, 130, 120)], blur=46), (540, 1250)),
-                   girl=(zone(polys=[[(100, 1200), (100, 990), (190, 1000), (215, 1160), (190, 1215)]], grow=8, blur=18), (120, 1230)),
-                   shadow=(zone(ellipses=[(620, 1377, 118, 26)], grow=4, blur=12) * np.clip((705 - K.FX) / 30, 0, 1).astype(np.float32), (620, 1377)),
-                   ardi_h=(zone(polys=[[(760, 900), (775, 815), (830, 770), (910, 758), (990, 810), (1000, 940), (950, 1000), (865, 1024), (815, 980)]], grow=8, blur=14), (880, 1040)),
-                   ardi=(zone(ellipses=[(920, 1110, 130, 130)], blur=46), (980, 1300)), curtain=(zone(boxes=[(770, 560, 930, 880)], blur=30), (850, 560)))
-        self.fam = Rig(**fam)
+                                [(1073, 1255), (985, 1290), (1000, 1335), (955, 1338), (1079, 1335)])
+        self.fam = family_bones()
         self.rays = Rays((1120, 640), angle=146, spread=26, length=1500, seed=38)
         self.dust = Specks(44, (120, 520, 1080, 1250), "dust", seed=36)
+
+    @staticmethod
+    def cam(t, t0, sec):
+        return Cam(540 + 4 * ramp(t, t0, sec), 1042, 1.13 - 0.024 * ramp(t, -0.3, sec))
 
     @staticmethod
     def bones(load, torso, head, still):
@@ -612,132 +612,111 @@ class Table(Scene):
     def frame(self, t):
         t0 = self.ev["down"]
         q = min(max((t - t0) / self.LAND, 0), 1)
-        k = q * q * q * (q * (q * 6 - 15) + 10)                   # плавно разогнался — плавно положил
+        k = self.FROM + (1 - self.FROM) * K.ease(q)                # плавно разогнался — плавно положил
         after = t - t0 - self.LAND
         br, br2 = breath(t, 3.1), breath(t, 3.6, 0.5)
-        wide = k >= self.CUT
-        talk_look = ramp(t, t0 + 0.2, t0 + 1.0)
-        fl = dict(dad=dict(dy=-2.0 * br2), mom=dict(dy=-1.8 * br), girl=dict(rot=0.9 * sway(t, 4, 2.3) + 1.0 * talk_look, dy=1.5 * talk_look), curtain=dict(rot=0.35 * sway(t, 9, 2.6)))
-        if not wide:
-            pre = 1 - ramp(t, -0.4, t0 + 0.15)                     # до начала хлеб ещё чуть подаётся вперёд
-            c = Cam(742 - 8 * k / self.CUT, 1072 + 30 * k / self.CUT, 1.52 + 0.03 * ramp(t, -0.3, t0 + 0.5))
-            fld = self.pose(self.arm_a, k, 1, lift=(10 * pre, -7 * pre - 2.5 * br * (1 - q)), lean=3.0 * pre + 0.8 * sway(t, 2, 3.0))
-            plate, man = self.pa, self.a
-            fam = lambda X, Y: self.fam.field(X, Y, mom_h=dict(rot=0.5 * sway(t, 3, 2.8) - 3.0 * k, dx=6 * k, dy=3 * k), shadow=dict(dx=-46 * k, dy=3 * k, grow=-0.10 * k), **fl)      # noqa: E731
-        else:
-            c = Cam(540 + 4 * ramp(t, t0, self.sec), 1100, 1.125 - 0.022 * ramp(t, t0 + 0.3, self.sec + 0.4))
-            fld = self.pose(self.arm_b, 1 - k, -1)
-            plate, man = (self.pb, self.b) if q < 1 else (self.done, None)      # хлеб лёг — дальше сама картинка n10b
-            nod, live = bump(t, self.ev["done"] - 0.45, 0.3, 0.6), ramp(after, 0.0, 0.4)
-            fam = lambda X, Y: self.fam.field(X, Y, mom_h=dict(rot=0.5 * sway(t, 3, 2.8) + 2.0 * (1 - k), dx=-4 * (1 - k), dy=2.0 * nod), dad_h=dict(rot=0.5 * sway(t, 6, 3.3) + 1.6 * nod, dy=3.0 * nod - 4 * (1 - k)),      # noqa: E731
-                                              ardi_h=dict(rot=live * (0.8 * sway(t, 2, 3.0)), dy=live * (1.6 * nod - 1.2 * br)), ardi=dict(dy=-1.6 * br * live),
-                                              shadow=dict(dx=-40 * k * (q < 1), dy=3 * k * (q < 1), grow=-0.10 * k * (q < 1)), **fl)
-        v = 30 * q * q * (1 - q) ** 2 / (self.LAND * FPS)          # доля пути за кадр — для смаза
-        f = np.asarray(shoot(plate, c, fam), np.float32)
-        n = 5 if v > 0.02 else 1 if man else 0
-        acc = 0
-        for j in range(n):
-            e = (j / (n - 1) - 0.5) * 0.55 * v if n > 1 else 0.0
-            g = fld if n == 1 else (self.pose(self.arm_a, k + e, 1, lift=(0, 0)) if not wide else self.pose(self.arm_b, 1 - k - e, -1))
-            acc = acc + np.asarray(shoot(man, c, g), np.float32)
-        if n:
-            f = over(f, acc / n)
-            f = over(f, shoot(self.pot, c, fam))
+        look = ramp(t, t0 + 0.2, t0 + 1.0)
+        c = self.cam(t, t0, self.sec)
+        nod, live = bump(t, self.ev["done"] - 0.45, 0.3, 0.6), ramp(after, 0.0, 0.4)
+        fam = lambda X, Y: self.fam.field(X, Y, dad=dict(dy=-2.0 * br2), mom=dict(dy=-1.8 * br), girl=dict(rot=0.9 * sway(t, 4, 2.3) + 1.0 * look, dy=1.5 * look), curtain=dict(rot=0.35 * sway(t, 9, 2.6)),      # noqa: E731
+                                          mom_h=dict(rot=0.5 * sway(t, 3, 2.8) + 2.0 * (1 - k), dx=-4 * (1 - k), dy=2.0 * nod), dad_h=dict(rot=0.5 * sway(t, 6, 3.3) + 1.6 * nod, dy=3.0 * nod - 4 * (1 - k)),
+                                          ardi_h=dict(rot=live * (0.8 * sway(t, 2, 3.0)), dy=live * (1.6 * nod - 1.2 * br)), ardi=dict(dy=-1.6 * br * live),
+                                          shadow=dict(dx=-40 * k * (q < 1), dy=3 * k * (q < 1), grow=-0.10 * k * (q < 1)))
+        f = np.asarray(shoot(self.pb if q < 1 else self.done, c, fam), np.float32)      # хлеб лёг — дальше сама картинка n10b
+        if q < 1:
+            v = (1 - self.FROM) * 30 * q * q * (1 - q) ** 2 / (self.LAND * FPS)      # доля пути за кадр — для смаза
+            n = 5 if v > 0.02 else 1
+            hold = (1.5 * sway(t, 2, 3.0) * (1 - q), -2.5 * br * (1 - q))
+            acc = sum(np.asarray(shoot(self.b, c, self.pose(self.arm_b, 1 - k - ((j / (n - 1) - 0.5) * 0.55 * v if n > 1 else 0.0), -1, lift=hold)), np.float32) for j in range(n))
+            f = over(over(f, acc / n), shoot(self.pot, c, fam))
         f = self.rays.draw(f, t, 0.13)
-        bx, by = (686, 1180) if not wide else (593, 1350)
-        d = self.WAY * (k if not wide else k - 1)
-        x, y = c.to(bx + d[0], by + d[1])
+        d = self.WAY * (k - 1)
+        x, y = c.to(593 + d[0], 1350 + d[1])
         f = steam(f, t, (x, y, 210 * c.z), height=250 * c.z, power=0.55, seed=63)
         return self.dust.draw(f, t, 0.24)
 
 
-class Tea(Scene):
-    """n11: чай льётся в пиалу — струя, круги, уровень растёт; на слове «Нанды» взгляд камеры переходит на хлеб рядом."""
+def family_bones(**more):
+    """Кости семьи на n10b: головы, дыхание, штора, тень под хлебом."""
+    return Rig(**more, dad_h=(zone(polys=[[(150, 870), (155, 760), (220, 715), (310, 730), (345, 830), (335, 930), (280, 950), (210, 930)]], grow=6, blur=14), (255, 955)),
+               mom_h=(zone(polys=[[(425, 900), (430, 800), (480, 750), (540, 752), (585, 820), (585, 910), (555, 945), (470, 950)]], grow=6, blur=14), (510, 965)),
+               dad=(zone(ellipses=[(250, 1060, 170, 130)], blur=50), (250, 1250)), mom=(zone(ellipses=[(540, 1040, 130, 120)], blur=46), (540, 1250)),
+               girl=(zone(polys=[[(100, 1200), (100, 990), (190, 1000), (215, 1160), (190, 1215)]], grow=8, blur=18), (120, 1230)),
+               shadow=(zone(ellipses=[(620, 1377, 118, 26)], grow=4, blur=12) * np.clip((705 - K.FX) / 30, 0, 1).astype(np.float32), (620, 1377)),
+               ardi_h=(zone(polys=[[(760, 900), (775, 815), (830, 770), (910, 758), (990, 810), (1000, 940), (950, 1000), (865, 1024), (815, 980)]], grow=8, blur=14), (880, 1040)),
+               ardi=(zone(ellipses=[(920, 1110, 130, 130)], blur=46), (980, 1300)), curtain=(zone(boxes=[(770, 560, 930, 880)], blur=30), (850, 560)))
 
-    def __init__(self, T, name="tea"):
+
+class Joy(Scene):
+    """n14: тот же стол, семья уже ест хлеб. n14 совпадает с n10b до пикселя, но мягче — поэтому из неё взято только то, что изменилось
+    (руки с хлебом, улыбка сестры, разломанная лепёшка, взгляд Арди), остальное — из чёткой n10b. На словах «Нанды үйдөгүлөр көрөт»
+    все смеются (пара n14b): сестра первой, за ней папа, Арди и мама. Камера продолжает ход из table и чуть подходит."""
+    # лицо: (точки глаз и бровей на n14 → на n14b, фигура), (точки рта, фигура), когда смеётся (от слова «Нанды», с)
+    LAUGH = {
+        "girl": ([((136, 1111), (138, 1114)), ((154, 1093), (156, 1096)), ((176, 1082), (177, 1088)), ((146, 1131), (149, 1137)), ((154, 1117), (157, 1129)), ((165, 1110), (168, 1124)), ((177, 1126), (178, 1130)), ((164, 1138), (168, 1126))],
+                 [(128, 1120), (136, 1096), (168, 1072), (186, 1078), (200, 1096), (200, 1128), (182, 1143), (148, 1143)],
+                 [((178, 1168), (175, 1168)), ((208, 1162), (207, 1162)), ((192, 1169), (192, 1167)), ((194, 1179), (192, 1182)), ((200, 1184), (198, 1190))],
+                 [(168, 1160), (192, 1156), (213, 1155), (212, 1170), (206, 1198), (188, 1201), (170, 1184)], (-0.05, 0.95)),
+        "dad": ([((241, 851), (242, 854)), ((265, 830), (266, 832)), ((286, 819), (287, 825)), ((304, 808), (306, 814)), ((326, 806), (327, 807)), ((255, 864), (256, 868)), ((289, 857), (288, 856)), ((275, 851), (274, 857)), ((274, 869), (274, 859)),
+                 ((330, 826), (331, 831)), ((314, 845), (313, 844)), ((319, 831), (321, 837)), ((323, 842), (322, 839))],
+                [(234, 856), (244, 812), (300, 795), (332, 795), (337, 830), (334, 850), (300, 862), (290, 872), (250, 874)],
+                [((290, 901), (285, 900)), ((333, 890), (332, 888)), ((313, 898), (313, 896)), ((313, 899), (313, 905)), ((313, 907), (311, 911)), ((306, 884), (306, 886))],
+                [(274, 894), (300, 884), (336, 874), (343, 884), (338, 906), (318, 921), (290, 918), (276, 906)], (0.20, 1.12)),
+        "ardi": ([((806, 908), (805, 911)), ((829, 914), (830, 919)), ((851, 915), (850, 919)), ((879, 914), (883, 918)), ((906, 925), (905, 928)), ((809, 933), (807, 941)), ((835, 949), (834, 951)), ((819, 928), (820, 944)), ((824, 953), (820, 945)),
+                  ((862, 945), (862, 954)), ((900, 943), (899, 950)), ((876, 936), (878, 947)), ((889, 938), (888, 947)), ((876, 959), (878, 948))],
+                 [(799, 930), (802, 902), (850, 901), (906, 907), (913, 935), (905, 962), (870, 966), (836, 960), (805, 956)],
+                 [((826, 986), (826, 987)), ((877, 986), (878, 986)), ((848, 996), (850, 993)), ((848, 997), (850, 1000)), ((847, 1000), (850, 1005))],
+                 [(814, 978), (848, 984), (888, 976), (886, 994), (862, 1013), (836, 1010), (818, 994)], (0.40, 1.28)),
+        "mom": ([((490, 859), (491, 861)), ((510, 838), (509, 843)), ((528, 830), (529, 835)), ((549, 823), (550, 827)), ((570, 817), (573, 823)), ((498, 872), (498, 875)), ((534, 867), (534, 870)), ((518, 862), (518, 869)), ((518, 880), (518, 870)),
+                 ((579, 841), (581, 845)), ((558, 858), (558, 860)), ((566, 843), (568, 851)), ((566, 861), (568, 852))],
+                [(483, 866), (494, 826), (545, 807), (576, 807), (583, 845), (578, 868), (540, 882), (494, 886)],
+                [((530, 903), (530, 903)), ((552, 905), (552, 906)), ((577, 886), (577, 885))], [(522, 896), (550, 900), (582, 878), (580, 896), (556, 914), (528, 912)], (0.50, 1.28))}
+
+    def __init__(self, T, name="joy"):
         super().__init__(T, name)
-        im = pic("n11-tea")
-        self.src = big(im)
-        self.rig = Rig(pot=(zone(polys=[[(400, 1080), (450, 1000), (470, 880), (560, 740), (680, 730), (760, 640), (900, 610), (1000, 540), (1120, 480), (1120, 920), (960, 830), (860, 930), (840, 1050), (740, 1160), (600, 1150), (500, 1090), (440, 1120), (405, 1108)]],
-                                 grow=10, blur=12), (840, 800)), leaves=(zone(ellipses=[(80, 540, 110, 110)], blur=26), (70, 660)), curtain=(zone(boxes=[(760, 200, 930, 640)], blur=30), (850, 180)))
-        # поверхность чая: верхняя дуга (дальний край), нижняя — край пиалы; крупный кусок 2× для подъёма уровня
-        self.x = np.arange(330, 592, 0.5, dtype=np.float32)
-        xs = self.x
-        self.top = np.interp(xs, [330, 336, 360, 400, 460, 520, 560, 582, 592], [1325, 1323, 1313, 1303, 1297.5, 1302, 1312, 1322, 1326]).astype(np.float32)
-        self.bot = np.interp(xs, [330, 340, 360, 400, 460, 520, 560, 580, 592], [1325, 1325, 1331, 1337.5, 1340, 1337, 1331, 1324, 1326]).astype(np.float32)
-        self.cup = np.asarray(self.src.crop((660, 2500, 1184, 2700)), np.float32)      # x 330…592, y 1250…1350
-        self.dust = Specks(40, (100, 380, 1080, 1250), "dust", seed=46)
-        self.rays = Rays((1130, 300), angle=136, spread=24, length=1700, seed=48)
+        a = np.asarray(pic("n10b-table"), np.float32)
+        j, b = (self.same_wall(a, np.asarray(pic(n), np.float32)) for n in ("n14-joy", "n14b-joy"))
+        where = zone(polys=[[(60, 1120), (170, 1120), (270, 1060), (400, 1060), (400, 1230), (330, 1260), (330, 1490), (60, 1490)]], boxes=[(430, 1300, 735, 1470), (785, 895, 940, 965)], blur=4) > 0.5
+        sj, sa = (np.asarray(Image.fromarray(u8(x)).filter(ImageFilter.GaussianBlur(3)), np.float32) for x in (j, a))
+        m = Image.fromarray(u8(((np.abs(sj - sa).max(2) > 20) & where) * 255.0)).filter(ImageFilter.MaxFilter(13)).filter(ImageFilter.GaussianBlur(3))
+        one = Image.fromarray(u8(a + (j - a) * (np.asarray(m, np.float32)[..., None] / 255)))
+        self.src, glad = big(one), Image.fromarray(u8(b))
+        self.faces = {k: (Mouth(one, glad, e, polys=[ez], blur=4, steps=6, mix=(0.60, 0.98)), Mouth(one, glad, l_, polys=[lz], blur=4, steps=6), when) for k, (e, ez, l_, lz, when) in self.LAUGH.items()}
+        self.fam = family_bones(dad_hand=(zone(polys=[[(150, 1190), (215, 1130), (280, 1075), (375, 1085), (385, 1150), (300, 1185), (200, 1220)]], grow=6, blur=14), (150, 1210)),
+                                girl_hand=(zone(polys=[[(130, 1390), (190, 1250), (215, 1215), (285, 1225), (290, 1310), (240, 1370), (170, 1420)]], grow=6, blur=16), (110, 1400)))
+        tb = T["scenes"]["table"]
+        sec = (tb["f1"] - tb["f0"]) / FPS
+        self.came, self.before = Table.cam(sec, tb["ev"]["down"], sec), sec
+        self.rays = Rays((1120, 640), angle=146, spread=26, length=1500, seed=38)
+        self.dust = Specks(44, (120, 520, 1080, 1250), "dust", seed=36)
 
-    def brew(self, t):
-        """Пиала с чаем в момент t: уровень поднимается, от струи расходятся круги."""
-        rise = 9.0 * ramp(t, 0.1, self.sec + 0.6)
-        h, w = self.cup.shape[:2]
-        yy = np.arange(h, dtype=np.float32)[:, None] / 2 + 1250
-        top, bot = self.top[None], self.bot[None]
-        new = top - rise * np.clip((bot - top) / 20, 0, 1)
-        wall = 1268.0
-        src = np.where(yy < wall, yy, np.where(yy < new, wall + (yy - wall) * (top - wall) / np.maximum(new - wall, 1), np.where(yy < bot, top + (yy - new) * (bot - top) / np.maximum(bot - new, 0.5), yy)))
-        mx = np.broadcast_to(np.arange(w, dtype=np.float32)[None], (h, w))
-        a = K._pick(self.cup, mx, np.broadcast_to((src - 1250) * 2, (h, w)))
-        inside = np.clip((yy - new) / 1.5, 0, 1) * np.clip((bot - yy) / 1.5, 0, 1)
-        X = self.x[None] - 405
-        r = np.hypot(X, (yy - 1319 + rise * 0.6) * 3.4)
-        wave = np.sin(r * 0.34 - t * 17) * np.exp(-r / 62) + 0.5 * np.sin(r * 0.19 - t * 11 + 1) * np.exp(-r / 110)
-        shake = np.exp(-(r / 15) ** 2) * (0.75 + 0.25 * math.sin(t * 40))
-        a = a + (inside * wave * 30)[..., None] * np.array([1.0, 0.78, 0.35], np.float32) + (inside * shake * 62)[..., None] * np.array([1.0, 0.88, 0.62], np.float32)
-        return Image.fromarray(u8(a)), rise
-
-    def stream(self, f, t, c, tilt):
-        """Струя из носика в пиалу: сужается книзу, дрожит, просвечивает, по левому краю — блик."""
-        s = np.linspace(0, 1, 60)
-        px, py = 840, 800
-        r = math.radians(tilt)
-        x0, y0 = px + math.cos(r) * (424 - px) - math.sin(r) * (1095 - py), py + math.sin(r) * (424 - px) + math.cos(r) * (1095 - py)
-        y1 = 1318 - 5 * ramp(t, 0.1, self.sec)
-        x = x0 - 19 * np.sqrt(np.clip(s * 1.05, 0, 1)) + 1.1 * np.sin(s * 9 - t * 31) * s
-        y = y0 + (y1 - y0) * s ** 1.15
-        w = (8.2 - 3.6 * np.sqrt(s) + 0.9 * np.sin(s * 15 - t * 44) * np.clip(s * 2, 0, 1)) * (0.94 + 0.06 * math.sin(t * 9))
-        X, Y = c.to(x, y)
-        q = 3
-        bx0, by0 = int(X.min() - 40), int(Y.min() - 20)
-        bw, bh = int(X.max() - X.min() + 80), int(Y.max() - Y.min() + 40)
-        layer = np.zeros((bh * q, bw * q), np.float32)
-        cols = []
-        for a_, b_ in ((-1.0, 1.0), (-0.66, -0.24), (0.42, 0.86)):
-            m = Image.new("L", (bw * q, bh * q), 0)
-            L = [((X[i] + w[i] * a_ * c.z - bx0) * q, (Y[i] - by0) * q) for i in range(60)] + [((X[i] + w[i] * b_ * c.z - bx0) * q, (Y[i] - by0) * q) for i in range(59, -1, -1)]
-            ImageDraw.Draw(m).polygon(L, fill=255)
-            cols.append(np.asarray(m.filter(ImageFilter.GaussianBlur(2.2)).resize((bw, bh), Image.BOX), np.float32) / 255)
-        body, hi, lo = cols
-        del layer
-        part = f[by0:by0 + bh, bx0:bx0 + bw]
-        under = part * np.array([0.98, 0.66, 0.24], np.float32)
-        tea = under * 0.30 + np.array([206, 122, 26], np.float32) * 0.70
-        part = part + (tea - part) * (body * 0.94)[..., None]
-        part = part + (np.array([255, 232, 176], np.float32) - part) * (hi * 0.62)[..., None]
-        part = part + (np.array([132, 62, 8], np.float32) - part) * (lo * 0.42)[..., None]
-        f[by0:by0 + bh, bx0:bx0 + bw] = part
-        return f
+    @staticmethod
+    def same_wall(a, x):
+        """Общий тон картинки — как у n10b (по стене)."""
+        return x + a[300:600, 300:700].mean((0, 1)) - x[300:600, 300:700].mean((0, 1))
 
     def frame(self, t):
-        im = self.src.copy()
-        cup, rise = self.brew(t)
-        im.paste(cup, (660, 2500))
-        go = ramp(t, self.ev["bread"] - 0.30, self.ev["bread"] + 0.45)
-        u = ramp(t, -0.4, self.sec + 0.3)
-        z = 1.20 + 0.05 * u + 0.07 * go
-        c = Cam(560 - 60 * u - 90 * go, 1085 - 15 * go, z, 0.5 - 1.0 * u)
-        tilt = -0.35 * ramp(t, 0.0, self.sec) + 0.12 * sway(t, 4, 1.7)
-        rig = lambda X, Y: self.rig.field(X, Y, pot=dict(rot=tilt), leaves=dict(rot=1.2 * sway(t, 6, 1.7)), curtain=dict(rot=0.4 * sway(t, 9, 2.4)))      # noqa: E731
-        f = np.asarray(shoot(im, c, rig), np.float32)
-        f = self.stream(f.copy(), t, c, tilt)
-        f = self.rays.draw(f, t, 0.13)
-        x, y = c.to(470, 1290)
-        f = steam(f, t, (x, y, 200 * z), height=330 * z, lean=0.10, power=0.95, seed=73)
-        x, y = c.to(250, 1030)
-        f = steam(f, t, (x, y, 330 * z), height=260 * z, power=0.42, seed=74)
-        return self.dust.draw(f, t, 0.24)
+        im, go = self.src.copy(), t + self.before              # свет, пар и пыль продолжают ход из table
+        fun = {}
+        for k, (eye, lip, (t0, t1)) in self.faces.items():
+            t0, t1 = self.ev["bread"] + t0, self.ev["bread"] + t1
+            fun[k] = ramp(t, t0, t0 + 0.28) * (1 - ramp(t, t1 - 0.26, t1))
+            eye.on(im, min(fun[k] * 1.25, 1.0)), lip.on(im, fun[k])
+        s = ramp(t, 0.0, self.sec + 0.6)
+        c0 = self.came
+        c = Cam(c0.cx - 24 * s, c0.cy + 20 * s, c0.z + 0.075 * s)
+        br, br2, glad = breath(t, 3.1), breath(t, 3.6, 0.5), ramp(t, 0.1, 1.3)
+        ha = {k: v * (0.5 + 0.5 * math.sin(2 * math.pi * 3.6 * t + q)) for (k, v), q in zip(fun.items(), (0, 1.9, 3.4, 5.1))}      # смех чуть качает голову
+        fam = lambda X, Y: self.fam.field(X, Y, dad=dict(dy=-2.0 * br2 - 1.2 * ha["dad"]), mom=dict(dy=-1.8 * br - 0.8 * ha["mom"]), ardi=dict(dy=-1.6 * br - 0.8 * ha["ardi"]),      # noqa: E731
+                                          girl=dict(rot=-1.4 * glad + 0.8 * sway(t, 4, 2.3) - 1.4 * fun["girl"], dy=-1.0 * glad - 1.2 * br2 - 1.4 * ha["girl"]),
+                                          dad_h=dict(rot=-1.3 * fun["dad"] + 0.6 * sway(t, 6, 3.0), dy=-1.5 * ha["dad"]), mom_h=dict(rot=-1.5 * glad + 0.5 * sway(t, 3, 2.8), dy=1.4 * glad - 1.0 * ha["mom"]),
+                                          ardi_h=dict(rot=-1.0 * glad + 0.6 * sway(t, 2, 3.0), dy=-1.2 * br + 1.5 * fun["ardi"] - 1.2 * ha["ardi"]), dad_hand=dict(rot=0.5 * sway(t, 8, 2.6) - 0.8 * fun["dad"], dy=-2.0 * br2),
+                                          girl_hand=dict(rot=-1.5 * glad + 0.9 * sway(t, 5, 2.1), dy=-1.5 * br2), curtain=dict(rot=0.35 * sway(t, 9, 2.6)))
+        f = np.asarray(shoot(im, c, fam), np.float32)
+        f = self.rays.draw(f, go, 0.13 + 0.05 * glad)
+        x, y = c.to(593, 1350)
+        f = steam(f, go, (x, y, 210 * c.z), height=250 * c.z, power=0.55 - 0.15 * glad, seed=63)
+        return self.dust.draw(f, go, 0.24)
 
 
 class Mother(Scene):
@@ -761,11 +740,11 @@ class Mother(Scene):
     def frame(self, t):
         ev = self.ev
         im = self.src.copy()
-        self.lids.on(im, self.slow_blink(t, ev["see"] + 0.16))
+        self.lids.on(im, self.slow_blink(t, max(ev["see"] + 0.16, 0.33)))
         self.smile.on(im, ramp(t, 0.15, max(ev["done"], 1.0)))
         s = ramp(t, -0.5, self.sec + 0.5) - 0.5
         z = 1.055 - 0.02 * s
-        c = Cam(540 - 22 * s, 466 + (960 - 452) / z, z, -0.5 * s)
+        c = Cam(540 - 22 * s, 974, z, -0.5 * s)
         br = breath(t, 3.4)
         tilt = ramp(t, 0.1, self.sec + 0.2)
         rig = lambda X, Y: self.rig.field(X, Y, mom=dict(dx=16 * s), head=dict(rot=1.0 * tilt + 0.35 * sway(t, 3, 2.9) - 0.3, dy=3 * tilt - 1.4 * br), chest=dict(dy=-3.5 * br),      # noqa: E731
@@ -784,15 +763,15 @@ class Mother(Scene):
 
 
 class Final(Scene):
-    """n13: Арди говорит, рука на груди, спокойный взгляд в камеру; в тишине кивает и улыбается. Между подбородком и кистью — место для источника."""
+    """n13: Арди говорит, рука на груди, спокойный взгляд в камеру; в тишине кивает и улыбается. Последняя подпись — между подбородком и кистью."""
 
     def __init__(self, T, name="final"):
         super().__init__(T, name)
         a, b = pic("n13-ardi"), pic("n13b-ardi")
         self.src = big(a)
-        self.lids = K.Lids(a, b, ellipses=[(469, 884, 54, 34), (634, 869, 52, 35)], blur=6)
-        self.say = Mouth(a, b, [((500, 998), (517, 1008)), ((636, 978), (616, 997)), ((562, 1004), (565, 1003)), ((562, 1006), (565, 1020)), ((565, 1018), (563, 1036)), ((565, 1085), (567, 1091))],
-                         polys=[[(484, 984), (540, 984), (630, 962), (652, 976), (640, 1020), (614, 1066), (588, 1093), (544, 1093), (512, 1064), (488, 1020)]], blur=8)
+        self.lids = K.Lids(a, b, ellipses=[(470, 885, 53, 36), (632, 868, 52, 36)], blur=6)
+        self.say = Mouth(a, b, [((502, 998), (511, 1006)), ((629, 981), (624, 991)), ((561, 1004), (563, 1003)), ((561, 1007), (563, 1021)), ((561, 1014), (563, 1031)), ((565, 1085), (563, 1093))],
+                         polys=[[(486, 984), (540, 988), (630, 966), (648, 974), (642, 1020), (618, 1062), (592, 1097), (540, 1097), (508, 1062), (488, 1020)]], blur=8)
         head = [(275, 860), (285, 760), (340, 620), (440, 510), (550, 488), (650, 505), (760, 620), (800, 780), (805, 900), (770, 1010), (680, 1050), (620, 1085), (560, 1092), (500, 1078), (440, 1040), (330, 1000)]
         body = [(60, 1700), (100, 1480), (250, 1220), (440, 1130), (680, 1130), (840, 1230), (960, 1700), (980, 1940), (230, 1940), (260, 1720)]
         hand = [(330, 1560), (400, 1440), (440, 1380), (520, 1290), (560, 1300), (560, 1350), (700, 1330), (745, 1390), (720, 1470), (560, 1540), (440, 1600)]
@@ -805,11 +784,11 @@ class Final(Scene):
     def frame(self, t):
         ev = self.ev
         im = self.src.copy()
-        self.lids.on(im, blink_at(t, [0.10, ev["done"] + 0.16, ev["done"] + 1.55]))
+        self.lids.on(im, blink_at(t, [0.46, ev["done"] + 0.50, ev["done"] + 2.02]))
         self.say.on(im, self.mouth("main", t))
         s = ramp(t, -0.6, self.sec + 0.8)
-        z = 1.085 + 0.072 * s
-        c = Cam(552 + 6 * s, 484 + (960 - 444) / z, z, 0.35 - 0.7 * s)
+        z = 1.085 + 0.034 * s                                      # последний кадр спокойный: наезд вдвое медленнее прежнего
+        c = Cam(552 + 4 * s, 976, z, 0.2 - 0.4 * s)
         talk, br = self.talk("main", t), breath(t, 3.5)
         press = bump(t, ev["allah"] - 0.05, 0.30, 0.9)
         nod = bump(t, ev["done"] + 0.35, 0.40, 0.75)
@@ -823,7 +802,25 @@ class Final(Scene):
         return self.dust.draw(f, t, 0.24)
 
 
-SCENES = {"hook": Hook, "oven": Oven, "crust": Crust, "answer": Answer, "friend": Friend, "town": Town, "walk": Walk, "hands": Hands, "door": Door, "table": Table, "tea": Tea, "mother": Mother, "final": Final}
+SCENES = {"hook": Hook, "oven": Oven, "crust": Crust, "answer": Answer, "friend": Friend, "town": Town, "walk": Walk, "hands": Hands, "door": Door, "table": Table, "joy": Joy, "mother": Mother, "final": Final}
+
+
+class Shot:
+    """Сцена вместе с мягким входом из предыдущей: первые кадры — смесь её продолжения и новой сцены."""
+
+    def __init__(self, T, name):
+        self.sc, self.d = SCENES[name](T, name), DISSOLVE.get(name, 0)
+        names = list(T["scenes"])
+        self.old = SCENES[names[names.index(name) - 1]](T, names[names.index(name) - 1]) if self.d else None
+        self.n = self.sc.n
+
+    def frame(self, i):
+        f = self.sc.frame(i / FPS)
+        if i < self.d:
+            k = (i + 1) / (self.d + 1)
+            k = k * k * (3 - 2 * k)
+            f = np.asarray(self.old.frame(self.old.sec + i / FPS), np.float32) * (1 - k) + np.asarray(f, np.float32) * k
+        return u8(f)
 
 
 def main():
@@ -833,17 +830,17 @@ def main():
     if "--at" in sys.argv:
         name, at = args
         check_pictures([name])
-        sc = SCENES[name](T, name)
+        sh = Shot(T, name)
         (out / "look").mkdir(exist_ok=True)
         for t in at.split(","):
-            t = int(t[:-1]) / FPS if t[-1] == "f" else float(t)
-            Image.fromarray(u8(sc.frame(t))).save(out / f"look/{name}-{round(t * FPS):03d}.png")
+            i = int(t[:-1]) if t[-1] == "f" else round(float(t) * FPS)
+            Image.fromarray(sh.frame(i)).save(out / f"look/{name}-{i:03d}.png")
         return
     names = args or list(T["scenes"])
     check_pictures(names)
     for name in names:
-        sc = SCENES[name](T, name)
-        n = core.write_clip(out / f"ep/overlays/{name}.mp4", (u8(sc.frame(i / FPS)) for i in range(sc.n)), crf=12)
+        sh = Shot(T, name)
+        n = core.write_clip(out / f"ep/overlays/{name}.mp4", (sh.frame(i) for i in range(sh.n)), crf=12)
         print(f"{name}: {n} кадров", flush=True)
 
 

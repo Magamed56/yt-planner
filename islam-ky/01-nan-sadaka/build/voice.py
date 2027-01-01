@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Голос → времена сцен, рта, подписей и настройки для shorts/build/story.py. Секунд здесь нет — всё от слов записи.
 
-    python3 -I build/voice.py <папка с WAV> <words.json> <папка сборки> [--question 2] [--salawat 2]
+    python3 -I build/voice.py <папка с WAV> <words.json> <папка сборки> [--question 1|2] [--salawat 1|2]
 
 Берёт ky-nan-sadaka-main.wav (Арди) и ky-nan-sadaka-second.wav (Тим), находит в них реплики script.json, раскладывает их в
 порядке сценария в один диалог. Голос не ускоряется и не меняется: подгоняется только тишина между словами; внутри салавата
-не трогается ничего. --question 2, --salawat 2 — взять запасной вариант реплики (variants в script.json).
-Пишет в папку сборки: ep/audio/voice/dialog.wav, ep/build/ky.json, ep/build/times.json.
+не трогается ничего. По умолчанию берутся вторые варианты вопроса и салавата (variants в script.json). Слова «Хадистин мааниси
+мындай» в ролик не идут: пометка о пересказе стоит на плашке источника.
+Пишет в папку сборки: ep/audio/voice/dialog.wav, ep/build/ky.json, ep/build/times.json, ep/overlays/shade-NN.png (тени подписей).
 """
 import argparse
 import json
@@ -16,7 +17,7 @@ import wave
 from pathlib import Path
 
 import numpy as np
-from PIL import ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.dont_write_bytecode = True
 EP = Path(__file__).resolve().parents[1]
@@ -30,17 +31,18 @@ ZONE = json.loads((ROOT / "islam-ky/profile.json").read_text(encoding="utf-8"))[
 FONT = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 ap = argparse.ArgumentParser()
 ap.add_argument("voice"), ap.add_argument("words"), ap.add_argument("out")
-ap.add_argument("--question", type=int, default=1), ap.add_argument("--salawat", type=int, default=1)
+ap.add_argument("--question", type=int, default=2), ap.add_argument("--salawat", type=int, default=2)
 a = ap.parse_args()
 OUT = Path(a.out) / "ep"
-for d in ("audio/voice", "build"):
+for d in ("audio/voice", "build", "overlays"):
     (OUT / d).mkdir(parents=True, exist_ok=True)
 HEARD = json.loads(Path(a.words).read_text(encoding="utf-8"))
 
 # ---------- паузы между репликами и внутри них, с ----------
-GAP = {"q": 0.70, "yes": 0.50, "what": 0.90, "prophet": 0.90, "meaning": 1.00, "hadith": 2.75, "home": 1.15}      # после реплики
-TAIL = 2.80                                      # тишина в конце: кивок и улыбка, без строки источника
-INNER = {"q": 0.40, "yes": 0.66, "what": 0.3, "prophet": None, "meaning": 0.6, "hadith": 0.90, "home": 0.7, "aim": 0.7}     # длиннее — ужать; None — не трогать
+GAP = {"q": 0.60, "yes": 0.45, "what": 0.80, "prophet": 0.60, "hadith": 1.70, "home": 1.10}      # после реплики
+TAIL = 2.60                                      # тишина в конце: кивок и улыбка
+INNER = {"q": 0.40, "yes": 0.66, "what": 0.3, "prophet": None, "hadith": 0.90, "home": 0.7, "aim": 0.7}     # длиннее — ужать; None — не трогать
+PLATE = 0.90                                     # сколько плашка источника стоит после последнего слова хадиса
 
 
 # ---------- слова сценария во времени записи ----------
@@ -119,7 +121,6 @@ for who in ("main", "second"):
 T1 = [s["text"] for s in SCRIPT["scenes"]]
 hadith_intro = T1[3]
 p_text = hadith_intro[:hadith_intro.index("айткан.") + 7]
-m_text = hadith_intro[hadith_intro.index("айткан.") + 7:].strip()
 h_text, c_text = T1[4], T1[5]
 home_text = c_text[:c_text.index(".") + 1]
 aim_text = c_text[c_text.index(".") + 1:].strip()
@@ -137,7 +138,6 @@ PLAN = {                                                     # реплики д
     "yes": part("main", T1[1], T1[1]),
     "what": part("second", T1[2], T1[2]),
     "prophet": part("main", variant("main", 4), variant("main", 4)) if a.salawat == 2 else part("main", hadith_intro, p_text),
-    "meaning": part("main", hadith_intro, m_text),
     "hadith": part("main", h_text, h_text),
     "home": part("main", c_text, home_text),
     "aim": part("main", c_text, aim_text),
@@ -251,14 +251,16 @@ SC = {
     "friend": w("what", 0, -0.18),
     "town": w("prophet", 0, -0.42),
     "walk": max(w("prophet", i_bul, -0.06), min(salawat_end + 0.10, w("prophet", i_bul))),
-    "hands": w("hadith", 0, -0.24),
+    "hands": w("hadith", find("hadith", "аллахтан"), -0.12),      # «Эгер адам» Арди говорит ещё на ходу
     "door": w("hadith", find("hadith", "үйбүлөсүнө"), -0.14),
     "table": w("hadith", find("hadith", "бул"), -0.16),
-    "tea": L["hadith"]["end"] + 1.05,                          # источник успевают дочитать на общем столе
-    "mother": w("home", 1, -0.10),
+    "joy": L["hadith"]["end"] + 0.20,                          # тот же стол: семья рада хлебу — до конца «Нанды үйдөгүлөр көрөт»
+    "mother": w("home", 2, 0.06),
     "final": w("aim", 0, -0.26),
 }
 names = list(SC)
+if SC["hands"] - SC["walk"] < 1.8:
+    sys.exit(f"на ходу всего {SC['hands'] - SC['walk']:.2f} с, надо не меньше 1,8: увеличь паузу GAP['prophet']")
 F = [round(SC[n] * FPS) for n in names] + [NF]
 for n, f0, f1 in zip(names, F, F[1:]):
     if f1 - f0 < 14:
@@ -270,46 +272,66 @@ EV = {
     "answer": {"yes": w("yes", 1), "here": w("yes", 2, -0.05), "aim": w("yes", 4), "done": L["yes"]["end"]},
     "friend": {"ask": w("what", 0), "aim": w("what", 1), "done": L["what"]["end"]},
     "town": {"salawat": w("prophet", 2), "done": salawat_end},
-    "walk": {"meaning": w("meaning", 0), "done": L["meaning"]["end"]},
+    "walk": {"hadith": w("hadith", 0)},
     "hands": {"reward": w("hadith", 3), "hope": w("hadith", 4)},
     "door": {"spend": w("hadith", find("hadith", "каражат"))},
     "table": {"down": w("hadith", find("hadith", "садака"), -0.25), "done": L["hadith"]["end"]},
-    "tea": {"bread": w("home", 0)},
+    "joy": {"bread": w("home", 0), "home": w("home", 1)},
     "mother": {"see": w("home", 2), "done": L["home"]["end"]},
     "final": {"allah": w("aim", 1), "knows": w("aim", 2), "done": L["aim"]["end"]},
 }
-source = [[w("hadith", 0), L["hadith"]["end"] + 0.95]]          # только при хадисе: последняя фраза — вывод автора, под ней ссылки быть не должно
+source = [w("hadith", 0), L["hadith"]["end"] + PLATE]            # только при хадисе: последняя фраза — вывод автора, под ней ссылки быть не должно
 times = {"fps": FPS, "frames": NF, "scenes": {n: {"f0": f0, "f1": f1, "ev": {k: round(v - f0 / FPS, 3) for k, v in EV[n].items()}} for n, f0, f1 in zip(names, F, F[1:])},
          "mouth": {k: [round(float(x), 2) for x in v] for k, v in MOUTH.items()},
          "speech": [[round(p, 3), round(q, 3), d["who"]] for d in L.values() for p, q in d["phrases"]],
-         "quiet": [round(w("prophet", 0, -0.45), 3), round(L["hadith"]["end"] + 0.12, 3)], "end": round(END, 3),
+         "quiet": [round(w("prophet", 0, -0.45), 3), round(salawat_end, 3)], "hadith": [round(source[0], 3), round(L["hadith"]["end"], 3)], "end": round(END, 3),
          "lines": {k: {"at": [round(x, 3) for x in d["at"]], "end": round(d["end"], 3), "text": d["text"]} for k, d in L.items()}}
 (OUT / "build/times.json").write_text(json.dumps(times, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-# ---------- подписи: одна строка крупно или две помельче, в полосе captions_top … captions_bottom_max ----------
-TOP, LOW, BIG = ZONE["captions_top"], ZONE["captions_bottom_max"], ZONE["caption_size"]
-LEFT = 60
-RIGHT = ZONE["size"][0] - ZONE["right_free"]
-MIDX, ROOM = (LEFT + RIGHT) // 2, RIGHT - LEFT
+# ---------- подписи: одна строка крупно или две помельче, всегда на одном месте — в полосе captions_top … captions_bottom_max ----------
+TOP, LOW, BIG, MIDX = (ZONE[k] for k in ("captions_top", "captions_bottom_max", "caption_size", "captions_center_x"))
+MIDY, ROOM = (TOP + LOW) // 2, 2 * (ZONE["captions_right_max"] - MIDX)
 PER_EM = 1.2102                                              # у libass кегль = высота строки; em Inter меньше в 1,21 раза
 CAPS = {
     "yes": [(2, "Ооба, *болот!*"), (2, "Бул жерде"), (2, "*ниет* маанилүү")],
     "what": [(2, "Кандай *ниет?*")],
-    "prophet": [(2, "Пайгамбарыбыз\\NМухаммад"), (4, "саллаллаху алейхи\\Nва " + prep.norm(L["prophet"]["words"][i_end])), (2, "бул тууралуу"), (1, "айткан")],
-    "meaning": [(2, "Хадистин *мааниси*"), (1, "мындай")],
+    "prophet": [(2, "Пайгамбарыбыз\\NМухаммад"), (4, "саллаллаху алейхи\\Nва " + prep.norm(L["prophet"]["words"][i_end])), (3, "бул тууралуу\\Nайткан")],
     "hadith": [(2, "Эгер адам"), (2, "Аллахтан *сооп*"), (2, "үмүт кылып"), (1, "*үй-бүлөсүнө*"), (2, "каражат жумшаса"), (3, "бул ага *садака*"), (2, "болуп эсептелет")],
-    "home": [(1, "*Нанды*"), (1, "үйдөгүлөр"), (1, "көрөт")],
-    "aim": [(1, "*Ниетиңди*"), (2, "Аллах билет")],
+    "home": [(3, "*Нанды* үйдөгүлөр\\Nкөрөт")],
+    "aim": [(3, "*Ниетиңди*\\NАллах билет")],
 }
 plain = lambda s: re.sub(r"[*\\]N?", " ", s.replace("*", ""))      # noqa: E731
 face = ImageFont.truetype(FONT, 200)
 
 
-def fits(text, want):
-    """Кегль не больше want, при котором строки влезают и по ширине, и в полосу подписей."""
+def fits(text, want, track=0):
+    """Кегль не больше want, при котором строки влезают и по ширине, и в полосу подписей. track — на сколько px сдвинуты буквы."""
     rows = text.replace("*", "").split("\\N")
-    wide = max(face.getlength(r) for r in rows) / 200 / PER_EM
-    return min(want, int((LOW - TOP - 4) / len(rows)), int((ROOM - 14) / wide))
+    return min(want, int((LOW - TOP - 4) / len(rows)), *(int((ROOM - 14 + track * (len(r) - 1)) / (face.getlength(r) / 200 / PER_EM)) for r in rows))
+
+
+def place(drop=0):
+    return f"{{\\an5\\pos({MIDX},{MIDY + drop})}}"
+
+
+def shade(text, size, t0, t1, drop=0, track=0):
+    """Мягкая тень под подпись: размытый силуэт строк. На белой скатерти и на хлебе буквы от неё читаются."""
+    rows, px = text.replace("*", "").split("\\N"), size / PER_EM
+    f = ImageFont.truetype(FONT, round(px))
+    w_, h_ = ZONE["size"][0], 360
+    m = Image.new("L", (w_, h_), 0)
+    for i, row in enumerate(rows):
+        y = h_ / 2 + (i - (len(rows) - 1) / 2) * size + 0.363 * px      # линия строки
+        ImageDraw.Draw(m).text((MIDX, y), row, font=f, fill=255, anchor="ms", stroke_width=12)
+    m = m.filter(ImageFilter.GaussianBlur(15)).point(lambda v: round(min(v * 1.25, 255) * 0.62))
+    im = Image.new("RGBA", (w_, h_), (20, 16, 18, 0))
+    im.putalpha(m)
+    name = f"overlays/shade-{len(SHADES):02d}.png"
+    im.save(OUT / name)
+    SHADES.append({"img": name, "from": round(t0, 3), "to": round(t1, 3), "fade": 0.08, "xy": [0, MIDY + drop - h_ // 2]})
+
+
+SHADES = []
 
 
 caps = []
@@ -322,43 +344,38 @@ for name, rows in CAPS.items():
         want, got = [prep.norm(x) for x in L[name]["words"][i:i + n]], [prep.norm(x) for x in plain(text).split()]
         if want != got:
             sys.exit(f"подпись «{text}» не совпадает с речью: {want}")
-        opt = {"tag": f"{{\\pos({MIDX},{TOP})}}", "size": fits(text, BIG)}
+        opt = {"tag": place(), "size": fits(text, BIG)}
         if k == len(rows) - 1:
-            hold = {"yes": 0.12, "what": 0.34, "prophet": 0.16, "meaning": 0.20, "hadith": 0.16, "home": 0.22, "aim": 0.28}[name]
-            opt["end"] = round(L[name]["end"] + hold, 3)
+            hold = {"yes": 0.12, "what": 0.34, "prophet": 0.16, "hadith": 0.16, "home": 0.30, "aim": 99}[name]      # последняя стоит до последнего кадра
+            opt["end"] = round(min(L[name]["end"] + hold, NF / FPS), 3)
         caps.append([round(w(name, i, -0.05), 3), text, opt])
         i += n
     if i != len(L[name]["words"]):
         sys.exit(f"{name}: подписи кончились раньше речи")
 
-# вопрос на экране — весь сразу, если в полосе он читается; иначе двумя частями по словам голоса
-Q = "Үйгө нан сатып келсең,\\Nбул да *садака* болобу?"
-if a.question == 2:
-    Q = "Үйгө нан сатып алып\\Nкелсең, бул да\\N*садака* болобу?"
-q_size = fits(Q, ZONE["title_size"])
-first_words = L["q"]["words"]
-if q_size < 76:                                             # мелко: первая часть заголовком, вторая — подписью
-    k = find("q", "келсең")
-    title = {"text": f"{{\\pos({MIDX},{TOP})}}" + ("Үйгө нан\\Nсатып келсең," if a.question == 1 else "Үйгө нан сатып\\Nалып келсең,"), "until": round(w("q", i_by, -0.05), 3)}
-    q_size = fits(title["text"].split("}", 1)[1], ZONE["title_size"])
-    caps.insert(0, [round(w("q", i_by, -0.05), 3), "бул да *садака*\\Nболобу?", {"tag": f"{{\\pos({MIDX},{TOP})}}", "size": fits("бул да *садака*\\Nболобу?", BIG), "end": round(L["q"]["end"] + 0.15, 3)}])
-else:
-    title = {"text": f"{{\\pos({MIDX},{TOP})}}" + Q, "until": round(L["q"]["end"] + 0.14, 3)}
+# вопрос стоит весь сразу с нулевого кадра и до конца вопроса; строки длинные — буквы чуть сдвинуты, чтобы кегль был крупнее
+Q, TRACK = "Үйгө нан алып келсең,\\Nбул да *садака* болобу?", 2
+q_size = fits(Q, ZONE["title_size"], TRACK)
+title = {"text": place() + f"{{\\fsp-{TRACK}}}" + Q, "until": round(L["q"]["end"] + 0.14, 3)}
+asked = variant("second", 1) if a.question == 2 else T1[0]
+shade(Q, q_size, 0.0, title["until"], track=TRACK)
+for c, nxt in zip(caps, [c[0] for c in caps[1:]] + [NF / FPS]):
+    shade(c[1], c[2]["size"], c[0], min(c[2].get("end", nxt), nxt), drop=int(re.search(r",(\d+)\)", c[2]["tag"]).group(1)) - MIDY)
 cut_at = L["yes"]["at"][0] - 0.10
 cfg = {
     "file": "ky-nan-sadaka.mp4", "narrator": "audio/voice/dialog.wav", "cuts": [],
     "split": round(cut_at, 3), "a_end": round(cut_at - 0.10, 3), "a_keep": 0.10, "puck_gap": 0.05, "b_gap": 0.05,
     "speech_end": round(L["aim"]["end"], 3), "tail": TAIL,
-    "title": title, "first_line": {"from": 0.0, "to": round(L["q"]["end"], 3), "text": L["q"]["text"]},
+    "title": title, "first_line": {"from": 0.0, "to": round(L["q"]["end"], 3), "text": asked},
     "captions": caps,
     "style": {"font": "Inter ExtraBold", "size": min(BIG, q_size), "outline": 6, "shadow": 2, "top": TOP, "title_size": q_size, "title_top": TOP, "maxw": 4000, "title_maxw": 9000},
     "segments": [{"clip": "overlays/all.mp4", "frames": [0, "end"]}],
     "sfx": [{"file": "audio/sfx/nature.wav", "at": 0.0, "gain": 0}],
-    "overlays": [{"img": "overlays/source-low.png", "from": round(source[0][0], 3), "to": round(source[0][1], 3), "fade": 0.3}],
+    "overlays": [{"img": "overlays/source.png", "from": round(source[0], 3), "to": round(source[1], 3), "fade": 0.3}, *SHADES],
     "_notes": ["Собирает build/voice.py по словам голоса; правки — в нём."],
 }
 (OUT / "build/ky.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 for n, f0, f1 in zip(names, F, F[1:]):
     print(f"{n:7s} {f0 / FPS:6.2f}–{f1 / FPS:6.2f}  {(f1 - f0) / FPS:4.2f} с  {json.dumps(times['scenes'][n]['ev'])}")
 print("кегль заголовка", q_size, "· подписи", sorted({c[2]["size"] for c in caps}))
-print(f"ролик {END:.2f} с, {NF} кадров" + ("" if 30 <= END <= 35.5 else "  ! вне 30–35 с: поправь GAP/TAIL"))
+print(f"ролик {END:.2f} с, {NF} кадров" + ("" if 25 <= END <= 32 else "  ! вне 25–32 с: поправь GAP/TAIL"))
