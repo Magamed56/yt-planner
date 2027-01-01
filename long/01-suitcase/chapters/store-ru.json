@@ -1,0 +1,51 @@
+{
+ "id": "store", "lang": "ru",
+ "voice": {"main": "../audio/voice/suitcase-store-ru-main.wav", "second": "../audio/voice/suitcase-store-ru-second.wav"},
+ "words": {"main": "../words/suitcase-store-ru-main.json", "second": "../words/suitcase-store-ru-second.json"},
+ "lead": 0.35, "tail": 1.1,
+ "lines": [
+  {"speaker": "main", "text": "{@owner}А если *хозяина* | так и {@found}не нашли? | {+0.25}{@america}В *Америке* ищут | до {@months}*трёх месяцев*. | {+0.15}{@pay}Потом {@pays}*платят* | за потерю. | {+0.15}{@leave}А чемодан | *уезжает…* | {+0.3}{@shop}в *магазин!* | {+0.15}{@alabama}Он стоит | в штате *Алабама* | {@buys}и покупает | потерянный багаж | {@blind}*не глядя*. | {+0.15}{@weight}*На вес!* | {+0.35}{@once}Однажды внутри | нашли {@watch}платиновые | *часы*. | {+0.1}{@price}Оценили их | в {@sixty}*шестьдесят* | *четыре тысячи* | долларов.{@priced}"},
+  {"speaker": "second", "pan": 0.32, "gain": -1, "gap": 0.45, "text": "{@ducks}А *утки* | у них есть?"},
+  {"speaker": "main", "gap": 0.45, "text": "{@check}Вот и *проверим…* | {+0.6}{@when}когда потеряем | {@you}*тебя*."}
+ ],
+ "timelines": {
+  "../scene-store/timeline-ru.json": {"m1": "found+0.15", "m2": "america+0.4", "m3": "months+0.25", "leave": "leave-0.1", "sale": "shop+0.5", "w1": "buys+0.15", "w2": "blind-0.2", "w3": "weight", "end": "once+0.3"}
+ },
+ "shots": [
+  {"at": 0, "clip": "../render/store-ru-months.mp4", "from": 0},
+  {"at": "shop-0.06", "clip": "../render/store-ru-hall.mp4", "from": 0},
+  {"at": "buys-0.15", "clip": "../render/store-ru-3d.mp4"},
+  {"at": "once-0.1", "clip": "../render/store-ru-watch.mp4", "from": 0},
+  {"at": "ducks-0.15", "clip": "../render/store-ru-legs.mp4", "from": 0},
+  {"at": "check-0.12", "clip": "../render/store-ru-look.mp4", "from": 0}
+ ],
+ "sfx": [
+  {"file": "../audio/sfx/night.wav", "at": 0, "to": "shop-0.1", "loop": true, "gain": -15, "duck": true, "fade": [0.3, 0.4]},
+  {"file": "../audio/sfx/page.wav", "at": "found+0.2", "pan": -0.3, "gain": -9},
+  {"file": "../audio/sfx/page.wav", "at": "america+0.45", "pan": -0.3, "gain": -9},
+  {"file": "../audio/sfx/page.wav", "at": "months+0.3", "pan": -0.3, "gain": -7},
+  {"file": "../audio/sfx/store_coin.wav", "at": "pays-0.02", "pan": -0.35, "gain": -10},
+  {"file": "../audio/sfx/store_slide.wav", "at": "leave-0.1", "pan": 0.2, "gain": -12},
+  {"file": "../audio/sfx/whoosh.wav", "at": "shop-0.35", "gain": -14},
+  {"file": "../audio/sfx/store_bell.wav", "at": "shop-0.02", "gain": -11},
+  {"file": "../audio/sfx/store_room.wav", "at": "shop-0.1", "to": "END", "loop": true, "gain": -12, "duck": true, "fade": [0.3, 0.9]},
+  {"file": "../audio/sfx/whoosh.wav", "at": "buys-0.35", "gain": -16},
+  {"file": "../audio/sfx/scale.wav", "at": "buys+0.15", "gain": -7},
+  {"file": "../audio/sfx/scale.wav", "at": "blind-0.2", "gain": -7},
+  {"file": "../audio/sfx/scale.wav", "at": "weight", "gain": -5},
+  {"file": "../audio/sfx/coins.wav", "at": "buys+0.3", "pan": 0.3, "gain": -15},
+  {"file": "../audio/sfx/coins.wav", "at": "blind-0.05", "pan": 0.3, "gain": -15},
+  {"file": "../audio/sfx/coins.wav", "at": "weight+0.15", "pan": 0.3, "gain": -12},
+  {"file": "../audio/sfx/whoosh.wav", "at": "once-0.3", "gain": -16},
+  {"file": "../audio/sfx/store_gleam.wav", "at": "watch", "pan": 0.15, "gain": -9},
+  {"file": "../audio/sfx/store_tally.wav", "at": "sixty", "to": "priced-0.75", "loop": true, "gain": -15, "pan": -0.3, "fade": [0.02, 0.02]},
+  {"file": "../audio/sfx/store_ding.wav", "at": "priced-0.75", "pan": -0.25, "gain": -9},
+  {"file": "../audio/sfx/whoosh.wav", "at": "ducks-0.35", "pan": -0.3, "gain": -16},
+  {"file": "../audio/sfx/store_cloth.wav", "at": "ducks-0.15", "to": "when-0.1", "loop": true, "gain": -13, "duck": true, "fade": [0.05, 0.1]},
+  {"file": "../audio/sfx/duck.wav", "at": "ducks+0.15", "pan": -0.3, "gain": -15},
+  {"file": "../audio/sfx/store_turn.wav", "at": "when-0.06", "pan": 0.1, "gain": -10},
+  {"file": "../audio/sfx/whoosh.wav", "at": "you-0.1", "gain": -15},
+  {"file": "../audio/sfx/duck.wav", "at": "you+0.45", "pan": -0.3, "gain": -12}
+ ],
+ "out": "../out/chapters/store-ru.mp4"
+}
