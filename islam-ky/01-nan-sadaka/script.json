@@ -1,0 +1,22 @@
+{
+  "id": "ky-nan-sadaka",
+  "title": "Үйгө нан сатып келсең, бул да садака болобу?",
+  "queue_before": "friends-ru",
+  "sources": {
+    "bukhari-55": {"ref": "Сахих аль-Бухари, №55 (Муслим, №1002)", "grade": "сахих", "url": "https://sunnah.com/bukhari:55"},
+    "bukhari-1": {"ref": "Сахих аль-Бухари, №1", "grade": "сахих", "url": "https://sunnah.com/bukhari:1"}
+  },
+  "source_line": "Сахих аль-Бухари • №55",
+  "scenes": [
+    {"scene": 1, "speaker": "second", "kind": "question", "emotion": "sincere surprise, he has just noticed his friend buying bread", "text": "Арди, үйгө нан сатып келсең, бул да садака болобу?"},
+    {"scene": 2, "speaker": "main", "kind": "retelling", "source": "bukhari-1", "emotion": "warm smile, kind and certain", "text": "Ооба, болот! Бул жерде ниет маанилүү."},
+    {"scene": 2, "speaker": "second", "emotion": "short curious question", "text": "Кандай ниет?"},
+    {"scene": 3, "speaker": "main", "kind": "retelling", "source": "bukhari-55", "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then a short pause", "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллям, бул тууралуу айткан. Хадистин мааниси мындай."},
+    {"scene": 4, "speaker": "main", "kind": "retelling", "source": "bukhari-55", "emotion": "thoughtful, gentle, unhurried, every phrase clear", "text": "Эгер адам Аллахтан сооп үмүт кылып, үй-бүлөсүнө каражат жумшаса, бул ага садака болуп эсептелет."},
+    {"scene": 5, "speaker": "main", "kind": "author", "emotion": "quiet, heartfelt closing thought, a small pause between the two sentences", "text": "Нанды үйдөгүлөр көрөт. Ниетиңди Аллах билет."}
+  ],
+  "variants": [
+    {"for": 1, "speaker": "second", "kind": "question", "emotion": "the same sincere surprise again", "text": "Арди, үйгө нан сатып алып келсең, бул да садака болобу?"},
+    {"for": 4, "speaker": "main", "kind": "retelling", "source": "bukhari-55", "emotion": "the same calm and deeply respectful tone; the salawat is slow, complete and clear", "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, бул тууралуу айткан."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "channel": "Кыргызский исламский познавательный канал (название ещё не выбрано)",
+  "language": "ky-KG",
+  "voice_queue": "short-voice/texts.json",
+  "characters": {
+    "main": {"name": "Ардимек", "short": "Арди", "voice": "Achird", "reference": "shorts/01-secret.png",
+      "style": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."},
+    "second": {"name": "Тимрик", "short": "Тим", "voice": "Puck", "reference": "shorts/characters/00-friend.png",
+      "style": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."}
+  },
+  "salawat": "саллаллаху алейхи ва саллям",
+  "prophets_formula": "алейхис салам",
+  "frame": {"size": [1080, 1920], "fps": 24, "captions_top": 250, "caption_size": 110, "title_size": 116, "source_line_bottom_max": 1440, "right_free": 192},
+  "music": false,
+  "platforms": ["YouTube Shorts", "Instagram Reels", "TikTok"]
+}

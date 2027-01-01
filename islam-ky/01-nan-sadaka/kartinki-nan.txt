@@ -1,0 +1,199 @@
+КАРТИНКИ ДЛЯ ПЕРВОГО КЫРГЫЗСКОГО ВЫПУСКА «Үйгө нан сатып келсең, бул да садака болобу?»
+
+Всего 24 картинки: 3 эталона и 21 кадр, из них 8 — лёгкие правки уже готовой картинки.
+
+КАК РИСОВАТЬ
+1. Размер 1080×1920, PNG. Имя файла — точно как здесь.
+2. Сначала часть 1: по этим эталонам рисуются все остальные. К каждому запросу приложи то, что написано в «Приложить».
+3. Картинки с буквой b или c — это ПРАВКА готовой картинки, а не новая: камера, фон и позы должны совпасть один в один.
+4. Проверь руки: пять пальцев, большой палец смотрит куда нужно, хлеб правда лежит в ладонях.
+5. Надписей и арабских букв на картинках быть не должно, даже на стенах и коврах.
+6. Присылать можно частями, по одному ZIP на часть. Пар, искры, струю чая, лучи и титры рисует код — на картинках их не нужно.
+
+======================================================================
+ЧАСТЬ 1 — ЭТАЛОНЫ ОДЕЖДЫ И СЕМЬИ (нарисовать первыми)
+======================================================================
+
+■ 00-ardi-ky.png
+Зачем: эталон Арди в одежде этого канала; прикладывать ко всем кадрам с ним
+Приложить: 01-secret.png
+Оживит код: ничего — это образец
+Запрос:
+Character reference, full body, front view. The same boy as in the attached image: identical face, age, thick dark eyebrows, green-brown eyes, freckles, messy dark-brown hair and body proportions. Ignore the room, the Christmas tree, the pyjamas and the orange in the attached image. New clothes: a cream linen long-sleeved shirt with a small band collar, a dark-blue sleeveless felt vest with one thin subtle traditional Kyrgyz horn-shaped ornament along its edges, loose dark trousers, brown leather boots. A small low round dark-blue felt skullcap sits on the back of his head; his messy hair stays clearly visible in front and on both sides. He stands straight, both arms hang relaxed along the body, palms facing the thighs, thumbs forward. He looks into the camera with a calm kind smile, mouth closed. Plain flat light-grey background, soft even studio light, camera at chest height. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ 00-friend-ky.png
+Зачем: эталон Тима в одежде этого канала
+Приложить: 00-friend.png
+Оживит код: ничего — это образец
+Запрос:
+Character reference, full body, front view. The same ginger boy as in the attached image: identical face, age, curly ginger hair, round dark-framed glasses, freckles, slightly gapped front teeth and body proportions. New clothes: a cream long-sleeved shirt, a dark-red knitted sleeveless vest over it, loose dark-brown trousers, brown leather shoes. No hat. He stands straight, both arms hang relaxed along the body, palms facing the thighs, thumbs forward. He looks into the camera with a friendly curious look, mouth closed. Plain flat light-grey background, soft even studio light, camera at chest height. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ 00-family-ky.png
+Зачем: эталон семьи: мама, папа, младшая сестра
+Приложить: 00-ardi-ky.png (стиль и семейное сходство)
+Оживит код: ничего — это образец
+Запрос:
+Character reference sheet of one modern Kyrgyz family, three people standing side by side, full body, front view, with a small gap between them. Left: the mother, about forty, kind tired eyes similar to the boy's; a soft ivory headscarf covers all her hair and neck; a long loose dusty-blue dress with long sleeves. Centre: the father, about forty-five, short neat dark beard, white shirt, dark-brown vest, small low round dark felt skullcap. Right: the younger sister, about seven, freckles, a small light kerchief on her head, a long warm-yellow dress with long sleeves. All three wear thick socks without shoes. Their arms hang relaxed along the body, palms facing the thighs, thumbs forward. They look into the camera with gentle closed-mouth smiles. Plain flat light-grey background, soft even studio light, camera at chest height. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+======================================================================
+ЧАСТЬ 2 — ПЕКАРНЯ
+======================================================================
+
+■ n01-ask.png
+Зачем: первый кадр: Арди взял горячий хлеб, Тим удивлён
+Приложить: 00-ardi-ky.png и 00-friend-ky.png
+Оживит код: пар от хлеба, искры и отсвет тандыра, пылинки в луче, перевод фокуса с хлеба на друга, параллакс
+Запрос:
+A small Kyrgyz neighbourhood bakery early in the morning. Medium two-shot from the waist up, camera at chest height, slight angle. On the right side of the frame stands Ardi (the dark-haired boy from 00-ardi-ky.png, same face, age, freckles and hair, same clothes); he has just taken a fresh round Kyrgyz tandoor flatbread, about 28 cm wide, thick golden puffy rim, flat stamped centre with a simple pattern of small dots, a few sesame seeds; both of his hands hold the bread from the left and right sides at chest height: four fingers of each hand are underneath, both thumbs rest on top of the rim and point toward each other; both elbows are bent at about ninety degrees and stay close to the body; the lower half of the bread is in a plain brown kraft-paper sleeve. He looks down at the bread with a soft smile, mouth closed. On the left side of the frame stands his best friend Tim, the ginger boy with round glasses (from 00-friend-ky.png, same face, same clothes), turned three-quarters toward Ardi, looking at the bread with raised eyebrows and sincere surprise, mouth closed; both his arms hang down, his hands are below the frame. Both faces are at about 45% from the top. Behind them: a wooden counter with neat stacks of round breads on a clean white cloth, and a round clay tandoor glowing orange in the soft-focus background. Golden morning sunlight enters from a window on the right. No other people. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n01b-ask.png
+Зачем: тот же кадр: друг говорит, Арди моргает
+Приложить: готовый n01-ask.png
+Оживит код: речь друга и моргание: код берёт отсюда только рот и глаза
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: the friend now speaks: his mouth is naturally half open in the middle of a word and his eyes look at Ardi's face; Ardi's eyes are gently closed as in a blink. Heads, hands and bread stay exactly where they were. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. No text, no letters, no watermark.
+
+■ n02-tandoor.png
+Зачем: внутри тандыра: хлеб печётся на стенке
+Приложить: 00-ardi-ky.png (только стиль)
+Оживит код: мерцание углей, искры, дрожание горячего воздуха, пар
+Запрос:
+View from above at an angle into a round clay tandoor oven. Six round Kyrgyz flatbreads with golden puffy rims and dotted stamped centres are stuck to the curved inner clay walls, baking. At the bottom glow orange charcoal embers, no tall flames. The walls are warm terracotta, the edge of the oven is in soft focus in the foreground. Light comes only from the embers below. No people, no hands, no tools. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n03-crust.png
+Зачем: макро: корочка свежей лепёшки
+Приложить: готовый n01-ask.png (тот же хлеб и свет)
+Оживит код: пар, скольжение света по корочке, перевод резкости от края к середине
+Запрос:
+Extreme close-up of a fresh round Kyrgyz tandoor flatbread, about 28 cm wide, thick golden puffy rim, flat stamped centre with a simple pattern of small dots, a few sesame seeds, lying face up on a clean white linen cloth on a wooden counter. Camera very low, looking across the surface of the bread, shallow depth of field: the near golden rim with tiny bubbles and sesame is tack sharp, the far side melts into soft blur. Golden morning side light from the right, dark warm background. The bread is whole, not cut and not bitten. No people, no hands. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n04-ardi.png
+Зачем: Арди отвечает: «Ооба, болот!»
+Приложить: 00-ardi-ky.png и готовый n01-ask.png (место и свет)
+Оживит код: пар у лица, тёплый отсвет, лёгкое движение головы и камеры
+Запрос:
+The same bakery and the same light as in the attached earlier frame. Medium close-up from the chest up of Ardi (the dark-haired boy from 00-ardi-ky.png, same face, age, freckles and hair, same clothes). He stands a little right of centre, his body faces the camera, his head is turned about thirty degrees toward the left side of the frame, and he looks at his friend, who is outside the frame on the left. A light warm smile, mouth closed, kind and certain expression. At the bottom of the visible area both of his hands hold the bread from the left and right sides at chest height: four fingers of each hand are underneath, both thumbs rest on top of the rim and point toward each other; both elbows are bent at about ninety degrees and stay close to the body; the lower half of the bread is in a plain brown kraft-paper sleeve. His face is at about 45% from the top. The glowing tandoor is a soft orange blur behind him. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n04b-ardi.png
+Зачем: он же говорит; глаза закрыты — для моргания
+Приложить: готовый n04-ardi.png
+Оживит код: речь и моргание: код берёт только рот и глаза
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: his mouth is naturally half open in the middle of a word with a hint of a smile, and both eyes are gently closed as in a blink. Head, shoulders, hands and bread stay exactly where they were. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. No text, no letters, no watermark.
+
+■ n05-friend.png
+Зачем: друг слушает и думает
+Приложить: 00-friend-ky.png и готовый n01-ask.png (место и свет)
+Оживит код: отблеск на очках, моргание, лёгкий наклон головы
+Запрос:
+The same bakery and the same light as in the attached earlier frame. Close-up from the shoulders up of his best friend Tim, the ginger boy with round glasses (from 00-friend-ky.png, same face, same clothes). He stands a little left of centre, his head is turned about thirty degrees toward the right side of the frame, and he looks at Ardi, who is outside the frame on the right. Sincere curiosity: eyebrows slightly raised, head tilted a little, mouth closed. His hands are not visible. His face is at about 46% from the top. Soft blurred shelves with bread behind him. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n05b-friend.png
+Зачем: он же спрашивает: «Кандай ниет?»
+Приложить: готовый n05-friend.png
+Оживит код: речь и моргание
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: his mouth is naturally half open in the middle of a short question, and both eyes behind the glasses are gently closed as in a blink. Head, glasses and shoulders stay exactly where they were. No text, no letters, no watermark.
+
+======================================================================
+ЧАСТЬ 3 — УЛИЦА
+======================================================================
+
+■ n06-walk.png
+Зачем: идут по улице, Арди бережно несёт хлеб
+Приложить: 00-ardi-ky.png, 00-friend-ky.png и готовый n01-ask.png (хлеб и одежда)
+Оживит код: шаг и покачивание, движение улицы за спиной, листья тополей, тени
+Запрос:
+A cosy quiet Kyrgyz street in the morning: low whitewashed houses with blue wooden window shutters, a row of tall poplars, a small irrigation canal along the road, snow-capped mountains far behind. Medium shot from the waist up, camera at chest height in front of them, the street runs straight into the distance. Both boys walk toward the camera. On the right side of the frame walks Ardi (the dark-haired boy from 00-ardi-ky.png, same face, age, freckles and hair, same clothes); both of his hands hold the bread from the left and right sides at chest height: four fingers of each hand are underneath, both thumbs rest on top of the rim and point toward each other; both elbows are bent at about ninety degrees and stay close to the body; the lower half of the bread is in a plain brown kraft-paper sleeve. He is turned slightly toward his friend, mouth closed, calm respectful expression. On the left side walks his best friend Tim, the ginger boy with round glasses (from 00-friend-ky.png, same face, same clothes); his arms are down, hands below the frame; he looks at Ardi and listens carefully, mouth closed. There is a clear gap between the two boys. Both faces are at about 44% from the top. Low golden sun from the right, long soft shadows. No other people. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n06b-walk.png
+Зачем: Арди говорит
+Приложить: готовый n06-walk.png
+Оживит код: речь и моргание
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: Ardi's mouth is naturally half open in the middle of a word; the eyes of both boys are gently closed as in a blink. Heads, bodies, hands and bread stay exactly where they were. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. No text, no letters, no watermark.
+
+■ n06c-empty.png
+Зачем: та же улица без людей — задний слой
+Приложить: готовый n06-walk.png
+Оживит код: из этой пары код делает настоящую глубину
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: remove both boys and the bread completely and reconstruct the street, houses, canal, trees and mountains behind them naturally. Nothing else changes. No text, no letters, no watermark.
+
+■ n07-morning.png
+Зачем: спокойный вид, пока звучит салават
+Приложить: готовый n06-walk.png (тот же город и свет)
+Оживит код: облака, туман, птицы вдали, тёплый свет медленно ложится на стены
+Запрос:
+A wide peaceful view over the same small Kyrgyz town just after sunrise. In the middle distance stands a small modest mosque: plain white walls, one simple low dome and one slender minaret, each with a small plain crescent. Around it are low houses, rows of tall poplars and gardens; behind them a wide chain of snow-capped mountains. Clear soft sky with a few thin clouds, light mist in the valley, golden sun low on the right. The mosque is at about 55% from the top, slightly left of centre. Camera on a small hill, straight horizon. No people. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n08-hands.png
+Зачем: крупно: руки бережно держат хлеб
+Приложить: готовый n06-walk.png (те же рукава, хлеб и свет)
+Оживит код: пар, покачивание шага, тени листьев скользят по хлебу, шорох бумаги
+Запрос:
+Close-up of the two hands of the same dark-haired boy carrying a fresh round Kyrgyz tandoor flatbread, about 28 cm wide, thick golden puffy rim, flat stamped centre with a simple pattern of small dots, a few sesame seeds, seen from the front at chest height, cream linen shirt cuffs and the dark-blue vest behind. The left and the right hand hold the bread from both sides: four fingers of each hand underneath, both thumbs on top of the rim, pointing toward each other. The lower half of the bread is in a plain brown kraft-paper sleeve. The boy's face is not in the frame. The bread is at about 55% from the top. Blurred sunny street behind, golden side light from the right. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+======================================================================
+ЧАСТЬ 4 — ДОМ
+======================================================================
+
+■ n09-door.png
+Зачем: Арди входит, мама встречает
+Приложить: 00-ardi-ky.png, 00-family-ky.png и готовый n01-ask.png (хлеб)
+Оживит код: дверь раскрывается лучом света, пылинки, занавеска
+Запрос:
+Inside a cosy modern Kyrgyz home, view from the hallway toward the open front door; bright morning light pours in through the doorway. Medium-wide shot from the knees up, camera at chest height. On the right, just inside the doorway, stands Ardi (the dark-haired boy from 00-ardi-ky.png, same face, age, freckles and hair, same clothes); both of his hands hold the bread from the left and right sides at chest height: four fingers of each hand are underneath, both thumbs rest on top of the rim and point toward each other; both elbows are bent at about ninety degrees and stay close to the body; the lower half of the bread is in a plain brown kraft-paper sleeve. He looks at his mother with a warm closed-mouth smile. On the left stands his mother from 00-family-ky.png in the ivory headscarf and dusty-blue dress, turned in three-quarter view toward him, smiling gently with a closed mouth; her hands are folded together in front of her waist, the right hand lying over the left. They are about one metre apart. His boots are already off and stand neatly on a small mat by the door. Both faces are at about 42% from the top. Simple white walls, a wooden coat rack, a small felt carpet with a Kyrgyz ornament on the floor. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n10-table.png
+Зачем: семья за дасторконом, хлеб ещё в руках
+Приложить: 00-ardi-ky.png, 00-family-ky.png и готовый n09-door.png (дом и свет)
+Оживит код: пар от хлеба и чая, луч из окна, моргание
+Запрос:
+The family room of the same Kyrgyz home in the morning. A low round wooden table is covered with a clean white tablecloth with a thin embroidered edge (a dastorkon); on it stand small porcelain tea bowls, a white teapot, a bowl of dried apricots and a small dish of honey; the centre of the table is empty. Around it the family sits on thick colourful quilted mats, nobody wears shoes. Camera slightly above the table, straight view. Behind the table sit the father (left) and the mother (centre), to the left in front sits the little sister in side view; on the right side kneels Ardi (the dark-haired boy from 00-ardi-ky.png, same face, age, freckles and hair, same clothes) in side three-quarter view. He holds a fresh round Kyrgyz tandoor flatbread, about 28 cm wide, thick golden puffy rim, flat stamped centre with a simple pattern of small dots, a few sesame seeds, without the paper, with both hands about twenty centimetres above the empty centre of the table: four fingers of each hand underneath, both thumbs on top of the rim, pointing toward each other. Everybody looks at the bread with warm calm closed-mouth smiles. The father's hands rest on his knees, the mother's hands are folded in her lap, the sister's hands rest on the edge of the table, palms down. All faces are between 35% and 50% from the top. Sunlight falls from a window on the right. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n10b-table.png
+Зачем: хлеб уже на скатерти
+Приложить: готовый n10-table.png
+Оживит код: хлеб плавно опускается (переход из n10), тень под ним, свет расходится по столу
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: Ardi has laid the bread down: it now lies flat, face up, on the clean white cloth in the centre of the table; his arms are lowered and both his hands still gently touch the left and right edges of the bread, fingers relaxed, thumbs on top of the rim. The mother and the father now look at Ardi with warm pride. All other positions stay the same. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. No text, no letters, no watermark.
+
+■ n11-tea.png
+Зачем: крупно: чай наливают в пиалу рядом с хлебом
+Приложить: готовый n10b-table.png (те же посуда, хлеб и свет)
+Оживит код: струя чая, круги на чае, пар, блик на фарфоре
+Запрос:
+Close-up over the same white tablecloth. In the centre foreground stands a small white porcelain tea bowl with a thin blue rim, half filled with amber tea, at about 62% from the top. Above it on the right the mother's right hand, in a long dusty-blue sleeve, holds the handle of the white porcelain teapot: four fingers wrapped around the handle, the thumb resting on top of it; the spout points down to the left and ends about eight centimetres exactly above the tea bowl. No tea is flowing yet. Her other hand is not visible. Behind, in soft focus, lies the whole round flatbread, face up. Warm sunlight from the right. No faces in the frame. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+======================================================================
+ЧАСТЬ 5 — ФИНАЛ
+======================================================================
+
+■ n12-mother.png
+Зачем: мама смотрит на сына
+Приложить: 00-family-ky.png и готовый n10b-table.png (место и свет)
+Оживит код: тёплый свет проходит по лицу, медленное моргание, улыбка
+Запрос:
+The same room and the same light as in the attached earlier frame. Close-up from the shoulders up of the mother in the ivory headscarf that covers all her hair and neck, dusty-blue dress. She sits slightly left of centre and looks at her son, who is outside the frame on the right, a little below her eye level. A tender proud look, soft closed-mouth smile, slightly moist shining eyes. Her hands are not visible. Her face is at about 45% from the top. Warm sunlight from the right, blurred white wall and a window behind. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n12b-mother.png
+Зачем: она же: моргнула и улыбнулась теплее
+Приложить: готовый n12-mother.png
+Оживит код: моргание и улыбка
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: both eyes are gently closed as in a slow blink and her closed-mouth smile is a little wider. Head, scarf and shoulders stay exactly where they were. No text, no letters, no watermark.
+
+■ n13-ardi.png
+Зачем: последний кадр: Арди, рука на сердце
+Приложить: 00-ardi-ky.png и готовый n10b-table.png (место и свет)
+Оживит код: солнечный свет, дыхание, моргание; внизу код ставит «Сахих аль-Бухари • №55»
+Запрос:
+The same room and the same warm light as in the attached earlier frame. Close-up from the chest up of Ardi (the dark-haired boy from 00-ardi-ky.png, same face, age, freckles and hair, same clothes), in the centre of the frame, facing the camera. He looks straight into the camera with a quiet sincere closed-mouth smile. His right hand, which is on the left side of the image, rests flat on his chest over the heart: the palm touches the vest, four fingers are together and point toward the right side of the image, the thumb points up; the right elbow is bent and close to the body. His left arm hangs down and its hand is below the frame. His face is at about 42% from the top, the hand at about 68%. Soft sunlight from the right, the family table is only a warm blur behind him. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. High-quality cinematic 3D animated film, the same rendering style, skin shading and character design as the attached character references. Warm, sincere atmosphere, soft natural light, gentle depth of field. Vertical 9:16, 1080x1920. Keep the upper quarter of the frame calm and uncluttered and nothing important in the lowest quarter. No text, no letters, no numbers, no Arabic or Arabic-looking script, no calligraphy, no logos, no watermark, no speech bubbles, no halos, no supernatural light.
+
+■ n13b-ardi.png
+Зачем: он же говорит последнюю фразу
+Приложить: готовый n13-ardi.png
+Оживит код: речь и моргание
+Запрос:
+Edit the attached image. Keep the camera, framing, background, lighting, clothes, character design and everything else exactly the same, pixel-aligned; change only this: his mouth is naturally half open in the middle of a quiet word and both eyes are gently closed as in a blink. Head, shoulders and the hand on his chest stay exactly where they were. Hands must be anatomically correct: each visible hand has exactly four fingers and one thumb, no extra, missing or fused fingers; thumbs point in the natural direction, wrists and elbows bend naturally, and the fingers really touch what they hold. No text, no letters, no watermark.

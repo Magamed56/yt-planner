@@ -777,6 +777,56 @@
     ]
   },
   {
+    "id": "ky-nan-sadaka",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue.",
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "sincere surprise, he has just noticed his friend buying bread",
+        "text": "Арди, үйгө нан сатып келсең, бул да садака болобу?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm smile, kind and certain",
+        "text": "Ооба, болот! Бул жерде ниет маанилүү."
+      },
+      {
+        "speaker": "second",
+        "emotion": "short curious question",
+        "text": "Кандай ниет?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then a short pause",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллям, бул тууралуу айткан. Хадистин мааниси мындай."
+      },
+      {
+        "speaker": "main",
+        "emotion": "thoughtful, gentle, unhurried, every phrase clear",
+        "text": "Эгер адам Аллахтан сооп үмүт кылып, үй-бүлөсүнө каражат жумшаса, бул ага садака болуп эсептелет."
+      },
+      {
+        "speaker": "main",
+        "emotion": "quiet, heartfelt closing thought, a small pause between the two sentences",
+        "text": "Нанды үйдөгүлөр көрөт. Ниетиңди Аллах билет."
+      },
+      {
+        "speaker": "second",
+        "emotion": "the same sincere surprise again",
+        "text": "Арди, үйгө нан сатып алып келсең, бул да садака болобу?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "the same calm and deeply respectful tone; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, бул тууралуу айткан."
+      }
+    ]
+  },
+  {
     "id": "friends-ru",
     "language": "ru",
     "styles": {
