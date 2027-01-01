@@ -1,0 +1,175 @@
+«КАК ДЕЛАЮТ СНЕГ, КОГДА СНЕГА НЕТ» — картинки для длинного ролика (24 штуки)
+
+Все ГОРИЗОНТАЛЬНЫЕ 16:9, 1920×1080. Рисуй по порядку, частями: «правки» делаются из уже готовых картинок.
+В скобках написано, какую картинку приложить. Самая важная — первая, h00-heroes: это зимняя одежда на весь ролик.
+
+Проверь каждую картинку:
+• одежда как на эталоне (та же, что в «Мыльном пузыре»): Арди — тёмно-синяя парка, горчичный шарф, без шапки и перчаток; Тим — красная шапка с помпоном, красный шарф, зелёная парка, красные варежки;
+• на руке пять пальцев, на варежке отдельно только большой; предмет в той руке, что написано;
+• нет букв, цифр, логотипов; низ кадра спокойный — там будут субтитры;
+• у «правок» не сдвинулись голова и фон: положи рядом с исходной и сравни. Сдвинулось — попроси переделать правку.
+Воду, летящий снег, снежную пушку, капли, лёд, схемы и градусы сделаю сам — их рисовать не нужно.
+
+
+########################################
+#  ЧАСТЬ 1 ИЗ 4 — ЭТАЛОН, ДВОР, КИНО, ЛЫЖИ (7 картинок)
+########################################
+
+========================================
+h00-heroes.png — ЭТАЛОН: оба героя в зимней одежде. Рисуй первым, дальше прикладывай его
+(приложи b06-poke.png — кадр из «Мыльного пузыря», где оба в зимней одежде)
+========================================
+Character reference sheet on a plain light grey background, full-body, front view, both standing side by side and relaxed. Left: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat). Right: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots). Same faces, hair, ages, proportions and exactly the same winter clothes as the two boys in the attached image. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n01-hose.png — первый кадр ролика: герой направил шланг в небо, рот ОТКРЫТ (говорит)
+(приложи h00-heroes.png)
+========================================
+Small green backyard on a grey snowless winter day: wet green lawn, bare trees, a low wooden fence. Low camera looking slightly up. Left of centre: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); his right hand holds a plain green garden hose with a brass nozzle pointing straight up into the sky, his left hand points at the sky with one index finger; he looks up, excited, mouth open, talking. Right: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); he looks up too, happy, mouth closed, both mittens cupped together in front of his chest as if to catch something. Full bodies, lots of empty grey sky in the upper half. No water in the air, it will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n01b-hose-closed.png — тот же кадр, рот ЗАКРЫТ
+(приложи готовую n01-hose.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the dark-haired boy's mouth is now closed in a small hopeful smile.
+
+========================================
+n02-rain.png — вместо снега вышел дождь: друг мокрый и возмущён
+(приложи готовую n01-hose.png)
+========================================
+The same green backyard a moment later, medium shot. In front, right of centre: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); soaking wet, curls stuck to his forehead, water drops on his glasses, both arms spread wide with the mittens dripping, mouth open, comically indignant. Behind him on the left: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); dry, guilty smile, mouth closed, hiding the garden hose behind his back with his right hand, left arm hanging down. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n03-last-winter.png — прошлая зима: тот самый бросок
+(приложи готовую n01-hose.png)
+========================================
+The same backyard last winter: deep fluffy snow on the lawn, fence and trees, bright sun. Left: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); he has just thrown a snowball, right arm stretched forward with an open hand, left arm back for balance, laughing with his mouth open. Right: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); the snowball has just burst on his forehead just below the hat in a soft puff of powder, glasses crooked, mouth a small surprised circle, both mittens up beside his head. Full bodies. Friendly and funny, nobody is hurt. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n04-foam.png — киностудия: пена прилипла к варежке
+(приложи h00-heroes.png)
+========================================
+Old film studio of the nineteen-forties: a fake winter street set covered with white soap foam, big studio spotlights on stands, a plain painted night sky behind. Left of centre: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); he holds his right mitten up in front of his face with a big soft blob of white foam stuck to it and stares at it, puzzled, eyebrows up, mouth slightly open; left arm hanging down. Right: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); arms crossed, half-smile, mouth closed, looking sideways at his friend. Medium shot. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n05-engineers.png — инженеры, которые делали лыжи, радуются: снег получился
+(приложи h00-heroes.png (только для стиля, героев в кадре нет))
+========================================
+March evening in nineteen-fifty, a frosty yard behind a small brick workshop with a warm lit window, fresh white snow on the ground. Three fictional adult engineers in old-fashioned wool coats and flat caps, laughing with joy: the man in the centre holds a garden hose with a brass nozzle in both hands, pointing it up to the right; the man on the left holds a pair of plain metal skis upright with his right hand and raises his left fist; the man on the right throws his cap into the air with his right hand. A small old air compressor stands on the ground beside them. Full bodies, empty dark blue sky in the upper right. The two boys are not in this picture. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+
+########################################
+#  ЧАСТЬ 2 ИЗ 4 — ГОРА, ПУШКА, ГРАДУСНИК, ШАХТА (6 картинок)
+########################################
+
+========================================
+n06-slope.png — герой рассказывает на склоне, рот ЗАКРЫТ
+(приложи h00-heroes.png)
+========================================
+Bare mountain slope at dusk: brown grass, a few patches of old snow, dark spruces, cold blue light. On the left third of the frame, close medium shot from the waist up: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); he looks straight into the camera, curious smile, mouth closed, eyes wide open; his right hand is raised at chest height and points with one index finger to the right, his left arm hangs down. The right two thirds of the frame are empty dark blue slope and sky. Nobody else, no machines. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n06b-slope-open.png — тот же кадр, рот ОТКРЫТ
+(приложи готовую n06-slope.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the boy's mouth is now open, as if saying “ah”; the eyes stay open.
+
+========================================
+n06c-slope-blink.png — тот же кадр, глаза ЗАКРЫТЫ (для моргания)
+(приложи готовую n06-slope.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: both eyes of the boy are now naturally closed, as in a normal blink, eyebrows relaxed; the mouth stays closed.
+
+========================================
+n07-germs.png — друг ищет микробов через лупу
+(приложи готовую n06-slope.png)
+========================================
+The same bare mountain slope at dusk, close-up. In the centre: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); damp wet curls. His right mitten holds a round magnifying glass in front of his right eye, so this eye looks huge; his left mitten is pressed to his cheek; mouth wide open in funny horror. Face and both mittens fully visible. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n08-thermometer.png — «Я что, градусник?»: друг рядом с мокрым термометром
+(приложи готовую n06-slope.png)
+========================================
+The same bare mountain slope at dusk, medium shot, both subjects facing the camera and standing side by side in the same pose like twins. Left of centre: a tall simple outdoor glass thermometer on a wooden post, as tall as the boy, no marks and no numbers on it, its round bulb at the bottom wrapped in a wet white cloth. Right of centre: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); damp wet curls, standing stiff and straight, with the same wet white cloth wrapped around his shoulders, arms pressed to his sides, shivering, mouth open, offended look into the camera. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n09-mine.png — инженер катается на лыжах по куче льда у африканской шахты
+(приложи h00-heroes.png (только для стиля, героев в кадре нет))
+========================================
+Hot sunny day at a gold mine in the South African savanna: red earth, dry yellow grass, one acacia tree, a tall steel mine headframe behind. In the centre a big hill of white crushed ice. A cheerful fictional middle-aged engineer in a short-sleeved light shirt, shorts, white hard hat, sunglasses and ski boots skis down this hill towards the camera on old plain skis, one ski pole in each hand, big smile. On the left three miners in blue overalls and hard hats with lamps watch with open mouths. Full bodies, wide shot. The two boys are not in this picture. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+
+########################################
+#  ЧАСТЬ 3 ИЗ 4 — НОЧЬ НА СКЛОНЕ, СНЕЖОК (6 картинок)
+########################################
+
+========================================
+n10-red.png — друг покраснел: он что-то скрывает
+(приложи готовую n07-germs.png)
+========================================
+The same bare mountain slope at dusk, close medium shot. In front, right of centre: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); dry hair again, cheeks and ears bright red, eyes looking away to the side, small guilty smile with the mouth slightly open, both mittens pressed together in front of his chest. Behind him on the left, slightly out of focus: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); he squints at his friend with one eyebrow raised, mouth closed, arms crossed. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n11-sleeve.png — мастер проверяет снег рукавом, друг повторяет
+(приложи h00-heroes.png)
+========================================
+Ski slope at night, covered with fresh white machine-made snow, warm floodlight from the upper right, dark blue sky. Left of centre: the snowmaker, a cheerful woman of about fifty (short grey braid, headlamp, plain dark green work jacket, black work gloves); she holds her left forearm out in front of her and looks closely at small round white snow grains on the dark green sleeve, her right hand points at the grains with one index finger. Right of centre: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); he copies her exactly with his own left forearm held out, extremely serious, nose almost on his sleeve. Between them, a step behind: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); he watches them and smiles, mouth closed, hands in his jacket pockets. Medium shot. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n12-crumble.png — сухой снег рассыпается в варежках
+(приложи готовую n11-sleeve.png)
+========================================
+The same snowy slope at night, warm floodlight from the upper right, close medium shot from the front. In the centre: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); he holds both mittens together in front of his chest, dry powdery snow crumbles apart on them and runs down between them; he looks down at it, heartbroken, mouth open. Nobody else. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n12b-snowball.png — тот же кадр: идеальный снежок
+(приложи готовую n12-crumble.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: instead of the crumbling powder there is one perfect round white snowball lying in his two mittens; he looks at it with shining eyes and a closed-mouth smile full of wonder.
+
+========================================
+n13-windup.png — замах: друг сейчас бросит
+(приложи готовую n11-sleeve.png)
+========================================
+The same snowy slope at night, warm floodlight from the upper right, medium shot from the side, both boys three metres apart and facing each other. Right: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); right arm swung far back with one white snowball in the right mitten, left mitten stretched forward for aiming, determined face, mouth closed. Left: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); eyes squeezed shut, shoulders pulled up, both open hands raised in front of his chest, waiting for the hit, mouth closed. No falling snow and no spray in the air. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n13b-pity.png — тот же кадр: передумал, жалко
+(приложи готовую n13-windup.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the ginger friend has lowered his arm and holds the snowball tenderly against his cheek with both mittens, soft loving face, mouth slightly open; the dark-haired boy has opened one eye and peeks at him, hands still raised.
+
+
+########################################
+#  ЧАСТЬ 4 ИЗ 4 — КУХНЯ И ФИНАЛ (5 картинок)
+########################################
+
+========================================
+n14-freezer.png — вид ИЗ морозилки: там уже лежит старый снежок; герой удивлён
+(приложи h00-heroes.png)
+========================================
+View from the inside of a home freezer looking out through its open door into a warm kitchen; frosty walls frame the picture, an empty frosty shelf edge fills the bottom. On this shelf, left of centre and above the bottom edge, lies one old lumpy greyish snowball in a small transparent plastic bag. Outside, looking in: on the left the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); his right hand holds the freezer door, he stares at the old snowball, confused, mouth open. On the right the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); he holds a fresh clean white snowball in his right mitten and looks up at the ceiling innocently, mouth closed. Both faces clearly visible. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n14b-evidence.png — тот же кадр: «Это улика!»
+(приложи готовую n14-freezer.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the ginger friend now looks at the dark-haired boy and points at the old snowball in the bag with his left mitten, proud, mouth open; the dark-haired boy has turned his eyes to his friend, eyebrows high, mouth closed.
+
+========================================
+n15-hit.png — попал! Лицо в снегу, глаза ЗАКРЫТЫ
+(приложи готовую n14-freezer.png)
+========================================
+The same warm kitchen, close medium shot from the front. In the centre: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; navy blue winter parka with brass snap buttons and a hood lined with cream fleece, chunky mustard-yellow knitted scarf with fringe, bare hands, blue jeans, dark sneakers, no hat); his face, hair and scarf are covered with fresh soft snow, he stands completely calm with both eyes closed and mouth closed, arms hanging down. Behind him on the right, slightly out of focus: the ginger friend (ginger curls sticking out from under the hat, round dark-framed glasses, freckles; red knitted beanie with a big red pom-pom, chunky red knitted scarf with fringe, olive-green winter parka with cream fleece lining, red knitted mittens, blue jeans, dark winter boots); frozen in the pose right after a throw, right arm stretched forward with an empty mitten, eyebrows high. Behind him on the left a big window: a green garden without snow under a grey evening sky. Funny, nobody is hurt. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and winter clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand, one thumb on every mitten.
+
+========================================
+n15b-window.png — тот же кадр: глаза открыты, за окном пошёл снег
+(приложи готовую n15-hit.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the dark-haired boy's eyes are now open and look sideways at the window; outside the window big soft snowflakes fall thickly and the first thin white layer already covers the grass and the fence.
+
+========================================
+n15c-run.png — последний кадр: «Тим… Беги»
+(приложи готовую n15b-window.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the dark-haired boy now looks straight into the camera with a slow sly smile, mouth slightly open; his right hand is raised to chest height and holds a small snowball made from the snow on his face; the friend behind him has both mittens up in panic and his eyes wide open.
