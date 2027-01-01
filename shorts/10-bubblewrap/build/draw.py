@@ -443,8 +443,10 @@ def clip_shop():
 
     def close(i):
         k = i - f_close
-        im = mac.draw(i, run_at(i) + k * 0.02, feed=min(2 + k * 1.6, 48))
-        return cam(im, 546, 1392, 3.25)                                 # окно между лицами: шторки с кольцами сверху, валики, плёнка снизу
+        feed = 2 + 46 * min(k / max(f_air - f_close - 1, 1), 1)
+        im = mac.draw(i, run_at(i) + k * 0.02, feed=feed)
+        # камера едет вниз вместе с тканью: кольца стоят на экране у y = 195 и 412, строка подписи ложится между ними; лица остаются выше кадра
+        return cam(im, 546, 1059.7 + feed + H / 3.25 / 2, 3.25)
 
     def macro(i):
         k = i - f_air
@@ -559,7 +561,7 @@ def clip_flop():
             im = nudge(a, [(225, 870, 125, 130, 3 * math.sin(t * 9), 4 * math.sin(t * 11)), (900, 990, 120, 125, 3 * math.sin(t * 10 + 1), 5 * math.sin(t * 12 + 2)),
                            (1010, 540, 60, 60, -3 * abs(math.sin(i * 1.3)), 5 * abs(math.sin(i * 1.3)))])
             out = im.astype(F32)
-            sh = np.exp(-((gx + gy * 0.35 - 250 - i * 125) / 70) ** 2) * wall * 0.30
+            sh = np.exp(-((gx + gy * 0.35 - 250 - i * 1250 / max(f_peel, 1)) / 70) ** 2) * wall * 0.30
             out += (255 - out) * sh[..., None]
             return u8(out)
         if i < f_land:

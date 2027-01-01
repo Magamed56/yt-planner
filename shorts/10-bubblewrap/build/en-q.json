@@ -1,0 +1,1008 @@
+{
+ "file": "wrap-en-q.mp4",
+ "narrator": "audio/voice/wrap-en-main-q.wav",
+ "narrator_sha1": "fc01953d3e787a2417efedbf93519d5e7429bda0",
+ "puck": "audio/voice/wrap-en-second.wav",
+ "cuts": [
+  [
+   0.52,
+   0.66
+  ],
+  [
+   2.58,
+   2.76
+  ],
+  [
+   5.97,
+   6.07
+  ],
+  [
+   6.65,
+   7.13
+  ],
+  [
+   7.79,
+   8.09
+  ],
+  [
+   9.45,
+   10.29
+  ],
+  [
+   12.15,
+   12.55
+  ],
+  [
+   16.4,
+   16.99
+  ],
+  [
+   18.85,
+   19.19
+  ],
+  [
+   19.89,
+   20.35
+  ],
+  [
+   22.63,
+   22.87
+  ],
+  [
+   26.11,
+   26.69
+  ],
+  [
+   27.43,
+   27.93
+  ],
+  [
+   29.31,
+   30.01
+  ],
+  [
+   30.59,
+   30.89
+  ],
+  [
+   32.09,
+   32.55
+  ],
+  [
+   33.29,
+   33.61
+  ],
+  [
+   36.07,
+   36.49
+  ],
+  [
+   37.39,
+   37.83
+  ]
+ ],
+ "a_end": 34.51,
+ "split": 35.55,
+ "speech_end": 38.61,
+ "puck_from": 0.0,
+ "puck_len": 1.17,
+ "puck_gap": 0.15,
+ "b_gap": 0.66,
+ "tail": 0.34,
+ "segments": [
+  {
+   "clip": "overlays/wall-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 5.5833
+  },
+  {
+   "clip": "overlays/clap-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 8.375
+  },
+  {
+   "clip": "overlays/shop-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 14.125
+  },
+  {
+   "clip": "overlays/flop-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 15.875
+  },
+  {
+   "clip": "overlays/egg-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 18.9167
+  },
+  {
+   "clip": "overlays/pack-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 22.125
+  },
+  {
+   "clip": "overlays/vase-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 26.0417
+  },
+  {
+   "clip": "overlays/oops-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 27.625
+  },
+  {
+   "clip": "overlays/caught-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 29.125
+  },
+  {
+   "clip": "overlays/final-en.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/wrap-pop-big.wav",
+   "at": {
+    "src": 0.04
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/wrap-pop-b.wav",
+   "at": {
+    "src": 0.72
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-c.wav",
+   "at": {
+    "src": 0.9
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-d.wav",
+   "at": {
+    "src": 1.16
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-a.wav",
+   "at": {
+    "src": 1.56
+   },
+   "gain": -18
+  },
+  {
+   "file": "audio/sfx/wrap-pop-b.wav",
+   "at": {
+    "src": 1.92
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-d.wav",
+   "at": {
+    "src": 2.1
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-c.wav",
+   "at": {
+    "src": 2.3
+   },
+   "gain": -18
+  },
+  {
+   "file": "audio/sfx/wrap-avalanche.wav",
+   "at": {
+    "src": 2.96
+   },
+   "gain": -25
+  },
+  {
+   "file": "audio/sfx/wrap-smooth.wav",
+   "at": {
+    "src": 4.21
+   },
+   "gain": -24
+  },
+  {
+   "file": "audio/sfx/wrap-pop-big.wav",
+   "at": {
+    "src": 6.13
+   },
+   "gain": -8
+  },
+  {
+   "file": "audio/sfx/wrap-shine.wav",
+   "at": {
+    "src": 8.71
+   },
+   "gain": -27
+  },
+  {
+   "file": "audio/sfx/wrap-reel-long.wav",
+   "at": {
+    "src": 10.48,
+    "d": -0.07
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-machine.wav",
+   "at": {
+    "src": 11.94
+   },
+   "gain": -28
+  },
+  {
+   "file": "audio/sfx/wrap-machine.wav",
+   "at": {
+    "src": 13.59
+   },
+   "gain": -31
+  },
+  {
+   "file": "audio/sfx/wrap-inflate.wav",
+   "at": {
+    "src": 15.41
+   },
+   "gain": -25
+  },
+  {
+   "file": "audio/sfx/wrap-peel.wav",
+   "at": {
+    "src": 18.15
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-flop.wav",
+   "at": {
+    "src": 18.27,
+    "d": 0.28
+   },
+   "gain": -15
+  },
+  {
+   "file": "audio/sfx/wrap-fall.wav",
+   "at": {
+    "src": 21.63,
+    "d": -1.5
+   },
+   "gain": -32
+  },
+  {
+   "file": "audio/sfx/wrap-boing.wav",
+   "at": {
+    "src": 21.63
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-roll.wav",
+   "at": {
+    "src": 23.77
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/wrap-thud.wav",
+   "at": {
+    "src": 25.66
+   },
+   "gain": -15
+  },
+  {
+   "file": "audio/sfx/wrap-wrap.wav",
+   "at": {
+    "src": 27.19
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/wrap-pop-a.wav",
+   "at": {
+    "src": 30.35
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/wrap-pop-c.wav",
+   "at": {
+    "src": 31.17
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/wrap-avalanche.wav",
+   "at": {
+    "src": 31.37
+   },
+   "gain": -6
+  },
+  {
+   "file": "audio/sfx/wrap-pop-d.wav",
+   "at": {
+    "src": 33.93
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-pop-b.wav",
+   "at": {
+    "src": 34.11
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-pop-a.wav",
+   "at": {
+    "src": 34.31
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/wrap-pop-c.wav",
+   "at": {
+    "src": 34.49
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/wrap-step-1.wav",
+   "at": {
+    "at": "puck",
+    "d": -0.09
+   },
+   "gain": -17
+  },
+  {
+   "file": "audio/sfx/wrap-step-3.wav",
+   "at": {
+    "at": "puck",
+    "d": 0.13
+   },
+   "gain": -22
+  },
+  {
+   "file": "audio/sfx/wrap-glint.wav",
+   "at": {
+    "src": 37.27
+   },
+   "gain": -20
+  },
+  {
+   "file": "audio/sfx/wrap-dive.wav",
+   "at": {
+    "at": "end",
+    "d": -0.62
+   },
+   "gain": -24
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Was *bubble wrap*\\Nreally invented\\Nas *wallpaper?*",
+  "until": {
+   "src": 3.19
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.06
+  },
+  "to": {
+   "src": 3.86
+  },
+  "text": "Was bubble wrap really invented as wallpaper?"
+ },
+ "captions": [
+  [
+   {
+    "src": 4.13,
+    "d": -0.05
+   },
+   "I stick"
+  ],
+  [
+   {
+    "src": 4.73,
+    "d": -0.05
+   },
+   "*bubble wrap*"
+  ],
+  [
+   {
+    "src": 5.35,
+    "d": -0.05
+   },
+   "on my wall",
+   {
+    "end": {
+     "src": 5.79,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 6.19,
+    "d": -0.05
+   },
+   "*Pop!*",
+   {
+    "size": 160,
+    "end": {
+     "src": 6.45,
+     "d": 0.16
+    }
+   }
+  ],
+  [
+   {
+    "src": 7.32,
+    "d": -0.05
+   },
+   "*Yep* —",
+   {
+    "size": 150,
+    "end": {
+     "src": 7.63,
+     "d": 0.14
+    }
+   }
+  ],
+  [
+   {
+    "src": 8.23,
+    "d": -0.05
+   },
+   "it was *meant*"
+  ],
+  [
+   {
+    "src": 8.65,
+    "d": -0.05
+   },
+   "to be *wallpaper*",
+   {
+    "end": {
+     "src": 9.29,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 10.48,
+    "d": -0.05
+   },
+   "*Nineteen fifty-seven*",
+   {
+    "end": {
+     "src": 12.01,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 12.79,
+    "d": -0.05
+   },
+   "Two *inventors*"
+  ],
+  [
+   {
+    "src": 13.43,
+    "d": -0.05
+   },
+   "seal"
+  ],
+  [
+   {
+    "src": 14.02,
+    "d": -0.05
+   },
+   "two *shower curtains*",
+   {
+    "size": 92,
+    "tag": "{\\pos(540,222)}"
+   }
+  ],
+  [
+   {
+    "src": 14.89,
+    "d": -0.05
+   },
+   "together",
+   {
+    "tag": "{\\pos(540,222)}",
+    "end": {
+     "src": 15.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 15.41,
+    "d": -0.05
+   },
+   "with *air* trapped inside",
+   {
+    "end": {
+     "src": 16.35,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 17.25,
+    "d": -0.05
+   },
+   "The wallpaper *flopped*",
+   {
+    "end": {
+     "src": 18.71,
+     "d": 0.14
+    }
+   }
+  ],
+  [
+   {
+    "src": 19.35,
+    "d": -0.05
+   },
+   "But those *air bubbles*"
+  ],
+  [
+   {
+    "src": 21.63,
+    "d": -0.05
+   },
+   "*soften* a hit!",
+   {
+    "end": {
+     "src": 22.49,
+     "d": 0.14
+    }
+   }
+  ],
+  [
+   {
+    "src": 23.05,
+    "d": -0.05
+   },
+   "So the *failed* wallpaper"
+  ],
+  [
+   {
+    "src": 24.71,
+    "d": -0.05
+   },
+   "got *wrapped*"
+  ],
+  [
+   {
+    "src": 25.27,
+    "d": -0.05
+   },
+   "around *computers*",
+   {
+    "end": {
+     "src": 25.95,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 26.87,
+    "d": -0.05
+   },
+   "And now —"
+  ],
+  [
+   {
+    "src": 28.05,
+    "d": -0.05
+   },
+   "around my *friend’s* vase",
+   {
+    "end": {
+     "src": 29.15,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 30.2,
+    "d": -0.05
+   },
+   "Pop…",
+   {
+    "size": 140,
+    "end": {
+     "src": 30.45,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 31.06,
+    "d": -0.05
+   },
+   "*pop…*",
+   {
+    "size": 140,
+    "end": {
+     "src": 31.27,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 32.69,
+    "d": -0.05
+   },
+   "*Uh-oh*",
+   {
+    "size": 170,
+    "end": {
+     "src": 33.09,
+     "d": 0.18
+    }
+   }
+  ],
+  [
+   {
+    "src": 33.89,
+    "d": -0.05
+   },
+   "I can’t *stop*",
+   {
+    "end": {
+     "src": 34.51,
+     "d": 0.06
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "Did you *pop*",
+   {
+    "tag": "{\\frz3}",
+    "size": 124
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": 0.58
+   },
+   "*them all?!*",
+   {
+    "tag": "{\\frz3}",
+    "size": 124,
+    "end": {
+     "at": "puck_end",
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 35.67,
+    "d": -0.05
+   },
+   "No.",
+   {
+    "end": {
+     "src": 35.93,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 36.65,
+    "d": -0.05
+   },
+   "I saved *one*",
+   {
+    "end": {
+     "src": 37.27,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 37.97,
+    "d": -0.05
+   },
+   "For *tomorrow*",
+   {
+    "end": {
+     "src": 38.43
+    }
+   }
+  ]
+ ],
+ "_draw": {
+  "wall": {
+   "at": 0.0,
+   "beats": [
+    {
+     "src": 0.72
+    },
+    {
+     "src": 0.9
+    },
+    {
+     "src": 1.16
+    },
+    {
+     "src": 1.56
+    },
+    {
+     "src": 1.92
+    },
+    {
+     "src": 2.1
+    },
+    {
+     "src": 2.3
+    }
+   ],
+   "pull": [
+    {
+     "src": 2.82
+    },
+    {
+     "src": 3.86
+    }
+   ],
+   "smooth": [
+    {
+     "src": 4.15
+    },
+    {
+     "src": 5.77
+    }
+   ]
+  },
+  "clap": {
+   "at": {
+    "src": 6.18,
+    "d": -0.17
+   },
+   "pop": {
+    "src": 6.19
+   },
+   "yes": {
+    "src": 7.32,
+    "d": -0.05
+   },
+   "want": {
+    "src": 8.23,
+    "d": -0.06
+   },
+   "deco": [
+    {
+     "src": 8.65
+    },
+    {
+     "src": 9.27
+    }
+   ]
+  },
+  "shop": {
+   "at": {
+    "src": 10.48,
+    "d": -0.07
+   },
+   "land": {
+    "src": 10.48,
+    "d": 1.13
+   },
+   "run": {
+    "src": 11.94
+   },
+   "close": {
+    "src": 14.02,
+    "d": -0.08
+   },
+   "air": {
+    "src": 15.41,
+    "d": -0.04
+   }
+  },
+  "flop": {
+   "at": {
+    "src": 17.25,
+    "d": -0.08
+   },
+   "peel": {
+    "src": 18.27,
+    "d": -0.05
+   },
+   "land": {
+    "src": 18.27,
+    "d": 0.28
+   }
+  },
+  "egg": {
+   "at": {
+    "src": 19.35,
+    "d": -0.1
+   },
+   "hit": {
+    "src": 21.63
+   },
+   "flow": {
+    "src": 21.73
+   }
+  },
+  "pack": {
+   "at": {
+    "src": 23.04,
+    "d": -0.05
+   },
+   "roll": [
+    {
+     "src": 23.65
+    },
+    {
+     "src": 25.15
+    }
+   ],
+   "thud": {
+    "src": 25.67
+   }
+  },
+  "vase": {
+   "at": {
+    "src": 26.87,
+    "d": -0.08
+   },
+   "up": [
+    {
+     "src": 27.23
+    },
+    {
+     "src": 29.03
+    }
+   ],
+   "close": {
+    "src": 30.19,
+    "d": -0.14
+   },
+   "press": [
+    {
+     "src": 30.19,
+     "d": -0.01
+    },
+    {
+     "src": 31.06,
+     "d": -0.01
+    }
+   ],
+   "rush": {
+    "src": 31.29,
+    "d": 0.1
+   }
+  },
+  "oops": {
+   "at": {
+    "src": 32.69,
+    "d": -0.05
+   },
+   "press": [
+    {
+     "src": 33.93
+    },
+    {
+     "src": 34.11
+    },
+    {
+     "src": 34.31
+    },
+    {
+     "src": 34.49
+    }
+   ]
+  },
+  "caught": {
+   "at": {
+    "at": "puck",
+    "d": -0.1
+   },
+   "come": {
+    "at": "puck",
+    "d": -0.06
+   },
+   "close": {
+    "at": "puck",
+    "d": 0.56
+   }
+  },
+  "final": {
+   "at": {
+    "at": "b",
+    "d": -0.42
+   },
+   "blink": {
+    "at": "b",
+    "d": -0.22
+   },
+   "near": {
+    "src": 36.64,
+    "d": -0.08
+   },
+   "glint": {
+    "src": 36.99
+   },
+   "dive": {
+    "src": 38.41
+   }
+  }
+ },
+ "_notes": [
+  "Вопрос и рассказ склеены в wrap-en-main-q.wav без изменения скорости и высоты; паузы подрезаны в cuts, перед «Uh-oh» и перед «No» оставлены.",
+  "Голос слышится как «sealed» и «softened», подписи — по сценарию («seal», «soften»).",
+  "Видеоряд из клипов build/draw.py --suffix=-en; времена событий — блок \"_draw\", из него times.py считает times-en-q.json и segments."
+ ]
+}

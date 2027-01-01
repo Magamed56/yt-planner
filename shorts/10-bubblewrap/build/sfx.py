@@ -160,7 +160,7 @@ SOUNDS = {
     "pop-big": lambda: snap(1.5, 5, 0.16),
     "smooth": lambda: rustle(1.5, 12, 110), "wrap": lambda: rustle(1.25, 13, 150, lambda x: 0.35 + 0.65 * np.sin(np.pi * x)),
     "roll": lambda: rustle(1.2, 14, 190, lambda x: np.sin(np.pi * x) ** 0.5 * (0.6 + 0.4 * np.sin(2 * np.pi * 5 * x) ** 2)),
-    "shine": lambda: whoosh(0.5, 900, 3600, 0.5), "reel": reel, "machine": machine, "inflate": inflate, "peel": peel, "flop": flop, "fall": fall,
+    "shine": lambda: whoosh(0.5, 900, 3600, 0.5), "reel": reel, "reel-long": lambda: reel(1.2), "machine": machine, "inflate": inflate, "peel": peel, "flop": flop, "fall": fall,
     "boing": boing, "thud": lambda: thud(0.16, 150, 70, 0.4), "avalanche": avalanche, "glint": glint, "dive": lambda: whoosh(0.62, 260, 3000, 0.85),
 }
 
