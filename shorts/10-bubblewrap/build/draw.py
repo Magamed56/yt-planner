@@ -80,7 +80,7 @@ HERO1 = [(0, 540), (380, 545), (505, 690), (500, 760), (480, 830), (455, 900), (
          (862, 964), (830, 982), (790, 986), (740, 1008), (680, 1040), (610, 1066), (548, 1068), (522, 1104), (470, 1106), (448, 1450),
          (392, 1920), (0, 1920)]
 SHEET1 = [(455, 752), (640, 735), (860, 705), (1090, 668), (1090, 1934), (604, 1840), (610, 1372), (590, 1356), (450, 1356)]
-EYES1 = [(295, 814, 32, 9, 15, -14, 10), (391, 781, 31, 11, 17, -23, 13)]
+EYES1 = [(295, 814, 32, 9, 7, -14, 10), (391, 781, 31, 11, 8, -23, 13)]   # низ — по настоящей линии нижнего века
 
 
 def first_film(i, pops, z=HUB_ZOOM, at=HUB_AT):
@@ -164,8 +164,8 @@ def clip_wall():
         front = core.track([(s0, 980), (s1, 1990, "in_out")], i)
         hand = 7 * math.sin(2 * math.pi * (i - s0) / 11) * (ease((i - s0) / 5) * ease((s1 - i) / 5)) if s0 <= i <= s1 else 0.0
         room = waves(img, front, t) if i < s1 + 2 else img
+        room = blink(room, EYES1, blink_at(i, p1 + 9))                  # веко — до сдвига головы, иначе промахнётся мимо глаза
         room = nudge(room, [(845, 885, 75, 105, hand * 0.5, hand), (330, 740, 190, 190, 1.5 * math.sin(t * 2.1), 3.0 * math.sin(t * 2.9))])
-        room = blink(room, EYES1, blink_at(i, p1 + 9))
         if i >= p1:
             cx, cy, z = WALL_CAM
             return cam(room, cx, cy, z)
@@ -255,9 +255,9 @@ def clip_clap():
             return u8(out)
         if i < f_want:                                                  # лицо: «Да!» — кивок и подмигивание
             k = i - f_yes
-            im = nudge(img, [(330, 740, 190, 200, 0, core.track([(0, 0), (4, 9, "out"), (9, -3), (14, 0)], k))])
-            im = blink(im, EYES1[1:], blink_at(k, 6, hold=4))
+            im = blink(img, EYES1[1:], blink_at(k, 6, hold=4))
             im = blink(im, EYES1[:1], blink_at(k, 6, hold=4) * 0.25)
+            im = nudge(im, [(330, 740, 190, 200, 0, core.track([(0, 0), (4, 9, "out"), (9, -3), (14, 0)], k))])
             return cam(im, 340, 790, 1.9)
         k = i - f_want
         edge = core.track([(d0, 430), (d1, 1180, "in_out")], i)
@@ -268,8 +268,7 @@ def clip_clap():
         im += (255 - im) * glow[..., None]
         sh = np.exp(-((gx * 0.8 + gy * 0.6 - 700 - ((i * 26) % 1500)) / 60) ** 2) * _sheet_only() * 0.16
         im += (255 - im) * sh[..., None]
-        im = nudge(u8(im), [(845, 885, 75, 105, 0, 4 * math.sin(k * 0.55)), (330, 740, 190, 190, 2.5 * math.sin(t * 3), 4 * math.sin(t * 5))])
-        im = blink(im, EYES1, blink_at(k, 20))
+        im = nudge(blink(u8(im), EYES1, blink_at(k, 20)), [(845, 885, 75, 105, 0, 4 * math.sin(k * 0.55)), (330, 740, 190, 190, 2.5 * math.sin(t * 3), 4 * math.sin(t * 5))])
         return cam(im, *WALL_CAM)
 
     return frame, n
@@ -715,7 +714,6 @@ CAB = [(396, 632), (387, 760), (392, 888), (373, 1017), (369, 1180), (367, 1319)
 HAND5 = [(330, 868), (408, 872), (447, 848), (456, 815), (466, 797), (474, 796), (482, 803), (498, 777), (508, 775), (520, 780), (527, 792), (515, 815),
          (521, 824), (516, 836), (500, 858), (488, 880), (472, 882), (440, 905), (408, 930), (400, 952), (330, 958)]
 LAMPS = [(x, y) for y in (753, 801, 850) for x in (596, 640, 686, 731, 773, 817, 858)]
-EYES5 = [(247, 770, 22, 6.5, 10, -15, 8), (309, 741, 18, 7, 11, -22, 9)]
 
 
 def bare_cabinet():
@@ -851,7 +849,6 @@ def clip_pack():
         out = u8(out)
         pat = core.track([(thud - 5, 0), (thud - 2, -9, "out"), (thud, 3, "in"), (thud + 3, 0)], i)      # хлопает ладонью по шкафу
         out = nudge(out, [(478, 835, 52, 62, pat, pat * 0.4), (262, 720, 120, 125, 2 * math.sin(t * 3.1), 3.5 * math.sin(t * 4.7))])
-        out = blink(out, EYES5, blink_at(i, r0 + 9))
         if 0 <= k < 16:                                                 # от хлопка — пыль с верха
             fo = out.astype(F32)
             r2 = np.random.default_rng(9)
@@ -1011,7 +1008,37 @@ def heap(im, i, power=1.0, key="w07b"):
     return u8(out)
 
 
-EYES7B = [(420, 984, 31, 20, 22, -14, 12), (506, 942, 25, 20, 24, -14, 12)]
+# Испуганные глаза широко открыты и НЕ моргают: нарисованное веко тянуло бы бровь. Живут взглядом, дрожью и дыханием.
+GAZE7B = [((434.5, 968.3), [(393, 988), (396, 978), (403, 968), (415, 962), (425, 960), (435, 961), (443, 967), (447, 977), (449, 985), (443, 992), (432, 999), (418, 1004),
+                            (408, 1005), (398, 999)]),
+          ((511.3, 929.2), [(481, 947), (482, 937), (488, 928), (497, 922), (507, 921), (517, 923), (522, 930), (524, 940), (522, 948), (515, 957), (505, 963), (489, 966),
+                            (484, 958)])]
+_GAZE = []
+
+
+def glance(im, g):
+    """Взгляд: зрачки уходят на g·(dx, dy) ВНУТРИ глазного яблока; край века, ресницы и брови неподвижны."""
+    if abs(g) < 0.02:
+        return im
+    if not _GAZE:
+        for (cx, cy), pts in GAZE7B:
+            box = (int(cx) - 48, int(cy) - 30, int(cx) + 30, int(cy) + 50)
+            x, y = grid(box)
+            inside = poly(pts, 0.6)[box[1]:box[3], box[0]:box[2]]
+            deep = np.asarray(Image.fromarray(u8(inside * 255)).filter(ImageFilter.GaussianBlur(3)), dtype=F32) / 255
+            m = np.clip((deep - 0.5) / 0.4, 0, 1) * inside
+            m *= 1 - core.ease((np.hypot(x - cx, y - cy) / 11 - 1) / 1.3)
+            _GAZE.append((box, m))
+    for box, m in _GAZE:
+        im = warp(im, box, -2.3 * g * m, 1.1 * g * m)            # больше нельзя: в угол глаза затягивает кожу
+    return im
+
+
+def fear(im, i, lift=0.0):
+    """Голова дрожит мелко и часто, плечи ходят от частого дыхания."""
+    t = i / FPS
+    breath = math.sin(t * 2 * math.pi * 1.5)
+    return nudge(im, [(430, 1215, 190, 95, 0, 2.6 * breath), (400, 915, 185, 175, 1.5 * math.sin(i * 1.9) + 2 * math.sin(t * 3), lift + 1.0 * math.sin(i * 2.3) + 1.6 * breath)])
 
 
 def clip_oops():
@@ -1022,11 +1049,10 @@ def clip_oops():
     spots = [(476, 1498), (500, 1516), (455, 1512), (482, 1530)]
 
     def frame(i):
-        t = i / FPS
         push = sum(core.track([(q - 3, 0), (q, 1, "in"), (q + 3, 0, "out")], i) for q in press)
         jump = core.track([(0, -10), (4, 0, "out")], i)                 # «Ой»: вздрогнул
-        im = nudge(empty, [(440, 1405, 78, 92, 1.5 * push, 10 * push), (400, 915, 185, 175, 2 * math.sin(t * 3), jump + 2.5 * math.sin(t * 5.3))])
-        im = blink(im, EYES7B, blink_at(i, 13, hold=1))
+        look = core.track([(8, 0), (11, 1, "out"), (19, 1), (22, 0, "out")], i)      # покосился на пузырёк и обратно
+        im = fear(nudge(glance(empty, look), [(440, 1405, 78, 92, 1.5 * push, 10 * push)]), i, jump)
         im = heap(im, i).astype(F32)
         for j, q in enumerate(press):
             burst(im, *spots[j % 4], 30, i - q, 31 + j, rays=9, life=6)
@@ -1047,12 +1073,11 @@ def clip_caught():
         k = i - f_come
         dx = core.track([(0, 290), (9, -12, "out"), (13, 0)], k)        # влетел в дверь и встал
         hop = -9 * abs(math.sin(k * 0.75)) * max(1 - k / 12, 0)
-        im = core.over(empty, lay, (800 + dx, 560 + hop))
+        im = core.over(glance(empty, core.track([(0, 1), (3, 1), (6, 0, "out")], i)), lay, (800 + dx, 560 + hop))      # взгляд — на друга
         if k >= 11:
             im = nudge(im, [(955, 700, 100, 105, 2.5 * math.sin(t * 17), 3 * math.sin(t * 9))])      # голова трясётся от возмущения
         turn = core.track([(4, 0), (10, 1)], i)
-        im = nudge(im, [(400, 915, 185, 175, 4 * turn, -3 * turn + 2 * math.sin(t * 4))])
-        im = blink(im, EYES7B, blink_at(i, 7, hold=1))
+        im = fear(nudge(im, [(400, 915, 185, 175, 4 * turn, 0)]), i, -3 * turn)
         if i < f_close:
             return cam(heap(im, i), 560, 1000, 1.06)
         q = i - f_close
@@ -1086,7 +1111,7 @@ def clip_final():
         t = i / FPS
         im = nudge(img, [(950, 700, 95, 100, -3 * ease((i - 4) / 10), 3 * math.sin(t * 2.6) + 3 * ease((i - 4) / 10)),
                          (440, 1190, 75, 60, 0, 2.2 * math.sin(t * 3.4)) if i < f_dive else (0, 0, 1, 1, 0, 0)])
-        im = blink(im, EYES7C, max(blink_at(i, f_blink, hold=3, close=3, reopen=3), blink_at(i, f_near + 8, hold=2)))
+        im = blink(im, EYES7C, core.track([(f_blink, 0), (f_blink + 4, 0.34, "out"), (f_near + 4, 0.34), (f_near + 10, 0, "in_out")], i))      # скептический прищур; полное моргание отрывало ресницы в уголках
         q = (i - f_glint) / 12
         if i < f_near:
             im = nudge(im, [(440, 870, 175, 190, 2.5 * math.sin(t * 2.2), 2.5 * math.sin(t * 3.1)), (945, 880, 95, 90, 0, 8 * ease((i - 6) / 14))])
