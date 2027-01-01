@@ -1,0 +1,563 @@
+{
+ "file": "ice-ru.mp4",
+ "narrator": "audio/voice/ice-ru-main.wav",
+ "narrator_sha1": "65b5076a1c34531052a95594524666ccefcbf60c",
+ "puck": "audio/voice/ice-ru-second.wav",
+ "cuts": [
+  [
+   2.02,
+   2.56
+  ],
+  [
+   5.62,
+   5.68
+  ],
+  [
+   5.87,
+   6.0
+  ],
+  [
+   8.32,
+   8.5
+  ],
+  [
+   9.74,
+   9.93
+  ],
+  [
+   10.08,
+   10.12
+  ],
+  [
+   13.0,
+   13.22
+  ],
+  [
+   15.42,
+   15.82
+  ],
+  [
+   21.56,
+   21.7
+  ]
+ ],
+ "a_end": 18.34,
+ "split": 19.48,
+ "speech_end": 22.46,
+ "puck_from": 0.0,
+ "puck_len": 1.17,
+ "puck_gap": 0.62,
+ "b_gap": 0.45,
+ "tail": 0.95,
+ "segments": [
+  {
+   "clip": "overlays/drop.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 2.0833
+  },
+  {
+   "clip": "overlays/listen.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 5.25
+  },
+  {
+   "clip": "overlays/cold.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 7.5833
+  },
+  {
+   "clip": "overlays/thermal.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 14.0
+  },
+  {
+   "clip": "overlays/crack.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 17.125
+  },
+  {
+   "clip": "overlays/tea.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": 19.9583
+  },
+  {
+   "clip": "overlays/final.mp4",
+   "frames": [
+    0,
+    "end"
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/ice-crack-c.wav",
+   "at": {
+    "src": 0.0,
+    "d": -0.24
+   },
+   "gain": -9
+  },
+  {
+   "file": "audio/sfx/ice-splash.wav",
+   "at": {
+    "src": 1.06,
+    "d": 0.02
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/ice-crack-big.wav",
+   "at": {
+    "src": 1.44,
+    "d": -0.035
+   },
+   "gain": 4
+  },
+  {
+   "file": "audio/sfx/ice-crack-b.wav",
+   "at": {
+    "src": 1.72
+   },
+   "gain": -7
+  },
+  {
+   "file": "audio/sfx/ice-fizz.wav",
+   "at": {
+    "src": 1.78
+   },
+   "gain": -19
+  },
+  {
+   "file": "audio/sfx/ice-crack-a.wav",
+   "at": {
+    "src": 4.05
+   },
+   "gain": -2
+  },
+  {
+   "file": "audio/sfx/ice-crack-b.wav",
+   "at": {
+    "src": 5.51
+   },
+   "gain": -1
+  },
+  {
+   "file": "audio/sfx/ice-wipe.wav",
+   "at": {
+    "src": 8.24,
+    "d": 0.04
+   },
+   "gain": -15
+  },
+  {
+   "file": "audio/sfx/ice-wipe.wav",
+   "at": {
+    "src": 15.3,
+    "d": 0.05
+   },
+   "gain": -15,
+   "rate": 0.9
+  },
+  {
+   "file": "audio/sfx/ice-crack-a.wav",
+   "at": {
+    "src": 16.79
+   },
+   "gain": -3,
+   "rate": 0.94
+  },
+  {
+   "file": "audio/sfx/ice-crack-c.wav",
+   "at": {
+    "src": 17.8
+   },
+   "gain": -14
+  },
+  {
+   "file": "audio/sfx/ice-crack-big.wav",
+   "at": {
+    "at": "a_end",
+    "d": 0.05
+   },
+   "gain": 3,
+   "rate": 0.95
+  },
+  {
+   "file": "audio/sfx/ice-drip.wav",
+   "at": {
+    "at": "puck_end",
+    "d": 0.12
+   },
+   "gain": -12
+  },
+  {
+   "file": "audio/sfx/ice-splash-tea.wav",
+   "at": {
+    "src": 20.98
+   },
+   "gain": -6
+  },
+  {
+   "file": "audio/sfx/ice-crack-tea.wav",
+   "at": {
+    "src": 20.98,
+    "d": 0.03
+   },
+   "gain": 5
+  },
+  {
+   "file": "audio/sfx/ice-puff.wav",
+   "at": {
+    "at": "end",
+    "d": -0.72
+   },
+   "gain": -20
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Почему лёд\\N*трещит*\\Nв стакане?",
+  "until": {
+   "src": 2.7,
+   "d": -0.15
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.01
+  },
+  "to": {
+   "src": 1.66
+  },
+  "text": "Бросаю лёд в лимонад — крак!"
+ },
+ "captions": [
+  [
+   {
+    "src": 2.7,
+    "d": -0.05
+   },
+   "Он не *ударился*"
+  ],
+  [
+   {
+    "src": 3.52,
+    "d": -0.05
+   },
+   "о стекло"
+  ],
+  [
+   {
+    "src": 4.34,
+    "d": -0.05
+   },
+   "Он *треснул* сам",
+   {
+    "end": {
+     "src": 5.46,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "src": 6.05,
+    "d": -0.05
+   },
+   "Кубик из *морозилки*"
+  ],
+  [
+   {
+    "src": 7.16,
+    "d": -0.05
+   },
+   "минус *восемнадцать*"
+  ],
+  [
+   {
+    "src": 8.74,
+    "d": -0.05
+   },
+   "Лимонад *тёплый*"
+  ],
+  [
+   {
+    "src": 10.21,
+    "d": -0.05
+   },
+   "*снаружи* лёд мигом"
+  ],
+  [
+   {
+    "src": 11.2,
+    "d": -0.05
+   },
+   "греется и *расширяется*"
+  ],
+  [
+   {
+    "src": 13.26,
+    "d": -0.05
+   },
+   "А середина ещё *ледяная*"
+  ],
+  [
+   {
+    "src": 14.48,
+    "d": -0.05
+   },
+   "и *не пускает*"
+  ],
+  [
+   {
+    "src": 16.01,
+    "d": -0.05
+   },
+   "Лёд *хрупкий*",
+   {
+    "end": {
+     "src": 16.74,
+     "d": 0.25
+    }
+   }
+  ],
+  [
+   {
+    "src": 17.27,
+    "d": -0.05
+   },
+   "И его *рвёт* изнутри",
+   {
+    "end": {
+     "src": 18.34,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "А если",
+   {
+    "tag": "{\\frz4}",
+    "size": 130
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": 0.45
+   },
+   "в *горячий* чай?",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": {
+     "at": "puck_end",
+     "d": 0.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 19.54,
+    "d": -0.05
+   },
+   "Будет *громче*",
+   {
+    "end": {
+     "src": 20.86,
+     "d": 0.05
+    }
+   }
+  ],
+  [
+   {
+    "src": 21.91,
+    "d": -0.05
+   },
+   "И *недолго*",
+   {
+    "end": {
+     "src": 22.46,
+     "d": 0.45
+    }
+   }
+  ]
+ ],
+ "_notes": [
+  "Видеоряд целиком из клипов build/draw.py (overlays/*.mp4). Времена событий — блок \"_draw\", по словам этого дубля: times.py считает из него times-<язык>.json и segments.",
+  "Звуки льда стоят в паузах между словами; «крак» — на 35 мс раньше слова «крак», чтобы щелчок не накрыл гласную."
+ ],
+ "_draw": {
+  "hook": {
+   "at": 0.0,
+   "cracks": [
+    0.3,
+    0.95,
+    {
+     "src": 0.0,
+     "d": -0.24
+    }
+   ]
+  },
+  "drop": {
+   "at": {
+    "src": 0.0,
+    "d": -0.05
+   },
+   "release": {
+    "src": 0.14
+   },
+   "hit": {
+    "src": 1.06
+   },
+   "crack": {
+    "src": 1.44,
+    "d": -0.03
+   }
+  },
+  "listen": {
+   "at": {
+    "src": 2.7,
+    "d": -0.07
+   },
+   "cracks": [
+    {
+     "src": 4.05
+    },
+    {
+     "src": 5.51
+    }
+   ]
+  },
+  "cold": {
+   "at": {
+    "src": 6.05,
+    "d": -0.08
+   },
+   "label": {
+    "src": 7.16
+   },
+   "raw": {
+    "text": "−18"
+   }
+  },
+  "thermal": {
+   "at": {
+    "src": 8.55,
+    "d": -0.04
+   },
+   "wipe": {
+    "src": 8.55
+   },
+   "hot": {
+    "src": 9.28
+   },
+   "push": {
+    "src": 11.95
+   },
+   "core": {
+    "src": 13.3
+   },
+   "hold": {
+    "src": 14.5
+   },
+   "raw": {
+    "text": "+20"
+   }
+  },
+  "crack": {
+   "at": {
+    "src": 15.86,
+    "d": -0.1
+   },
+   "back": {
+    "src": 15.86,
+    "d": -0.06
+   },
+   "jerks": [
+    {
+     "src": 16.79
+    },
+    {
+     "src": 17.6
+    },
+    {
+     "src": 17.93
+    },
+    {
+     "at": "a_end",
+     "d": 0.05
+    }
+   ],
+   "freeze": {
+    "at": "a_end",
+    "d": 0.1
+   }
+  },
+  "tea": {
+   "at": {
+    "at": "puck",
+    "d": -0.08
+   },
+   "drip": [
+    {
+     "at": "puck",
+     "d": 0.25
+    },
+    {
+     "at": "puck_end",
+     "d": -0.42
+    }
+   ],
+   "pan": {
+    "at": "b",
+    "d": -0.2
+   }
+  },
+  "final": {
+   "at": {
+    "src": 20.6
+   },
+   "release": {
+    "src": 20.72
+   },
+   "hit": {
+    "src": 20.98
+   },
+   "raw": {
+    "loop": 0.6
+   }
+  }
+ }
+}

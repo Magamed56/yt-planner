@@ -18,6 +18,7 @@
 // Сервер отдаёт: /            → папка сцены
 //                /vendor/three/ → long/render/node_modules/three/
 //                /kit/        → long/render/kit/ (общие модули анимации)
+//                /shared/     → --shared <папка относительно сцены> (общие детали эпизода; по умолчанию сама сцена)
 
 import { createRequire } from 'module';
 import { spawn } from 'child_process';
@@ -61,6 +62,7 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.
 const MOUNTS = [
   ['/vendor/three/', path.join(HERE, 'node_modules', 'three')],
   ['/kit/', path.join(HERE, 'kit')],
+  ['/shared/', path.resolve(sceneDir, args.shared ?? '.')],   // --shared <папка относительно сцены>: общие детали эпизода
   ['/', sceneDir],
 ];
 function startServer(port = 0) {
