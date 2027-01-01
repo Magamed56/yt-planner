@@ -510,15 +510,26 @@
     ]
   },
   {
-    "id": "static-en-q",
-    "language": "en-US",
+    "id": "suitcase-frag-ru",
+    "language": "ru",
     "styles": {
-      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
     },
     "scenes": [
       {
         "speaker": "main",
-        "text": "Why does everything shock you in winter?"
+        "emotion": "lively storyteller, curious and a little conspiratorial, speeds up with excitement",
+        "text": "Ставишь чемодан на ленту. Шторки — хлоп! И всё, он пропал. Куда? За стеной у него своя поездка. В лондонском Хитроу, в одном только пятом терминале, — восемнадцать километров лент! Первая остановка — рамка с лазерами. Они со всех сторон ищут бирку: десять цифр — это его билет. Дальше — томограф, как в больнице. Тут видно всё. Да. И утку тоже."
+      },
+      {
+        "speaker": "second",
+        "text": "Эй! Это моя утка!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused, brisk and confident",
+        "text": "А вот и развилка. Система уже знает рейс. Толкатель — раз! — и чемодан уходит на свою ветку."
       }
     ]
   },
@@ -569,6 +580,11 @@
     "scenes": [
       {
         "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "What happens to a soap bubble in freezing cold?"
+      },
+      {
+        "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
         "text": "It’s four below zero. I set a soap bubble on the snow. Frost patterns creep up from the bottom. Then the crystals break loose and swirl around — like a snow globe! Freezing actually warms the bottom of the bubble. So the film flows upward and carries the ice along. A few seconds — and it’s a ball of ice."
       },
@@ -584,19 +600,6 @@
     ]
   },
   {
-    "id": "bubble-en-q",
-    "language": "en-US",
-    "styles": {
-      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "text": "What happens to a soap bubble in freezing cold?"
-      }
-    ]
-  },
-  {
     "id": "ice-ru",
     "language": "ru",
     "styles": {
@@ -604,6 +607,11 @@
       "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
     },
     "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Почему лёд трещит в стакане?"
+      },
       {
         "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
@@ -621,19 +629,6 @@
     ]
   },
   {
-    "id": "ice-ru-q",
-    "language": "ru",
-    "styles": {
-      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "text": "Почему лёд трещит в стакане?"
-      }
-    ]
-  },
-  {
     "id": "ice-en",
     "language": "en-US",
     "styles": {
@@ -641,6 +636,11 @@
       "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
     },
     "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Why does ice crack in your drink?"
+      },
       {
         "speaker": "main",
         "emotion": "curious at first, then genuinely surprised",
@@ -658,7 +658,7 @@
     ]
   },
   {
-    "id": "ice-en-q",
+    "id": "static-en-q",
     "language": "en-US",
     "styles": {
       "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
@@ -666,31 +666,7 @@
     "scenes": [
       {
         "speaker": "main",
-        "text": "Why does ice crack in your drink?"
-      }
-    ]
-  },
-  {
-    "id": "suitcase-frag-ru",
-    "language": "ru",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "lively storyteller, curious and a little conspiratorial, speeds up with excitement",
-        "text": "Ставишь чемодан на ленту. Шторки — хлоп! И всё, он пропал. Куда? За стеной у него своя поездка. В лондонском Хитроу, в одном только пятом терминале, — восемнадцать километров лент! Первая остановка — рамка с лазерами. Они со всех сторон ищут бирку: десять цифр — это его билет. Дальше — томограф, как в больнице. Тут видно всё. Да. И утку тоже."
-      },
-      {
-        "speaker": "second",
-        "text": "Эй! Это моя утка!"
-      },
-      {
-        "speaker": "main",
-        "emotion": "amused, brisk and confident",
-        "text": "А вот и развилка. Система уже знает рейс. Толкатель — раз! — и чемодан уходит на свою ветку."
+        "text": "Why does everything shock you in winter?"
       }
     ]
   }
