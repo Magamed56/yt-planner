@@ -10,7 +10,7 @@
   },
   "salawat": "саллаллаху алейхи ва саллям",
   "prophets_formula": "алейхис салам",
-  "frame": {"size": [1080, 1920], "fps": 24, "captions_top": 250, "caption_size": 110, "title_size": 116, "source_line_bottom_max": 1440, "right_free": 192},
+  "frame": {"size": [1080, 1920], "fps": 24, "captions_top": 250, "captions_bottom_max": 422, "caption_size": 110, "title_size": 116, "source_line_bottom_max": 1440, "right_free": 192},
   "music": false,
   "platforms": ["YouTube Shorts", "Instagram Reels", "TikTok"]
 }
