@@ -268,4 +268,5 @@ def main():
     subprocess.run([sys.executable, "-I", str(HERE / "assemble.py"), str(f)], check=True)
 
 
-main()
+if __name__ == "__main__":
+    main()

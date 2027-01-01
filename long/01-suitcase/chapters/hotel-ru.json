@@ -9,7 +9,7 @@
   {"speaker": "main", "gap": 0.45, "text": "{@gave}Дали. | {@view}С видом | на *другой чемодан*. | {@nobody}Зато рейс | *никто* не проспит: | подойдёт время — | {@wakes}и *кран* | сам *разбудит*."}
  ],
  "timelines": {
-  "../scene-hotel/timeline-ru.json": {"stop": "trouble+0.2", "lift": "then-0.1", "crane": "up+0.75", "slot": "night-0.35", "dark": "night+0.15", "reveal": "this-0.1", "wide": "this+2.2", "count": "number-0.3", "wake": "nobody-0.1", "take": "nobody+1.5", "end": "END"}
+  "../scene-hotel/timeline-ru.json": {"stop": "trouble+0.2", "lift": "then-0.1", "crane": "up+0.75", "slot": "night-0.35", "dark": "night+0.15", "reveal": "this-0.1", "wide": "this+2.2", "robots": "robots-0.05", "count": "number-0.3", "wake": "nobody-0.1", "take": "nobody+1.5", "end": "END"}
  },
  "shots": [
   {"at": 0, "clip": "../render/hotel-ru.mp4"},

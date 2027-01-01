@@ -674,19 +674,6 @@
     ]
   },
   {
-    "id": "static-en-q",
-    "language": "en-US",
-    "styles": {
-      "main": "Ask a close friend one short question with real curiosity, like the first line of a funny story you are about to tell. Natural conversational pace, clear, warm, a little intrigued. No announcer voice. Read only the dialogue in the target language."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "text": "Why does everything shock you in winter? Watch this."
-      }
-    ]
-  },
-  {
     "id": "wrap-ru",
     "language": "ru",
     "styles": {
@@ -745,6 +732,96 @@
     ]
   },
   {
+    "id": "barcode-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "What does the scanner see when you buy a candy bar?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I hold a candy bar up to the scanner — beep! So what did it see? Let’s ride the beam! White bounces the light back. Black swallows it. Bright, dark, bright, dark… And the stripes turn into numbers! Twelve digits. No chocolate, no nuts, not even a price. Just a number! The register uses it to look up the price in its memory."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Item not found."
+      }
+    ]
+  },
+  {
+    "id": "suitcase-hotel-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, curious and a little conspiratorial",
+        "text": "Только вот беда: до вылета ещё пять часов. Куда девать чемодан? На пол не поставишь — их тут тысячи. И тогда… лифт наверх, полка, темнота. Это гостиница для чемоданов! Роботы-краны ставят каждый на своё место и помнят, кто где. В Сингапуре, в одном только терминале, таких мест — две тысячи четыреста."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor, then warm and lively again",
+        "text": "Дали. С видом на другой чемодан. Зато рейс никто не проспит: подойдёт время — и кран сам разбудит."
+      }
+    ]
+  },
+  {
+    "id": "friends-ru",
+    "language": "ru",
+    "styles": {
+      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: give each its own fresh mood and make a clear two-second pause between paragraphs. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "text": "А обратно кто поставит?"
+      },
+      {
+        "speaker": "second",
+        "text": "А ну-ка, просканируй меня!"
+      },
+      {
+        "speaker": "second",
+        "text": "А утке дали номер с видом?"
+      },
+      {
+        "speaker": "second",
+        "text": "Вон он! Наш! Он мне машет!"
+      },
+      {
+        "speaker": "second",
+        "text": "Фух… Мы успели! А чемодан?"
+      },
+      {
+        "speaker": "second",
+        "text": "Чёрный! На колёсиках!"
+      },
+      {
+        "speaker": "second",
+        "text": "А утки у них есть?"
+      },
+      {
+        "speaker": "second",
+        "text": "Открывай! Скорее! Ура, она цела!"
+      },
+      {
+        "speaker": "second",
+        "text": "Она устала. Ей нужен ещё один."
+      }
+    ]
+  },
+  {
     "id": "zipper-ru",
     "language": "ru",
     "styles": {
@@ -774,35 +851,6 @@
     ]
   },
   {
-    "id": "zipper-en",
-    "language": "en-US",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "intrigued question to the viewer, then a clear pause",
-        "text": "How does a zipper lock hundreds of teeth together?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "curious at first, then genuinely surprised",
-        "text": "I pull up my jacket zipper — zip! Again, slowly… in we go. Every tooth has a bump. The one across has a dip. By hand, they won’t fit — the gaps are too tight! But the slider bends the row, and the gaps open up. A tooth slips in. The row straightens — trapped! I tug. It holds! Slide back down, and one little wedge pushes them apart."
-      },
-      {
-        "speaker": "second",
-        "text": "It ate my scarf!"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor",
-        "text": "Well… it does have hundreds of teeth."
-      }
-    ]
-  },
-  {
     "id": "domino-ru",
     "language": "ru",
     "styles": {
@@ -821,13 +869,116 @@
         "text": "Толкаю пальцем костяшку домино — меньше ногтя. Тук! Следующая в полтора раза больше. И следующая. И следующая! Стоячая костяшка уже хранит энергию: её ведь подняли. Падая, она отдаёт её соседке. И чем больше костяшка, тем сильнее удар! Двадцать девятая была бы ростом с небоскрёб. А толкал я только первую."
       },
       {
-        "speaker": "second",
-        "text": "А обратно кто поставит?"
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Тот, кто спросил."
+      }
+    ]
+  },
+  {
+    "id": "barcode-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Что видит сканер, когда ты покупаешь шоколадку?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Подношу шоколадку к сканеру — пик! Что он увидел? Летим вместе с лучом! Белое отражает свет, чёрное — глотает. Светло, темно, светло, темно… И полоски превращаются в цифры! Тринадцать цифр. Ни шоколада, ни орехов, ни даже цены. Только номер! А цену касса находит по номеру — у себя в памяти."
       },
       {
         "speaker": "main",
         "emotion": "after a short pause, deadpan dry humor",
-        "text": "Тот, кто спросил."
+        "text": "Товар не найден."
+      }
+    ]
+  },
+  {
+    "id": "friends-en",
+    "language": "en-US",
+    "styles": {
+      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: give each its own fresh mood and make a clear two-second pause between paragraphs. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "text": "It ate my scarf!"
+      },
+      {
+        "speaker": "second",
+        "text": "Okay, now scan me!"
+      },
+      {
+        "speaker": "second",
+        "text": "Hey! That’s my duck!"
+      },
+      {
+        "speaker": "second",
+        "text": "Did my duck get a room with a view?"
+      },
+      {
+        "speaker": "second",
+        "text": "What about old tags? I collect them!"
+      },
+      {
+        "speaker": "second",
+        "text": "There it is! Ours! It’s waving at me!"
+      },
+      {
+        "speaker": "second",
+        "text": "Phew… We made it! Did the suitcase?"
+      },
+      {
+        "speaker": "second",
+        "text": "It’s black! It has wheels!"
+      },
+      {
+        "speaker": "second",
+        "text": "Do they have ducks?"
+      },
+      {
+        "speaker": "second",
+        "text": "Open it! Hurry! Yay, she’s okay!"
+      },
+      {
+        "speaker": "second",
+        "text": "She’s tired. She needs another one."
+      }
+    ]
+  },
+  {
+    "id": "zipper-static-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "How does a zipper lock hundreds of teeth together?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I pull up my jacket zipper — zip! Again, slowly… in we go. Every tooth has a bump. The one across has a dip. By hand, they won’t fit — the gaps are too tight! But the slider bends the row, and the gaps open up. A tooth slips in. The row straightens — trapped! I tug. It holds! Slide back down, and one little wedge pushes them apart."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Well… it does have hundreds of teeth."
+      },
+      {
+        "speaker": "main",
+        "text": "Why does everything shock you in winter? Watch this.",
+        "emotion": "a new story begins: intrigued question to the viewer, warm and curious"
       }
     ]
   },
@@ -861,88 +1012,6 @@
     ]
   },
   {
-    "id": "barcode-ru",
-    "language": "ru",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "intrigued question to the viewer, then a clear pause",
-        "text": "Что видит сканер, когда ты покупаешь шоколадку?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "curious at first, then genuinely surprised",
-        "text": "Подношу шоколадку к сканеру — пик! Что он увидел? Летим вместе с лучом! Белое отражает свет, чёрное — глотает. Светло, темно, светло, темно… И полоски превращаются в цифры! Тринадцать цифр. Ни шоколада, ни орехов, ни даже цены. Только номер! А цену касса находит по номеру — у себя в памяти."
-      },
-      {
-        "speaker": "second",
-        "text": "А ну-ка, просканируй меня!"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor",
-        "text": "Товар не найден."
-      }
-    ]
-  },
-  {
-    "id": "barcode-en",
-    "language": "en-US",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "intrigued question to the viewer, then a clear pause",
-        "text": "What does the scanner see when you buy a candy bar?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "curious at first, then genuinely surprised",
-        "text": "I hold a candy bar up to the scanner — beep! So what did it see? Let’s ride the beam! White bounces the light back. Black swallows it. Bright, dark, bright, dark… And the stripes turn into numbers! Twelve digits. No chocolate, no nuts, not even a price. Just a number! The register uses it to look up the price in its memory."
-      },
-      {
-        "speaker": "second",
-        "text": "Okay, now scan me!"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor",
-        "text": "Item not found."
-      }
-    ]
-  },
-  {
-    "id": "suitcase-hotel-ru",
-    "language": "ru",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "lively storyteller, curious and a little conspiratorial",
-        "text": "Только вот беда: до вылета ещё пять часов. Куда девать чемодан? На пол не поставишь — их тут тысячи. И тогда… лифт наверх, полка, темнота. Это гостиница для чемоданов! Роботы-краны ставят каждый на своё место и помнят, кто где. В Сингапуре, в одном только терминале, таких мест — две тысячи четыреста."
-      },
-      {
-        "speaker": "second",
-        "text": "А утке дали номер с видом?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor, then warm and lively again",
-        "text": "Дали. С видом на другой чемодан. Зато рейс никто не проспит: подойдёт время — и кран сам разбудит."
-      }
-    ]
-  },
-  {
     "id": "suitcase-tag-ru",
     "language": "ru",
     "styles": {
@@ -967,54 +1036,6 @@
     ]
   },
   {
-    "id": "suitcase-plane-ru",
-    "language": "ru",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "lively storyteller, curious and a little conspiratorial",
-        "text": "Рейс готов. Тележка, свежий воздух — и самолёт! В большие самолёты багаж грузят контейнерами: сложили заранее, закрыли, задвинули. А в маленьких всё честно. Грузчик забирается внутрь и складывает чемоданы руками. Один к другому. Плотно. Ровно. Это тетрис! Только тяжёлый."
-      },
-      {
-        "speaker": "second",
-        "text": "Вон он! Наш! Он мне машет!"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor",
-        "text": "Чемоданы не машут. Это была бирка."
-      }
-    ]
-  },
-  {
-    "id": "suitcase-transfer-ru",
-    "language": "ru",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "tense, fast, like a chase, then a sudden stop",
-        "text": "А теперь — самое опасное место. Не лента. Не самолёт. Пересадка! У тебя сорок минут — и у него сорок минут. Ты бежишь. И он бежит: из самолёта на ленту, с ленты под лазер, и бегом к новому самолёту. Кто-то не успевает. Почти четыре беды с багажом из десяти случаются именно здесь."
-      },
-      {
-        "speaker": "second",
-        "text": "Фух… Мы успели! А чемодан?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor",
-        "text": "Вот это… мы сейчас и узнаем."
-      }
-    ]
-  },
-  {
     "id": "suitcase-lost-ru",
     "language": "ru",
     "styles": {
@@ -1028,10 +1049,6 @@
         "text": "Лента крутится. Нашего нет. Паника? Спокойно, считаем! На тысячу пассажиров — примерно пять неприятностей с багажом. И три из каждых четырёх — это просто опоздание: чемодан прилетит позже. А насовсем пропадает примерно один… на пять тысяч пассажиров. Но искать надо. Идём к стойке. Есть общая база, ею пользуются больше пятисот компаний по всему миру. Вопрос простой: какой у вас чемодан?"
       },
       {
-        "speaker": "second",
-        "text": "Чёрный! На колёсиках!"
-      },
-      {
         "speaker": "main",
         "emotion": "teasing, then helpful and warm",
         "text": "Поздравляю. Таких тут — половина зала. А наш — жёлтый, с двумя наклейками. И с уткой! Поэтому запомни две вещи. Сфотографируй чемодан до полёта. И положи внутрь записку с телефоном. Бирка снаружи оторвётся — а записка останется."
@@ -1039,11 +1056,44 @@
     ]
   },
   {
-    "id": "suitcase-store-ru",
+    "id": "suitcase-plane-final-ru",
     "language": "ru",
     "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, curious and a little conspiratorial",
+        "text": "Рейс готов. Тележка, свежий воздух — и самолёт! В большие самолёты багаж грузят контейнерами: сложили заранее, закрыли, задвинули. А в маленьких всё честно. Грузчик забирается внутрь и складывает чемоданы руками. Один к другому. Плотно. Ровно. Это тетрис! Только тяжёлый."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Чемоданы не машут. Это была бирка."
+      },
+      {
+        "speaker": "main",
+        "emotion": "hopeful whisper, then joyful",
+        "text": "Стоп. Тихо. Лента дёрнулась. Шторки… хлоп! Жёлтый! Две наклейки! Наш!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "amazed, slowly counting, then deadpan",
+        "text": "Подожди. Лазеры, томограф, гостиница, два самолёта… И всё это — чтобы твоя утка съездила в отпуск?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Хорошо. Но пусть берёт свой чемодан."
+      }
+    ]
+  },
+  {
+    "id": "suitcase-store-transfer-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
     },
     "scenes": [
       {
@@ -1052,46 +1102,19 @@
         "text": "А если хозяина так и не нашли? В Америке ищут до трёх месяцев. Потом платят за потерю. А чемодан уезжает… в магазин! Он стоит в штате Алабама и покупает потерянный багаж не глядя. На вес! Однажды внутри нашли платиновые часы. Оценили их в шестьдесят четыре тысячи долларов."
       },
       {
-        "speaker": "second",
-        "text": "А утки у них есть?"
-      },
-      {
         "speaker": "main",
         "emotion": "after a short pause, deadpan dry humor",
         "text": "Вот и проверим… когда потеряем тебя."
-      }
-    ]
-  },
-  {
-    "id": "suitcase-final-ru",
-    "language": "ru",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "hopeful whisper, then joyful",
-        "text": "Стоп. Тихо. Лента дёрнулась. Шторки… хлоп! Жёлтый! Две наклейки! Наш!"
-      },
-      {
-        "speaker": "second",
-        "text": "Открывай! Скорее! Ура, она цела!"
       },
       {
         "speaker": "main",
-        "emotion": "amazed, slowly counting, then deadpan",
-        "text": "Подожди. Лазеры, томограф, гостиница, два самолёта… И всё это — чтобы твоя утка съездила в отпуск?"
-      },
-      {
-        "speaker": "second",
-        "text": "Она устала. Ей нужен ещё один."
+        "emotion": "tense, fast, like a chase, then a sudden stop",
+        "text": "А теперь — самое опасное место. Не лента. Не самолёт. Пересадка! У тебя сорок минут — и у него сорок минут. Ты бежишь. И он бежит: из самолёта на ленту, с ленты под лазер, и бегом к новому самолёту. Кто-то не успевает. Почти четыре беды с багажом из десяти случаются именно здесь."
       },
       {
         "speaker": "main",
         "emotion": "after a short pause, deadpan dry humor",
-        "text": "Хорошо. Но пусть берёт свой чемодан."
+        "text": "Вот это… мы сейчас и узнаем."
       }
     ]
   },
@@ -1107,10 +1130,6 @@
         "speaker": "main",
         "emotion": "lively storyteller, curious and a little conspiratorial, speeds up with excitement",
         "text": "You put your suitcase on the belt. The flaps go — whap! And it’s gone. Where to? Behind that wall, it takes a ride of its own. At London Heathrow, Terminal Five alone has eleven miles of belts! First stop — a gate full of lasers. They hunt for the tag from every side: ten digits, that’s its ticket. Next — a CT scanner, just like in a hospital. It sees everything. Yep. The duck, too."
-      },
-      {
-        "speaker": "second",
-        "text": "Hey! That’s my duck!"
       },
       {
         "speaker": "main",
@@ -1133,10 +1152,6 @@
         "text": "One problem: the flight isn’t for another five hours. So where does the suitcase go? Not on the floor — there are thousands of them. So… up the lift, onto a shelf, lights out. It’s a hotel for suitcases! Robot cranes tuck each one into its own spot and remember who’s where. In Singapore, one terminal alone has room for twenty-four hundred."
       },
       {
-        "speaker": "second",
-        "text": "Did my duck get a room with a view?"
-      },
-      {
         "speaker": "main",
         "emotion": "after a short pause, deadpan dry humor, then warm and lively again",
         "text": "Sure. A view of another suitcase. But nobody sleeps through their flight: when it’s time, the crane comes with a wake-up call."
@@ -1157,61 +1172,9 @@
         "text": "Now for some trouble. The tag got crumpled. The lasers try, and try… and nothing. A suitcase with no name! That’s two or three in every hundred. So where do they go? To a human! He smooths out the tag and types the number in himself. A couple of minutes — and it’s back on the road. Lasers, robots, CT scanners everywhere… and the hero is a guy with a keyboard."
       },
       {
-        "speaker": "second",
-        "text": "What about old tags? I collect them!"
-      },
-      {
         "speaker": "main",
         "emotion": "friendly warning, clear and quick",
         "text": "Take them off! An old tag is an old ticket. The scanner might read that one — and your suitcase goes on last year’s vacation. Without you."
-      }
-    ]
-  },
-  {
-    "id": "suitcase-plane-en",
-    "language": "en-US",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "lively storyteller, curious and a little conspiratorial",
-        "text": "The flight’s ready. A cart, some fresh air — and the plane! On big jets, bags go in by the container: packed early, closed up, rolled in. Small planes do it the honest way. A loader climbs inside and stacks the suitcases by hand. Side by side. Tight. Level. It’s Tetris! Just heavier."
-      },
-      {
-        "speaker": "second",
-        "text": "There it is! Ours! It’s waving at me!"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor",
-        "text": "Suitcases don’t wave. That was the tag."
-      }
-    ]
-  },
-  {
-    "id": "suitcase-transfer-en",
-    "language": "en-US",
-    "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "tense, fast, like a chase, then a sudden stop",
-        "text": "And now — the most dangerous place of all. Not the belt. Not the plane. The layover! You’ve got forty minutes — and so does your suitcase. You run. It runs, too: off the plane, onto the belt, under the laser, and off to the next plane. Some don’t make it. Nearly four in ten baggage mishaps happen right here."
-      },
-      {
-        "speaker": "second",
-        "text": "Phew… We made it! Did the suitcase?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "after a short pause, deadpan dry humor",
-        "text": "Well… we’re about to find out."
       }
     ]
   },
@@ -1229,10 +1192,6 @@
         "text": "The carousel turns. No sign of ours. Panic? Easy — let’s do the math! For every thousand passengers, there are about five baggage mishaps. Three out of four are just delays: the suitcase shows up later. The ones gone for good? About one… in five thousand passengers. Still, we have to look. So, to the desk. There’s a shared database used by more than five hundred companies around the world. And one simple question: what does your suitcase look like?"
       },
       {
-        "speaker": "second",
-        "text": "It’s black! It has wheels!"
-      },
-      {
         "speaker": "main",
         "emotion": "teasing, then helpful and warm",
         "text": "Congratulations. So does half this room. Ours is yellow, with two stickers. And a duck! So remember two things. Take a photo of your suitcase before you fly. And put a note with your phone number inside. The tag outside can tear off — the note stays."
@@ -1240,21 +1199,26 @@
     ]
   },
   {
-    "id": "suitcase-store-en",
+    "id": "suitcase-plane-store-en",
     "language": "en-US",
     "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
     },
     "scenes": [
       {
         "speaker": "main",
-        "emotion": "lively storyteller, curious and a little conspiratorial, building up to a surprise",
-        "text": "And what if they never find the owner? In the U.S., they search for up to three months. Then they pay you for the loss. And the suitcase goes… to a store! It’s in Alabama, and it buys lost luggage without looking inside. By the pound! One time, they found a platinum watch. It was appraised at sixty-four thousand dollars."
+        "emotion": "lively storyteller, curious and a little conspiratorial",
+        "text": "The flight’s ready. A cart, some fresh air — and the plane! On big jets, bags go in by the container: packed early, closed up, rolled in. Small planes do it the honest way. A loader climbs inside and stacks the suitcases by hand. Side by side. Tight. Level. It’s Tetris! Just heavier."
       },
       {
-        "speaker": "second",
-        "text": "Do they have ducks?"
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Suitcases don’t wave. That was the tag."
+      },
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, curious and a little conspiratorial, building up to a surprise",
+        "text": "And what if they never find the owner? In the U.S., they search for up to three months. Then they pay you for the loss. And the suitcase goes… to a store! It’s in Alabama, and it buys lost luggage without looking inside. By the pound! One time, they found a platinum watch. It was appraised at sixty-four thousand dollars."
       },
       {
         "speaker": "main",
@@ -1264,30 +1228,31 @@
     ]
   },
   {
-    "id": "suitcase-final-en",
+    "id": "suitcase-transfer-final-en",
     "language": "en-US",
     "styles": {
-      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
-      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
     },
     "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "tense, fast, like a chase, then a sudden stop",
+        "text": "And now — the most dangerous place of all. Not the belt. Not the plane. The layover! You’ve got forty minutes — and so does your suitcase. You run. It runs, too: off the plane, onto the belt, under the laser, and off to the next plane. Some don’t make it. Nearly four in ten baggage mishaps happen right here."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Well… we’re about to find out."
+      },
       {
         "speaker": "main",
         "emotion": "hopeful whisper, then joyful",
         "text": "Wait. Shh. The belt just jerked. The flaps… whap! Yellow! Two stickers! It’s ours!"
       },
       {
-        "speaker": "second",
-        "text": "Open it! Hurry! Yay, she’s okay!"
-      },
-      {
         "speaker": "main",
         "emotion": "amazed, slowly counting, then deadpan",
         "text": "Hold on. Lasers, a CT scanner, a hotel, two planes… All of that — so your duck could go on vacation?"
-      },
-      {
-        "speaker": "second",
-        "text": "She’s tired. She needs another one."
       },
       {
         "speaker": "main",

@@ -9,6 +9,7 @@ import { RACK, cellX, cellY, cellZ, LENGTH, TOP, makeCellLight, withCells, makeG
 import { buildRack, buildLift, fillCells } from './rack.js';
 import { makeCrane, STROKE } from './crane.js';
 import { BagSwarm } from './bags.js';
+import { makeRobots, arrive, ROBOTS } from './robots.js';
 
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 /** Ход машины: разгон, ровная скорость, торможение (доли k 0..1), без рывков на стыках. */
@@ -23,9 +24,11 @@ export const ROOM = {
   near: 6.5,                          // до этого расстояния сумки рисуются подробно
   fov: { lift: 54, crane: 46, cell: 40, wide: 44, wake: 30 },
   wide: { pos: [47, 2.8, 41.5], look: [30.5, 9.9, 0], pos2: [35, 5.6, 37.5], look2: [28, 9.6, 0] },          // общий план: стеллаж целиком, сверху место под число
+  big: { pos: [50, 3.2, 30], look: [35.0, 8.15, 0], pos2: [45, 3.5, 29.3], look2: [33.0, 8.15, 0], fov: 50, run: 1.6 },      // то же крупнее — под бегущее число (когда есть якорь robots); run — сколько бежит счёт, с
 };
 
 export function buildRackWorld({ TL, env, aspect }) {
+  if (TL.robots !== undefined) TL = { ...TL, wide: Math.min(TL.wide, TL.robots) };      // отъезд обязан закончиться к плану с роботами, даже если robots раньше wide
   const P = ROOM, scene = new THREE.Scene(); scene.environment = env; scene.environmentIntensity = 0.3;
   const FOG = new THREE.Color(0x0a1424); scene.background = gradientTexture([[0, '#050a15'], [0.3, '#0a1426'], [0.62, '#13223c'], [0.8, '#0c1729'], [1, '#0a1424']]); scene.fog = new THREE.Fog(FOG, 6, 60);
   const camera = new THREE.PerspectiveCamera(50, aspect, 0.06, 260);
@@ -53,11 +56,13 @@ export function buildRackWorld({ TL, env, aspect }) {
 
   // ---------- сумки в ячейках, краны ----------
   const HC = P.hero, heroCell = V(cellX(HC.c), cellY(HC.l), cellZ(0));
-  const cells = fillCells({ seed: 77, empty: [[0, HC.c, HC.l]] });
+  const cells = fillCells({ seed: 77, empty: [[0, HC.c, HC.l], ...(TL.robots === undefined ? [] : ROBOTS.cells.map((q) => [0, q.c, q.l]))] });
   const at = (c, l) => cells[0][l * RACK.cols + c];
   const crane = makeCrane(U), workers = [makeCrane(U, { shadows: false }), makeCrane(U, { shadows: false })];
   scene.add(crane.group, ...workers.map((w) => w.group));
   const swarm = new BagSwarm(withCells(new THREE.MeshStandardMaterial({ color: 0xffffff, vertexColors: true, roughness: 0.5 }), U), { maxHi: 420, maxLo: 1500 }); scene.add(swarm.group);
+
+  const RB = TL.robots === undefined ? null : makeRobots({ TL, cells, STROKE }); if (RB) scene.add(RB.group);
 
   // расписание «чужих» кранов: взял в ячейке A → поставил в ячейку B (детерминированно, на всю сцену с запасом)
   const jobs = workers.map((_, wi) => {
@@ -99,6 +104,10 @@ export function buildRackWorld({ TL, env, aspect }) {
     back: TL.slot + Math.min(0.75, (TL.dark - TL.slot) * 0.62),
     take1: TL.take + Math.min(0.8, (TL.end - TL.take) * 0.3), arrive: seg('wake', 'take', 0.5),
   };
+  // мало времени (голос быстрее): план начинается уже на ходу, рядом с ячейкой, — кран тормозит плавно, а не летит от лифта
+  const tight = TL.slot - TL.crane < 3.4;
+  if (tight) Object.assign(S, { pick0: TL.crane - 0.5, pick1: TL.crane - 0.001, go1: seg('crane', 'slot', 0.6), back: TL.slot + Math.min(0.65, (TL.reveal - TL.slot) * 0.5) });
+  const near0 = tight ? Math.min(3.4, 2.0 * (S.go1 - TL.crane)) : 0;
   S.away0 = S.back + 0.05; S.awayDur = 2.6;
   const liftY = (t) => lerp(LY0, cellY(P.liftLevel), ease.inOut2(ramp(S.rise0, S.rise1, t)));
   const liftPos = V(LX, cellY(P.liftLevel), LZ);
@@ -111,6 +120,7 @@ export function buildRackWorld({ TL, env, aspect }) {
       const k = ease.out2(ramp(TL.lift - 0.5, S.onLift, t)); hp.set(lerp(LX - 1.75, LX, k), liftY(t), LZ);
       const q = ramp(TL.lift, TL.crane + (TL.crane - TL.lift) * 0.2, t); C.x = lerp(15, 2.5, ease.inOut2(q)); C.y = lerp(cellY(19), liftPos.y, ease.inOut2(q));
     } else if (t < S.pick1) { Object.assign(C, fork(ramp(S.pick0, S.pick1, t), true)); hp.set(LX, liftPos.y + Math.max(0, C.h), C.h > 0 ? C.e * STROKE : LZ); }
+    else if (tight && t < S.go1) { const u = ramp(TL.crane, S.go1, t); C.x = heroCell.x - near0 * (1 - arrive(u, 0.3)); C.y = heroCell.y - 0.3 * (1 - ease.inOutSine(u)); C.h = 0.035; hp.set(C.x, C.y + C.h, 0); }
     else if (t < S.go1) { const k = drive(ramp(S.pick1, S.go1, t)); C.x = lerp(LX, heroCell.x, k); C.y = lerp(liftPos.y, heroCell.y, ease.inOut2(clamp(k * 1.25))); C.h = 0.035; hp.set(C.x, C.y + C.h, 0); }
     else if (t < S.back) {
       const out = smooth(S.go1, lerp(S.go1, TL.slot, 0.84), t), down = smooth(lerp(S.go1, TL.slot, 0.84), TL.slot, t), back = smooth(TL.slot + 0.04, S.back, t);
@@ -147,9 +157,14 @@ export function buildRackWorld({ TL, env, aspect }) {
       lb.copy(cellLook); lb.x += C.x - heroCell.x; lb.y += C.y - heroCell.y; lb.z = lerp(-0.2, lb.z, smooth(S.go1 - 0.3, TL.slot, t));
       pos.lerpVectors(a, b, swing); look.lerpVectors(la, lb, swing); fov = lerp(P.fov.crane, P.fov.cell + 4, swing);
       const d = smooth(TL.slot, TL.reveal, t); pos.x -= 0.3 * d; pos.z -= 0.1 * d;
+    } else if (RB && RB.active(t)) {                       // два крана навстречу
+      fov = RB.camera(t, pos, look); near = false;
+    } else if (RB && t >= RB.T1 && t < TL.wake) {          // общий план крупнее, под число: камера всё время плывёт вдоль стеллажа
+      const q = P.big, k = (t - RB.T1) / (TL.wake - RB.T1), s = 1 - (1 - k) * (1 - k); near = false; fov = q.fov;
+      pos.set(...q.pos).lerp(b.set(...q.pos2), s); look.set(...q.look).lerp(lb.set(...q.look2), s);
     } else if (t < TL.wake) {                             // (в→г) отъезд от ночника до стеллажа целиком и медленный пролёт
       a.copy(cellCam); a.x -= 0.3; a.z -= 0.1; near = false;
-      const k = ease.inOutSine(ramp(TL.reveal, TL.wide + 0.15, t)), d0 = 2.3, d1 = wideP.distanceTo(wideL), zoom = (Math.pow(d1 / d0, k) - 1) / (d1 / d0 - 1);   // равномерное «отдаление» на глаз
+      const k = ease.inOutSine(ramp(TL.reveal, RB ? RB.T0 + 0.3 : TL.wide + 0.15, t)), d0 = 2.3, d1 = wideP.distanceTo(wideL), zoom = (Math.pow(d1 / d0, k) - 1) / (d1 / d0 - 1);   // равномерное «отдаление» на глаз
       const drift = (t - TL.wide) / Math.max(1, TL.wake - TL.wide);
       const dr = clamp(smooth(-0.35, 1.25, drift)); b.lerpVectors(wideP, wideP2, dr); lb.lerpVectors(wideL, wideL2, dr);      // пролёт начинается ещё на отъезде и не останавливается
       pos.lerpVectors(a, b, zoom); look.lerpVectors(cellLook, lb, Math.pow(zoom, 0.92)); fov = lerp(P.fov.cell + 4, P.fov.wide, smooth(0.2, 1, k));
@@ -164,22 +179,34 @@ export function buildRackWorld({ TL, env, aspect }) {
     return near;
   }
 
+  const countP = (t) => ease.inOutSine(ramp(TL.count, TL.count + P.big.run, t));
+
   // ---------- свет ячеек ----------
   const base = cells.map((_, side) => { const r = mulberry32(40 + side); return cells[side].map((u) => ({ i: P.warmI * r.range(0.55, 1.15) * (u ? 1 : 0.35), t: r.range(-0.06, 0.06) })); });
   const cc = new THREE.Color();
   function lights(t, W) {
-    boost.value = 1 + 2.2 * (t < TL.wake ? smooth(TL.reveal, TL.wide, t) : 0);
+    const rob = RB && RB.active(t), tj = rob ? RB.T0 : t, big = RB && t >= RB.T1 && t < TL.wake;      // пока идёт план с роботами, остальной склад замер
+    boost.value = rob ? 1.9 : 1 + 2.2 * (t < TL.wake ? smooth(TL.reveal, TL.wide, t) : 0);
     for (let side = 0; side < 2; side++) for (let i = 0; i < base[side].length; i++) {
       const bs = base[side][i]; let occ = cells[side][i] ? 1 : 0, r = P.warm[0] * bs.i, g = (P.warm[1] + bs.t) * bs.i, bl = (P.warm[2] + bs.t) * bs.i;
       light.set(side, i % RACK.cols, Math.floor(i / RACK.cols), r, g, bl, occ);
     }
     const put = (c, l, day, warm, occ) => { light.set(0, c, l, P.day[0] * P.dayI * day + P.warm[0] * warm, P.day[1] * P.dayI * day + P.warm[1] * warm, P.day[2] * P.dayI * day + P.warm[2] * warm, occ); };
     for (const w of W) {
-      const j = w.j; for (const [cell, t0, t1, fill] of [[j.from, j.tA - 0.5, j.tA2, false], [j.to, j.tB - 0.5, j.tB2, true]]) {
+      const j = w.j; if (!w.custom) for (const [cell, t0, t1, fill] of [[j.from, j.tA - 0.5, j.tA2, false], [j.to, j.tB - 0.5, j.tB2, true]]) {
         const on = bell(t0, t1 + 0.5, 0.45, t); put(cell.c, cell.l, on * 0.8, (1 - on) * P.warmI * (fill ? (t > j.tB ? 0.9 : 0.3) : (t < j.tA2 ? 0.9 : 0.3)), fill ? +(t > j.tB) : +(t < j.tA2));
       }
-      for (const q of jobs[w.wi]) { if (q.tB2 < t) { if (q !== j) put(q.to.c, q.to.l, 0, P.warmI * 0.9, 1); } if (q.tA2 < t && q !== j) put(q.from.c, q.from.l, 0, P.warmI * 0.3, 0); }
+      for (const q of jobs[w.wi]) { if (q.tB2 < tj) { if (q !== j) put(q.to.c, q.to.l, 0, P.warmI * 0.9, 1); } if (q.tA2 < tj && q !== j) put(q.from.c, q.from.l, 0, P.warmI * 0.3, 0); }
     }
+    if (RB) RB.cells.forEach((q, i) => {                   // ячейки красного и синего: свет, пока ставят, вспышка «запомнил», ночник
+      const on = rob ? smooth(-0.1, ROBOTS.put[i][0], (t - RB.T0) / (RB.T1 - RB.T0)) : 0, f = rob ? RB.flash(i, t) : 0, full = RB.placed(i, t), day = full ? clamp((f - 0.3) / 0.7) : on;
+      put(q.c, q.l, day * 0.6, full ? 0.95 * (1 - 0.5 * day) : 0.3 * (1 - on), +full);
+      const d = light.data, n = (q.l * RACK.cols + q.c) * 4; for (let c = 0; c < 3; c++) d[n + c] += ROBOTS.mint[c] * 0.5 * clamp((f - 0.3) / 0.7);
+    });
+    if (big) {                                            // волна под бегущее число: до неё стеллаж притушен, за ней горит ярко
+      const p = countP(t), head = lerp(-4, RACK.cols + (RACK.levels - 1) * 0.35 + 5, p), lead = smooth(TL.count - 0.05, TL.count + 0.1, t);
+      for (let i = 0; i < base[0].length; i++) { const u = head - (i % RACK.cols) - Math.floor(i / RACK.cols) * 0.35, k = lerp(1.0, 1.85, smooth(-1.2, 1.2, u)) + lead * (u < 0 ? 2.2 * Math.exp(-u * u * 0.35) : 2.2 * Math.exp(-u * 0.3)); for (let q = 0; q < 3; q++) light.data[i * 4 + q] *= k; }
+    } else
     // волна света слева направо — «пересчитали все места» (под число в кадре)
     if (t > TL.count - 0.3 && t < TL.wake) for (let i = 0; i < base[0].length; i++) {
       const c = (i % RACK.cols) + Math.floor(i / RACK.cols) * 0.35, head = lerp(-6, RACK.cols + 20, ramp(0, Math.min(2.2, (TL.wake - TL.count) * 0.75), t - TL.count)), u = head - c;
@@ -198,13 +225,13 @@ export function buildRackWorld({ TL, env, aspect }) {
   }
 
   // ---------- сумки на лентах внизу и на кранах ----------
-  const rngB = mulberry32(5), laneBags = []; const q0 = new THREE.Quaternion(), s1 = V(1, 1, 1), Yv = V(0, 1, 0);
+  const mintC = new THREE.Color(...ROBOTS.mint), rngB = mulberry32(5), laneBags = []; const q0 = new THREE.Quaternion(), s1 = V(1, 1, 1), Yv = V(0, 1, 0);
   { const { bagLook } = fillCells; void bagLook; for (const z of [LZ, -4.2, -6.4, -8.6]) for (let k = 0; k < 16; k++) { const u = cells[1][(k * 7 + Math.round(-z * 10)) % cells[1].length] ?? cells[1].find(Boolean); laneBags.push({ z, k, look: u.look, yaw: rngB.range(-0.1, 0.1) + (rngB() < 0.5 ? Math.PI : 0) }); } }
 
   const fr = new THREE.Frustum(), pv = new THREE.Matrix4(), sph = new THREE.Sphere(V(0, 0, 0), 0.6), p = V(0, 0, 0);
   function update(t) {
     // общий план: светлее окружение, туман дальше, отсвет на полу
-    const w = t < TL.wake ? smooth(TL.reveal, TL.wide, t) : 0;
+    const rob = !!RB && RB.active(t), w = rob ? 0.3 : t < TL.wake ? smooth(TL.reveal, TL.wide, t) : 0; RB?.update(t);
     scene.fog.near = lerp(5, 52, w); scene.fog.far = lerp(44, 120, w);
     const C = heroState(t); crane.pose({ ...C, light: 1 });
     hero.position.copy(hp); hero.position.y += 0.012;      // рёбра на нижней крышке чуть выступают — приподнимаем, чтобы не врезались в рейки
@@ -219,16 +246,17 @@ export function buildRackWorld({ TL, env, aspect }) {
     for (const r of lift.rollers) r.rotation.z = -hp.x / 0.026 * (t < TL.crane ? 1 : 0);
 
     const near = placeCamera(t, C);
-    const W = workers.map((w, wi) => { const s = workerState(wi, t); w.pose({ ...s, light: 1 }); return { ...s, wi, w }; });
+    const W = workers.map((w, wi) => { const s = rob ? RB.craneState(wi, t) : workerState(wi, t); if (RB) w.led.material.color.setHex(0x6fe3ff).lerp(mintC, rob ? clamp(RB.flash(wi, t) * 1.5) : 0); w.pose({ ...s, light: 1 }); return { ...s, wi, w }; });
     const Lt = lights(t, W);
 
     // фары кранов
-    crane.lightPos(p); const close = t < TL.reveal || t >= TL.wake;
+    crane.lightPos(p); const close = t < TL.reveal || t >= TL.wake || rob;
     U.uCrane.value[0].set(p.x, p.y, p.z, close ? 0.32 : 1.6); W.forEach((w, i) => { w.w.lightPos(p); U.uCrane.value[i + 1].set(p.x, p.y, p.z, close ? 0.8 : 1.9); });
     U.uCrane.value[3].set(LX + 0.1, hp.y + 1.5, -0.2, t < TL.crane ? 0.9 : t < S.pick1 ? 0.5 : 0);
     // ключевой свет с тенью: от фары крана на чемодан
     key.visible = close;
     if (t < TL.crane) { key.position.set(hp.x - 0.6, hp.y + 2.6, hp.z + 1.5); key.target.position.set(hp.x + 0.1, hp.y, hp.z); key.intensity = 16; }
+    else if (rob) { RB.focus(t, key.target.position); key.position.set(key.target.position.x + 0.9, key.target.position.y + 1.5, 0.95); key.target.position.y += 0.1; key.intensity = 5; }
     else { const kk = t < TL.wake ? smooth(S.go1, TL.slot, t) : 1 - smooth(TL.take, S.take1, t); key.position.set(hp.x + 0.5, hp.y + 1.35, lerp(0.75, 0.1, kk)); key.target.position.set(hp.x, hp.y + 0.1, hp.z); const dk = t < TL.wake ? smooth(TL.dark, TL.dark + 0.5, t) : 1 - smooth(TL.wake, S.arrive, t); key.intensity = 3.6 * (1 - 0.92 * dk); }
 
     // сумки: подробные рядом, простые вдали, невидимые не рисуем
@@ -238,19 +266,20 @@ export function buildRackWorld({ TL, env, aspect }) {
     const put = (m, lk) => { sph.center.setFromMatrixPosition(m); if (!fr.intersectsSphere(sph)) return; const d = sph.center.distanceTo(camera.position); if (d < far) swarm.add(m, lk, d < P.near); };
     for (let side = 0; side < (near ? 2 : 1); side++) for (const u of cells[side]) {
       if (!u) continue;
-      if (u.job && t >= u.job.tA) {
-        const j = u.job, s = t < j.tB2 ? W[j.w] : null;
-        if (s && s.hold) p.set(s.x, s.y + s.h, s.e * STROKE); else if (t < j.tB) p.set(cellX(j.from.c), cellY(j.from.l), cellZ(0)); else p.set(cellX(j.to.c), cellY(j.to.l), cellZ(0));
+      if (u.job && (rob ? RB.T0 : t) >= u.job.tA) {
+        const j = u.job, s = !rob && t < j.tB2 ? W[j.w] : null;
+        if (s && s.hold) p.set(s.x, s.y + s.h, s.e * STROKE); else if ((rob ? RB.T0 : t) < j.tB) p.set(cellX(j.from.c), cellY(j.from.l), cellZ(0)); else p.set(cellX(j.to.c), cellY(j.to.l), cellZ(0));
         put(m4.compose(p, q0.setFromAxisAngle(Yv, u.look.yaw), s1.setScalar(u.look.scale)), u.look);
       } else put(u.matrix, u.look);
     }
+    if (RB) for (let i = 0; i < 2; i++) { if (t < RB.T0) break; const s = rob ? W[i] : null, q = RB.at[i], lk = RB.looks[i]; if (s?.hold) p.set(s.x, s.y + s.h, s.e * STROKE); else p.copy(q); put(m4.compose(p, q0.setFromAxisAngle(Yv, lk.yaw), s1.setScalar(lk.scale)), lk); }
     for (const g of laneBags) { const s = (g.k * 2.05 + 0.9 * t) % 32.8, x = -34 + s; if (x > (g.z === LZ ? LX - 3.0 : -3.6)) continue; put(m4.compose(p.set(x, LY0, g.z), q0.setFromAxisAngle(Yv, g.yaw), s1.setScalar(1)), g.look); }
     swarm.end(); lanes.scroll(0.9 * t);
 
     hemi.intensity = lerp(0.85, 1.0, w); scene.environmentIntensity = lerp(0.3, 0.4, w); floor.material.uniforms.uGloss.value = lerp(0.35, 0.8, w); floor.material.uniforms.uCam.value.copy(camera.position);
-    heroGlow.position.set(heroCell.x, heroCell.y + 0.3, -RACK.face + 0.25); heroGlow.material.opacity = 0.55 * w; heroGlow.scale.setScalar(2.2);
+    heroGlow.position.set(heroCell.x, heroCell.y + 0.3, -RACK.face + 0.25); heroGlow.material.opacity = rob ? 0 : 0.55 * w; heroGlow.scale.setScalar(2.2);
     void Lt;
-    return { vignette: lerp(0.5, 0.42, w) };
+    return { vignette: lerp(0.5, 0.42, w), count: RB && t >= RB.T1 && t < TL.wake ? { p: countP(t), tau: t - TL.count, done: t - TL.count - P.big.run } : null };
   }
-  return { scene, camera, update, swarm, debug: { hero, crane, workers, workerState, heroState, S, heroCell, STROKE, lift }, info: { jobs: jobs.map((j) => j.length) } };
+  return { scene, camera, update, swarm, debug: { hero, crane, workers, workerState, heroState, S, heroCell, STROKE, lift, RB, tight, cells }, info: { jobs: jobs.map((j) => j.length) } };
 }
