@@ -1,0 +1,345 @@
+{
+ "file": "grapes-en-q.mp4",
+ "narrator": "audio/voice/grapes-en-main-q.wav",
+ "narrator_sha1": "3b98ae9f5abba3e2d9e28b66fcf07c85903f1cf1",
+ "puck": "audio/voice/grapes-en-second.wav",
+ "cuts": [
+  [
+   3.68,
+   3.94
+  ],
+  [
+   5.51,
+   6.1
+  ],
+  [
+   6.94,
+   7.03
+  ],
+  [
+   9.98,
+   10.05
+  ],
+  [
+   14.515,
+   14.855
+  ],
+  [
+   16.365,
+   17.095
+  ]
+ ],
+ "a_end": 18.7,
+ "split": 20.8,
+ "speech_end": 21.86,
+ "puck_from": 0.01,
+ "puck_len": 1.08,
+ "puck_gap": 0.22,
+ "b_gap": 0.45,
+ "tail": 0.85,
+ "segments": [
+  {
+   "clip": "overlays/plate-intro.mp4",
+   "frame": 30,
+   "until": {
+    "src": 2.29
+   },
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "clip": "overlays/plate-intro.mp4",
+   "frames": [
+    30,
+    null
+   ],
+   "until": {
+    "src": 7.1,
+    "d": -0.08
+   }
+  },
+  {
+   "img": "frames/02-notice.png",
+   "until": {
+    "src": 9.27
+   },
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.36
+   ]
+  },
+  {
+   "clip": "overlays/clock.mp4",
+   "frames": [
+    6,
+    null
+   ],
+   "until": {
+    "src": 14.99,
+    "d": -0.08
+   }
+  },
+  {
+   "clip": "overlays/plate-months.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "at": "puck",
+    "d": -0.08
+   }
+  },
+  {
+   "clip": "overlays/plate-ask.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "at": "b",
+    "d": -0.08
+   }
+  },
+  {
+   "img": "frames/04-guilty.png",
+   "until": "end",
+   "zoom": [
+    1.12,
+    1.22
+   ],
+   "focus": [
+    0.5,
+    0.36
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/pop.wav",
+   "at": {
+    "src": 3.57
+   },
+   "gain": -16
+  },
+  {
+   "file": "audio/sfx/bell.wav",
+   "at": {
+    "src": 9.26
+   },
+   "gain": -18,
+   "len": 0.72
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Why does Spain\\Ncount *grapes?*",
+  "until": {
+   "src": 2.22
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.0
+  },
+  "to": {
+   "src": 2.01
+  },
+  "text": "Why does Spain count grapes?"
+ },
+ "captions": [
+  [
+   {
+    "src": 2.29,
+    "d": -0.05
+   },
+   "I had *twelve* grapes"
+  ],
+  [
+   {
+    "src": 4.29,
+    "d": -0.05
+   },
+   "I ate *one*"
+  ],
+  [
+   {
+    "src": 4.85,
+    "d": 0.03
+   },
+   "before *midnight*",
+   {
+    "end": {
+     "src": 5.43,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 7.1,
+    "d": -0.05
+   },
+   "Then I *found out*"
+  ],
+  [
+   {
+    "src": 7.97,
+    "d": 0.03
+   },
+   "*why* I needed"
+  ],
+  [
+   {
+    "src": 8.61,
+    "d": 0.03
+   },
+   "all *twelve!*",
+   {
+    "end": {
+     "src": 9.27,
+     "d": -0.02
+    }
+   }
+  ],
+  [
+   {
+    "src": 10.1,
+    "d": -0.05
+   },
+   "In *Spain*"
+  ],
+  [
+   {
+    "src": 10.85,
+    "d": 0.03
+   },
+   "people eat one *grape*"
+  ],
+  [
+   {
+    "src": 12.21,
+    "d": 0.03
+   },
+   "with each *stroke*"
+  ],
+  [
+   {
+    "src": 12.93,
+    "d": 0.03
+   },
+   "of *midnight*"
+  ],
+  [
+   {
+    "src": 13.49,
+    "d": 0.03
+   },
+   "on *New Year’s* Eve",
+   {
+    "end": {
+     "src": 14.33,
+     "d": 0.15
+    }
+   }
+  ],
+  [
+   {
+    "src": 14.99,
+    "d": -0.05
+   },
+   "one for every *month*"
+  ],
+  [
+   {
+    "src": 15.97,
+    "d": 0.03
+   },
+   "of the *year*",
+   {
+    "end": {
+     "src": 16.25,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 17.29,
+    "d": -0.05
+   },
+   "It’s *supposed*"
+  ],
+  [
+   {
+    "src": 17.81,
+    "d": 0.03
+   },
+   "to bring good *luck*",
+   {
+    "end": {
+     "src": 18.7,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "Where’s number *twelve?*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": {
+     "at": "puck_end",
+     "d": 0.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 20.86,
+    "d": -0.05
+   },
+   "I think I ate *December*",
+   {
+    "end": {
+     "src": 21.86,
+     "d": 0.45
+    }
+   }
+  ]
+ ],
+ "_notes": [
+  "lead_in.py: вопрос 2.01 с + пауза 0.28 с, выброшено с начала дубля 0.0 с, времена сдвинуты на 2.29 с; на вопросе — первый кадр клипа с лёгким отъездом; если этот кадр тёмный или пустой, поставь другой",
+  "видеоряд: клипы overlays/*.mp4 рисует build/draw.py (12 ягод из одной, хлопок, циферблат, номера 1–12); наезд вшит в клипы",
+  "сегмент 1: кадр 30 клипа plate-intro.mp4 = начало ролика, двенадцатая ягода исчезает на кадре 60 клипа (1,25 с ролика) — в паузе перед «I ate one»",
+  "рез [1.39, 1.85] из черновика укорочен до [1.39, 1.65]: в этой паузе (0,46 с) хлопок, и заголовок виден на 0,2 с дольше",
+  "сегмент 3: клип clock.mp4 взят с кадра 6, чтобы двенадцатая метка успела загореться до смены кадра (сцена на 0,35 с короче русской)",
+  "звуки pop.wav и bell.wav — синтез (draw.py), стоят в паузах; на слух не проверялись",
+  "рассказчик: вдохи в паузах 3.86–4.62 с и 7.08–7.64 с оставлены — тишины внутри больше нет, резать нечего (послушать, не громко ли)",
+  "подпись «Where’s number *twelve?*» длинная: кегль 77 вместо 104 (в две строки она легла бы на ягоды)",
+  "последняя подпись — вся реплика целиком (5 слов, кегль 88): она звучит одну секунду без паузы"
+ ]
+}

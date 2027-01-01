@@ -1,0 +1,529 @@
+{
+ "file": "nose-en-q.mp4",
+ "narrator": "audio/voice/nose-en-main-q.wav",
+ "narrator_sha1": "4e834deac83f211b39a436e699b40fa4711d63a3",
+ "puck": "audio/voice/nose-en-second.wav",
+ "cuts": [
+  [
+   2.16,
+   2.28
+  ],
+  [
+   3.585,
+   4.035
+  ],
+  [
+   7.75,
+   7.86
+  ],
+  [
+   11.84,
+   11.96
+  ],
+  [
+   19.76,
+   20.04
+  ],
+  [
+   21.4,
+   21.78
+  ]
+ ],
+ "a_end": 17.89,
+ "split": 19.06,
+ "speech_end": 23.03,
+ "puck_from": 0.0,
+ "puck_len": 0.78,
+ "puck_gap": 0.22,
+ "b_gap": 0.45,
+ "tail": 0.85,
+ "segments": [
+  {
+   "clip": "overlays/01-hook-snow.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "cap": 1
+   },
+   "zoom": [
+    1.0,
+    1.28
+   ],
+   "focus": [
+    0.527,
+    0.455
+   ]
+  },
+  {
+   "clip": "overlays/01-hook-snow.mp4",
+   "frames": [
+    72,
+    null
+   ],
+   "until": {
+    "cap": 4
+   },
+   "zoom": [
+    1.6,
+    1.7
+   ],
+   "focus": [
+    0.527,
+    0.43
+   ]
+  },
+  {
+   "img": "frames/02-inhale.png",
+   "until": {
+    "cap": 6
+   },
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.58,
+    0.47
+   ]
+  },
+  {
+   "img": "frames/02-inhale.png",
+   "until": {
+    "cap": 9
+   },
+   "zoom": [
+    1.38,
+    1.38
+   ],
+   "focus": [
+    [
+     0.638,
+     0.45
+    ],
+    [
+     0.4,
+     0.45
+    ]
+   ]
+  },
+  {
+   "img": "frames/03-macro.png",
+   "until": {
+    "cap": 11
+   },
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "focus": [
+    [
+     0.455,
+     0.576
+    ],
+    [
+     0.4,
+     0.523
+    ]
+   ]
+  },
+  {
+   "img": "frames/04-exhale.png",
+   "until": {
+    "cap": 14
+   },
+   "zoom": [
+    1.38,
+    1.38
+   ],
+   "focus": [
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.6,
+     0.45
+    ]
+   ]
+  },
+  {
+   "img": "frames/04-exhale.png",
+   "until": {
+    "cap": 16
+   },
+   "zoom": [
+    1.95,
+    2.1
+   ],
+   "focus": [
+    [
+     0.74,
+     0.55
+    ],
+    [
+     0.75,
+     0.57
+    ]
+   ]
+  },
+  {
+   "img": "frames/05-window.png",
+   "until": {
+    "at": "puck",
+    "d": -0.05
+   },
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "focus": [
+    [
+     0.55,
+     0.45
+    ],
+    [
+     0.615,
+     0.45
+    ]
+   ]
+  },
+  {
+   "clip": "overlays/06-joke-snow.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "cap": 19
+   },
+   "zoom": [
+    1.08,
+    1.16
+   ],
+   "focus": [
+    [
+     0.5,
+     0.47
+    ],
+    [
+     0.45,
+     0.54
+    ]
+   ]
+  },
+  {
+   "clip": "overlays/06-joke-snow.mp4",
+   "frames": [
+    54,
+    null
+   ],
+   "until": {
+    "cap": 21
+   },
+   "zoom": [
+    1.55,
+    1.65
+   ],
+   "focus": [
+    0.525,
+    0.39
+   ]
+  },
+  {
+   "clip": "overlays/06-joke-snow.mp4",
+   "frames": [
+    114,
+    "end"
+   ],
+   "zoom": [
+    1.95,
+    2.12
+   ],
+   "focus": [
+    0.53,
+    0.385
+   ]
+  }
+ ],
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "overlays/drip.wav",
+   "at": {
+    "src": 1.97,
+    "d": 0.15
+   },
+   "gain": -16
+  },
+  {
+   "file": "overlays/drip.wav",
+   "at": {
+    "at": "speech_end",
+    "d": 0.3
+   },
+   "gain": -16
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Why does your *nose*\\Nrun in the cold?",
+  "until": {
+   "src": 2.02
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.0
+  },
+  "to": {
+   "src": 1.81
+  },
+  "text": "Why does your nose run in the cold?"
+ },
+ "captions": [
+  [
+   {
+    "src": 2.33,
+    "d": -0.05
+   },
+   "I *thought* I was"
+  ],
+  [
+   {
+    "src": 2.81,
+    "d": 0.0
+   },
+   "getting *sick*",
+   {
+    "end": {
+     "src": 3.45,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 4.14,
+    "d": -0.05
+   },
+   "Turns *out*",
+   {
+    "end": {
+     "src": 4.91,
+     "d": 0.07
+    }
+   }
+  ],
+  [
+   {
+    "src": 5.03,
+    "d": -0.05
+   },
+   "my *nose* is working"
+  ],
+  [
+   {
+    "src": 6.52,
+    "d": 0.03
+   },
+   "as a *heater!*",
+   {
+    "end": {
+     "src": 7.42,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 7.9,
+    "d": -0.05
+   },
+   "It *warms*"
+  ],
+  [
+   {
+    "src": 8.52,
+    "d": 0.03
+   },
+   "and *moistens*"
+  ],
+  [
+   {
+    "src": 9.08,
+    "d": 0.03
+   },
+   "the *freezing* air",
+   {
+    "end": {
+     "src": 9.84,
+     "d": 0.1
+    }
+   }
+  ],
+  [
+   {
+    "src": 10.04,
+    "d": -0.05
+   },
+   "so it *makes*"
+  ],
+  [
+   {
+    "src": 10.76,
+    "d": 0.03
+   },
+   "extra *fluid*",
+   {
+    "end": {
+     "src": 11.43,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 12.01,
+    "d": -0.05
+   },
+   "And *when*"
+  ],
+  [
+   {
+    "src": 12.44,
+    "d": 0.03
+   },
+   "I *breathe* out"
+  ],
+  [
+   {
+    "src": 13.24,
+    "d": 0.03
+   },
+   "the warm *vapor*",
+   {
+    "end": {
+     "src": 14.22,
+     "d": 0.08
+    }
+   }
+  ],
+  [
+   {
+    "src": 14.33,
+    "d": -0.05
+   },
+   "*condenses* inside",
+   {
+    "tag": "{\\pos(650,250)}",
+    "size": 105
+   }
+  ],
+  [
+   {
+    "src": 15.48,
+    "d": 0.03
+   },
+   "my *cold* nose",
+   {
+    "tag": "{\\pos(640,250)}",
+    "end": {
+     "src": 16.3,
+     "d": 0.15
+    }
+   }
+  ],
+  [
+   {
+    "src": 16.55,
+    "d": -0.05
+   },
+   "*Like* on"
+  ],
+  [
+   {
+    "src": 17.08,
+    "d": 0.0
+   },
+   "a *winter* window",
+   {
+    "end": {
+     "src": 17.89,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "Need a *tissue?*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": {
+     "at": "puck_end",
+     "d": 0.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 19.12,
+    "d": -0.05
+   },
+   "*No*",
+   {
+    "end": {
+     "src": 19.52,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 20.3,
+    "d": -0.05
+   },
+   "It’s not *snot*",
+   {
+    "end": {
+     "src": 21.17,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 22.05,
+    "d": -0.05
+   },
+   "It’s *condensation*",
+   {
+    "end": {
+     "src": 23.03,
+     "d": 0.45
+    }
+   }
+  ]
+ ],
+ "_notes": [
+  "lead_in.py: вопрос 1.81 с + пауза 0.28 с, выброшено с начала дубля 2.45 с, времена сдвинуты на -0.36 с; вопрос заменил первую фразу: первый план не менялся, проверь его длину",
+  "«snot» в дубле ЕСТЬ: «It’s» 20.66–20.99, «not» 21.01–21.19, «s» 21.21–21.30, «-not» 21.32–21.52 (−18 дБ, тише первого «not»). Распознавание целого дубля слово теряет, а кусок 19.3–23.4 распознаёт как «No. It’s not snot. It’s condensation.»",
+  "«No» — подпись из одного слова: объединить её с «It’s not snot» значило бы показать шутку на 0,9 с раньше, чем она сказана",
+  "картинка после «I thought I was getting sick» меняется не на «Turns out», а на «my nose»: иначе первый кадр в разрезе держался бы 3,6 с",
+  "снег на первом и последнем кадрах — клипы overlays/*-snow.mp4 (build/snow.py); капля — overlays/drip.wav (build/drip.py), стоит в паузе после первой фразы и после последнего слова. Убрать каплю — \"sfx\": []",
+  "на слух не проверено: тембр и громкость капли, стык «window» → «Need a tissue?», паузы 0,5 с в последней реплике"
+ ]
+}

@@ -281,6 +281,25 @@ def fit(text, size, maxw):
     return size if widest <= maxw else int(size * maxw / widest)
 
 
+def wrap(text, size, maxw, floor=None, max_lines=2):
+    """Текст не влезает в maxw кеглем floor — делим самую широкую строку пополам, пока строк меньше max_lines.
+
+    Переносы автора сохраняются, кегль не уменьшается; что не влезло и так — ужмёт fit()."""
+    floor = size if floor is None else floor
+    font = ImageFont.truetype(FONT_FILE, size)
+    width = lambda s: font.getlength(s.replace("*", ""))  # noqa: E731
+    lines = text.split("\\N")
+    while fit("\\N".join(lines), size, maxw) < floor and len(lines) < max_lines:
+        k = max(range(len(lines)), key=lambda i: width(lines[i]))
+        words = lines[k].split(" ")
+        cuts = [i for i in range(1, len(words)) if words[i] not in ("—", "–", "-")]     # строка не начинается с тире
+        if not cuts:
+            break
+        i = min(cuts, key=lambda i: max(width(" ".join(words[:i])), width(" ".join(words[i:]))))
+        lines[k:k + 1] = [" ".join(words[:i]), " ".join(words[i:])]
+    return "\\N".join(lines)
+
+
 head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -300,16 +319,19 @@ pop = "{\\fad(40,0)\\fscx90\\fscy90\\t(0,90,\\fscx100\\fscy100)}"
 events, srt = [], []
 title = CFG["title"]
 title_end = min(when(title["until"]), CAP_AT[0] if CAP_AT else END)      # заголовок и подпись не стоят вместе
-tsize = fit(title["text"], S["title_size"], S.get("title_maxw", 970))
-events.append(f"Dialogue: 1,{ts(0)},{ts(title_end)},Title,,0,0,0,,{{\\fs{tsize}}}{paint(title['text'])}")
+ttext = wrap(title["text"], S["title_size"], S.get("title_maxw", 970), floor=S["size"], max_lines=3)   # заголовок не мельче подписей
+tsize = fit(ttext, S["title_size"], S.get("title_maxw", 970))
+events.append(f"Dialogue: 1,{ts(0)},{ts(title_end)},Title,,0,0,0,,{{\\fs{tsize}}}{paint(ttext)}")
 for k, cap in enumerate(caps):
     start = CAP_AT[k]
     opt = cap[2] if len(cap) > 2 else {}
     nxt = CAP_AT[k + 1] if k + 1 < len(caps) else TOTAL / FPS
     end = min(when(opt["end"]) if "end" in opt else nxt, nxt, TOTAL / FPS)   # две подписи разом не показываются
-    size = fit(cap[1], opt.get("size", S["size"]), S.get("maxw", 950))
+    base = opt.get("size", S["size"])
+    text = wrap(cap[1], base, S.get("maxw", 950), floor=round(base * 0.93), max_lines=3 if "\\N" in cap[1] else 2)
+    size = fit(text, opt.get("size", S["size"]), S.get("maxw", 950))
     extra = f"{{\\fs{size}}}" + opt.get("tag", "")
-    events.append(f"Dialogue: 0,{ts(start)},{ts(end)},Sub,,0,0,{opt.get('top', 0)},,{pop}{extra}{paint(cap[1])}")
+    events.append(f"Dialogue: 0,{ts(start)},{ts(end)},Sub,,0,0,{opt.get('top', 0)},,{pop}{extra}{paint(text)}")
     srt.append((start, end, cap[1].replace("*", "").replace("\\N", "\n")))
 ass = OUT / "subs" / f"{LANG}.ass"
 ass.write_text(head + "\n".join(events) + "\n", encoding="utf-8")

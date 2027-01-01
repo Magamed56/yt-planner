@@ -1,0 +1,333 @@
+{
+ "file": "santa-code-en-q.mp4",
+ "narrator": "audio/voice/santa-code-en-main-q.wav",
+ "narrator_sha1": "c2c54e9f56718e7626695f66963a3052c6663ad8",
+ "puck": "audio/voice/santa-code-en-second.wav",
+ "cuts": [
+  [
+   10.17,
+   10.69
+  ]
+ ],
+ "a_end": 17.74,
+ "split": 19.1,
+ "speech_end": 20.89,
+ "puck_from": 0.0,
+ "puck_len": 1.3,
+ "puck_gap": 0.22,
+ "b_gap": 0.45,
+ "tail": 0.85,
+ "segments": [
+  {
+   "img": "frames/01-find.png",
+   "until": {
+    "src": 3.86,
+    "d": -0.06
+   },
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "img": "frames/01-find.png",
+   "until": {
+    "src": 6.87,
+    "d": -0.1
+   },
+   "zoom": [
+    1.14,
+    1.23
+   ],
+   "focus": [
+    0.42,
+    0.42
+   ]
+  },
+  {
+   "clip": "overlays/envelope-en.mp4",
+   "frames": [
+    0,
+    null
+   ],
+   "until": {
+    "at": "puck",
+    "d": -0.08
+   }
+  },
+  {
+   "img": "overlays/03-haha-en.png",
+   "until": {
+    "at": "b",
+    "d": 0.0
+   },
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.42,
+    0.45
+   ]
+  },
+  {
+   "img": "overlays/03-haha-en.png",
+   "until": {
+    "src": 20.06,
+    "d": -0.06
+   },
+   "zoom": [
+    1.42,
+    1.5
+   ],
+   "focus": [
+    0.46,
+    0.425
+   ]
+  },
+  {
+   "img": "frames/04-hide.png",
+   "until": "end",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "focus": [
+    0.57,
+    0.36
+   ]
+  }
+ ],
+ "_draw": {
+  "envelope": {
+   "closeup": {
+    "src": 10.83,
+    "d": -0.05
+   },
+   "rings": [
+    {
+     "src": 14.06
+    },
+    {
+     "src": 14.195
+    },
+    {
+     "src": 14.33
+    }
+   ],
+   "back": {
+    "src": 14.5,
+    "d": -0.05
+   }
+  }
+ },
+ "overlays": [],
+ "sfx": [
+  {
+   "file": "audio/sfx/stamp-thud.wav",
+   "at": {
+    "src": 14.06
+   },
+   "gain": -10
+  },
+  {
+   "file": "audio/sfx/stamp-thud.wav",
+   "at": {
+    "src": 14.195
+   },
+   "gain": -11,
+   "rate": 0.95
+  },
+  {
+   "file": "audio/sfx/stamp-thud.wav",
+   "at": {
+    "src": 14.33
+   },
+   "gain": -10.5,
+   "rate": 1.04
+  }
+ ],
+ "style": {
+  "font": "Inter ExtraBold",
+  "size": 110,
+  "outline": 6,
+  "shadow": 2,
+  "top": 250,
+  "title_size": 116,
+  "title_top": 215
+ },
+ "title": {
+  "text": "Why three *zeros*\\Nin Santa’s code?",
+  "until": {
+   "src": 3.79
+  }
+ },
+ "first_line": {
+  "from": {
+   "src": 0.0
+  },
+  "to": {
+   "src": 3.58
+  },
+  "text": "Why three zeros in Santa’s code?"
+ },
+ "captions": [
+  [
+   {
+    "src": 3.86,
+    "d": -0.05
+   },
+   "I thought *someone*"
+  ],
+  [
+   {
+    "src": 4.66,
+    "d": -0.05
+   },
+   "wrote *“Ho, ho, ho”*"
+  ],
+  [
+   {
+    "src": 5.78,
+    "d": -0.05
+   },
+   "on this *envelope*"
+  ],
+  [
+   {
+    "src": 6.87,
+    "d": -0.06
+   },
+   "*Turns out* it’s"
+  ],
+  [
+   {
+    "src": 7.66,
+    "d": 0.0
+   },
+   "Santa’s *real*"
+  ],
+  [
+   {
+    "src": 8.76,
+    "d": 0.0
+   },
+   "Canadian postal *code!*"
+  ],
+  [
+   {
+    "src": 10.83,
+    "d": -0.05
+   },
+   "Look *closely*"
+  ],
+  [
+   {
+    "src": 11.67,
+    "d": -0.05
+   },
+   "Every *H*"
+  ],
+  [
+   {
+    "src": 12.46,
+    "d": 0.0
+   },
+   "is *followed* by"
+  ],
+  [
+   {
+    "src": 13.41,
+    "d": 0.0
+   },
+   "a *zero*"
+  ],
+  [
+   {
+    "src": 14.5,
+    "d": -0.05
+   },
+   "It *looks* like"
+  ],
+  [
+   {
+    "src": 15.1,
+    "d": -0.02
+   },
+   "Santa’s *laugh*"
+  ],
+  [
+   {
+    "src": 15.98,
+    "d": 0.0
+   },
+   "but it’s *part*"
+  ],
+  [
+   {
+    "src": 16.66,
+    "d": 0.0
+   },
+   "of a mailing *address*",
+   {
+    "end": {
+     "src": 17.74,
+     "d": 0.12
+    }
+   }
+  ],
+  [
+   {
+    "at": "puck",
+    "d": -0.02
+   },
+   "What did you *write?*",
+   {
+    "tag": "{\\frz4}",
+    "size": 130,
+    "end": {
+     "at": "puck_end",
+     "d": 0.35
+    }
+   }
+  ],
+  [
+   {
+    "src": 19.15,
+    "d": -0.05
+   },
+   "*Ha ha ha*",
+   {
+    "end": {
+     "src": 19.66,
+     "d": 0.2
+    }
+   }
+  ],
+  [
+   {
+    "src": 20.06,
+    "d": -0.05
+   },
+   "That *explains* a lot",
+   {
+    "end": {
+     "src": 20.89,
+     "d": 0.45
+    }
+   }
+  ]
+ ],
+ "_notes": [
+  "lead_in.py: вопрос 3.58 с + пауза 0.28 с, выброшено с начала дубля 0.0 с, времена сдвинуты на 3.86 с; первый план разбит на два (вопрос / первая фраза)",
+  "Картинки из монтажа делает build/draw.py (клип конверта, надпись на голубом конверте, стук штемпеля) — запускать после правки времени и до сборщика.",
+  "_draw.envelope: closeup — наезд на индекс, rings — три кольца на нулях (там же три стука в sfx), back — отъезд к целому адресу.",
+  "Вместо «Ha ha ha» в дубле один звонкий «Hah» в 15.28–15.80 с (громкость как у речи, усиление не нужно); общее распознавание его не слышит, на отдельном куске слышит «Hah,». Тихий звук в 14.40–15.20 с (−50 дБ) — вдох, в ролик не идёт. split и подпись стоят по огибающей.",
+  "Резы 2.56–2.62 (0,06 с) и 10.35–10.5 убраны: во второй паузе стоят три стука штемпеля.",
+  "Времена подписей сверены распознаванием отдельных кусков."
+ ]
+}
