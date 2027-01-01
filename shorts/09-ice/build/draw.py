@@ -82,7 +82,7 @@ P = {
     "drop": {"sec": 2.1, "release": 0.12, "hit": 0.86, "crack": 1.42},     # «бросаю» · «лимонад» · «крак!»
     "listen": {"sec": 3.1, "cracks": [1.3, 2.75]},                         # паузы после «о стекло» и «сам»
     "cold": {"sec": 2.5, "label": 1.1, "text": "−18"},                     # label — «минус восемнадцать»; text — для EN «0»
-    "thermal": {"sec": 6.0, "wipe": 0.0, "hot": 0.6, "push": 2.9, "core": 4.0, "hold": 5.1, "text": "+20"},   # полоса · «тёплый» · «расширяется» · «середина» · «не пускает»
+    "thermal": {"sec": 6.0, "wipe": 0.0, "hot": 0.6, "push": 2.9, "core": 4.0, "hold": 5.1, "text": "+20", "cam_t": [], "cam": []},   # cam — свой проезд (EN); полоса · «тёплый» · «расширяется» · «середина» · «не пускает»
     "crack": {"sec": 3.0, "back": 0.1, "jerks": [0.95, 1.25, 1.5, 1.85], "freeze": 2.05},   # back < 0 — без возврата из тепловизора
     "tea": {"sec": 3.0, "drip": [0.5, 1.7], "pan": 1.5},                    # pan — камера переходит с друга на героя («будет громче»)
     "final": {"sec": 2.9, "release": 0.1, "hit": 0.35, "loop": 0.5},        # кубик отпущен · удар; loop — длина наплыва к первому кадру, 0 — без петли
@@ -780,6 +780,18 @@ def label_hot(frames, cube, at=-99):
     return hud.counter(frames, values=[(at, P["thermal"]["text"])], center=spot, size=112, color=HOT, suffix="°")
 
 
+def label_world(frames, text, color, world, size, at, cam):
+    """Число, прибитое к точке картинки world (не к экрану): едет вместе с камерой cam. Вид и подскок — как у hud.counter."""
+    piece = core.text([(text, color), ("°", hud.WHITE)], size)
+    for i, frame in enumerate(frames):
+        if i < at:
+            yield frame
+            continue
+        cx, cy, z = cam(i)
+        cx, cy = min(max(cx, W / 2 / z), W - W / 2 / z), min(max(cy, H / 2 / z), H - H / 2 / z)
+        yield core.place(frame, piece, ((world[0] - cx) * z + W / 2, (world[1] - cy) * z + H / 2), grow=hud.BOUNCE[i - at] if i - at < len(hud.BOUNCE) else 1.0)
+
+
 # ---------- клипы ----------
 def clip_drop(pics):
     """i01 → i02: пальцы разжались, кубик медленно падает, входит в лимонад — корона брызг, время вязнет, «крак»."""
@@ -982,6 +994,9 @@ def clip_thermal(pics):
     wipe_len = 24
     keys = [(0, *core.zoom_at(cube.c, Z_COLD[1])), (max(f_core - 2, 2), *core.zoom_at(cube.c, Z_THERMAL), "in_out"),
             (min(f_core + 20, n - 2), *core.zoom_at(cube.c, Z_CORE), "in_out"), (n - 1, *core.zoom_at(cube.c, Z_CORE))]
+    if p["cam"]:                                                             # проезд по ключам настроек: [середина x, y, увеличение, плавность] (или "cube" и увеличение)
+        stops = [(*core.zoom_at(cube.c, c[1]), c[2]) if c[0] == "cube" else tuple(c) for c in p["cam"]]
+        keys = [(0, *core.zoom_at(cube.c, Z_COLD[1]))] + [(fr(t), *c) for t, c in zip(p["cam_t"], stops)]
     plain, hot = thermal_pair(
         img, cube, macro_bubbles(cube), Thermal(img, cube), macro_t0("thermal"),
         heat=lambda i: min(max((i - f_wipe) / max(n - 1 - f_wipe, 1), 0.0), 1.0),
@@ -990,6 +1005,14 @@ def clip_thermal(pics):
         inflow=lambda i: ease((i - f_hot - 4) / 6) * (1 - ease((i - f_push + 6) / 6)))
     out = reveal.xray_wipe(plain, hot, total, pos=[(f_wipe, -140), (f_wipe + wipe_len, H + 140, "in_out")], axis="y", tilt=-7,
                            line=6.0, glow=20.0)
+    if p["cam"]:
+        def cam(i):
+            return core.camera_at(keys, i)
+
+        x0, y0, _, _ = cube.box                                              # место «тепло» — то же, что у label_hot на стыке с crack
+        spot = [cube.c[k] + (v - cube.c[k]) / Z_CORE for k, v in enumerate((max(cube.c[0] + (x0 + 40 - cube.c[0]) * 1.1, 190), max(cube.c[1] + (y0 - cube.c[1]) * 1.1 - 118, CAPTIONS + 80)))]
+        out = label_world(out, P["cold"]["text"], ICE, cube.c, 124, -99, cam)
+        return label_world(out, p["text"], HOT, spot, 112, f_hot, cam), total
     out = label_cold(out)
     return label_hot(out, cube, at=f_hot), total
 
