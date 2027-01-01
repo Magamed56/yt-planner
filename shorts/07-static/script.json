@@ -1,0 +1,35 @@
+{
+ "id": "static",
+ "question": {
+  "ru": "Почему зимой всё бьётся током?",
+  "en": "Why does everything shock you in winter?"
+ },
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Снимаю свитер — треск. Трогаю ручку — бах! Это свитер натёр на мне заряд. Летом во влажном воздухе он тихо стекает. А зимой воздух сухой — и заряд копится. Пока не найдёт выход. Через мой палец."
+  },
+  {
+   "speaker": "second",
+   "text": "Дай пять!"
+  },
+  {
+   "speaker": "main",
+   "text": "Ну… ты сам попросил."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I pull off my sweater — crackle. I touch the doorknob — zap! My sweater rubbed a charge onto me. In summer, humid air lets it quietly drain away. But winter air is dry — so the charge just builds up. Until it finds a way out. Through my finger."
+  },
+  {
+   "speaker": "second",
+   "text": "Yo, high five!"
+  },
+  {
+   "speaker": "main",
+   "text": "Well… you asked for it."
+  }
+ ]
+}
