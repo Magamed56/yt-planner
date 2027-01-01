@@ -1,8 +1,6 @@
 """«Счёт» дороги: лазеры → томограф → гостиница → самолёт → ещё самолёт. Каждый план влетает на своём слове, на «всё это» все пять собираются вокруг утки."""
 from lsf_kit import *
 
-SCRATCH = Path("/tmp/claude-0/s/890608146494/scratchpad/suitcase")
-
 
 def first(*paths):
     """Первый готовый клип из списка: сначала чистовой, потом черновой."""
@@ -29,7 +27,7 @@ class Plane:
 def count(S):
     R, l = S.out.parent, S.lang
     frag = first(EP / "render" / ("fragment.mp4" if l == "ru" else f"fragment-{l}.mp4"), EP / "render/fragment.mp4")
-    load2 = first(EP / f"render/plane-{l}-3d.mp4", EP / "render/plane-ru-3d.mp4", SCRATCH / "ch/plane/render/plane-ru-3d.mp4", SCRATCH / "road/draft_load.mp4")
+    load2 = first(EP / f"render/plane-{l}-3d.mp4", EP / "render/plane-ru-3d.mp4")
     bed = load("k01-duck-bed.png")
     apron = Plane()
     n2 = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(load2)], capture_output=True, text=True).stdout)
