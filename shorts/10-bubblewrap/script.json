@@ -1,0 +1,35 @@
+{
+ "id": "bubblewrap",
+ "question": {
+  "ru": "Правда, что пузырчатую плёнку изобрели как обои?",
+  "en": "Was bubble wrap really invented as wallpaper?"
+ },
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Клею пузырчатую плёнку на стену. Хлоп! Да! Хотели сделать обои. Пятьдесят седьмой год. Два изобретателя склеили две шторки для душа, а внутри остался воздух. Обои провалились. Зато воздух в пузырьках гасит удары! И в неудачные обои завернули компьютеры. А теперь — вазу моего друга. Хлоп… хлоп… Ой. Не могу остановиться."
+  },
+  {
+   "speaker": "second",
+   "text": "Ты что, всё полопал?!"
+  },
+  {
+   "speaker": "main",
+   "text": "Нет. Один оставил. На завтра."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I stick bubble wrap on my wall. Pop! Yep — it was meant to be wallpaper. Nineteen fifty-seven. Two inventors seal two shower curtains together, with air trapped inside. The wallpaper flopped. But those air bubbles soften a hit! So the failed wallpaper got wrapped around computers. And now — around my friend’s vase. Pop… pop… Uh-oh. I can’t stop."
+  },
+  {
+   "speaker": "second",
+   "text": "Did you pop them all?!"
+  },
+  {
+   "speaker": "main",
+   "text": "No. I saved one. For tomorrow."
+  }
+ ]
+}

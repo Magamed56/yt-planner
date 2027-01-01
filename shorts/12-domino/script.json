@@ -1,0 +1,35 @@
+{
+ "id": "domino",
+ "question": {
+  "ru": "Как маленькая костяшка домино может повалить огромную?",
+  "en": "How can a tiny domino knock down a giant one?"
+ },
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Толкаю пальцем костяшку домино — меньше ногтя. Тук! Следующая в полтора раза больше. И следующая. И следующая! Стоячая костяшка уже хранит энергию: её ведь подняли. Падая, она отдаёт её соседке. И чем больше костяшка, тем сильнее удар! Двадцать девятая была бы ростом с небоскрёб. А толкал я только первую."
+  },
+  {
+   "speaker": "second",
+   "text": "А обратно кто поставит?"
+  },
+  {
+   "speaker": "main",
+   "text": "Тот, кто спросил."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I tap a domino smaller than my fingernail. Tick! The next one is one and a half times bigger. And the next. And the next! A standing domino already holds energy — somebody lifted it. Falling, it passes that on. The bigger the domino, the bigger the hit! Number twenty-nine would be as tall as the Empire State Building. And I only tapped the first one."
+  },
+  {
+   "speaker": "second",
+   "text": "Who’s gonna set them back up?"
+  },
+  {
+   "speaker": "main",
+   "text": "Whoever asked."
+  }
+ ]
+}

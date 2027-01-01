@@ -1,0 +1,35 @@
+{
+ "id": "barcode",
+ "question": {
+  "ru": "Что видит сканер, когда ты покупаешь шоколадку?",
+  "en": "What does the scanner see when you buy a candy bar?"
+ },
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Подношу шоколадку к сканеру — пик! Что он увидел? Летим вместе с лучом! Белое отражает свет, чёрное — глотает. Светло, темно, светло, темно… И полоски превращаются в цифры! Тринадцать цифр. Ни шоколада, ни орехов, ни даже цены. Только номер! А цену касса находит по номеру — у себя в памяти."
+  },
+  {
+   "speaker": "second",
+   "text": "А ну-ка, просканируй меня!"
+  },
+  {
+   "speaker": "main",
+   "text": "Товар не найден."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I hold a candy bar up to the scanner — beep! So what did it see? Let’s ride the beam! White bounces the light back. Black swallows it. Bright, dark, bright, dark… And the stripes turn into numbers! Twelve digits. No chocolate, no nuts, not even a price. Just a number! The register uses it to look up the price in its memory."
+  },
+  {
+   "speaker": "second",
+   "text": "Okay, now scan me!"
+  },
+  {
+   "speaker": "main",
+   "text": "Item not found."
+  }
+ ]
+}

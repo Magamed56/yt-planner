@@ -1,0 +1,35 @@
+{
+ "id": "zipper",
+ "question": {
+  "ru": "Как молния на куртке соединяет сотни зубчиков?",
+  "en": "How does a zipper lock hundreds of teeth together?"
+ },
+ "ru": [
+  {
+   "speaker": "main",
+   "text": "Застёгиваю молнию на куртке — вжик! Ещё раз, медленно… и летим внутрь. У каждого зубчика бугорок, а у соседа напротив — ямка. Руками их не соединить: щели слишком узкие! Но бегунок выгибает ряд — и щели раскрываются. Зубчик ныряет внутрь. Ряд выпрямился — и зубчик в ловушке. Дёргаю — держит! А поведёшь бегунок вниз — маленький клин всех разведёт."
+  },
+  {
+   "speaker": "second",
+   "text": "Она съела мой шарф!"
+  },
+  {
+   "speaker": "main",
+   "text": "Ну… зубов-то у неё сотни."
+  }
+ ],
+ "en": [
+  {
+   "speaker": "main",
+   "text": "I pull up my jacket zipper — zip! Again, slowly… in we go. Every tooth has a bump. The one across has a dip. By hand, they won’t fit — the gaps are too tight! But the slider bends the row, and the gaps open up. A tooth slips in. The row straightens — trapped! I tug. It holds! Slide back down, and one little wedge pushes them apart."
+  },
+  {
+   "speaker": "second",
+   "text": "It ate my scarf!"
+  },
+  {
+   "speaker": "main",
+   "text": "Well… it does have hundreds of teeth."
+  }
+ ]
+}

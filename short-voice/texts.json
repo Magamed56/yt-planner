@@ -685,5 +685,237 @@
         "text": "Why does everything shock you in winter? Watch this."
       }
     ]
+  },
+  {
+    "id": "wrap-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Правда, что пузырчатую плёнку изобрели как обои?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Клею пузырчатую плёнку на стену. Хлоп! Да! Хотели сделать обои. Пятьдесят седьмой год. Два изобретателя склеили две шторки для душа, а внутри остался воздух. Обои провалились. Зато воздух в пузырьках гасит удары! И в неудачные обои завернули компьютеры. А теперь — вазу моего друга. Хлоп… хлоп… Ой. Не могу остановиться."
+      },
+      {
+        "speaker": "second",
+        "text": "Ты что, всё полопал?!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Нет. Один оставил. На завтра."
+      }
+    ]
+  },
+  {
+    "id": "wrap-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Was bubble wrap really invented as wallpaper?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I stick bubble wrap on my wall. Pop! Yep — it was meant to be wallpaper. Nineteen fifty-seven. Two inventors seal two shower curtains together, with air trapped inside. The wallpaper flopped. But those air bubbles soften a hit! So the failed wallpaper got wrapped around computers. And now — around my friend’s vase. Pop… pop… Uh-oh. I can’t stop."
+      },
+      {
+        "speaker": "second",
+        "text": "Did you pop them all?!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "No. I saved one. For tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "zipper-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Как молния на куртке соединяет сотни зубчиков?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Застёгиваю молнию на куртке — вжик! Ещё раз, медленно… и летим внутрь. У каждого зубчика бугорок, а у соседа напротив — ямка. Руками их не соединить: щели слишком узкие! Но бегунок выгибает ряд — и щели раскрываются. Зубчик ныряет внутрь. Ряд выпрямился — и зубчик в ловушке. Дёргаю — держит! А поведёшь бегунок вниз — маленький клин всех разведёт."
+      },
+      {
+        "speaker": "second",
+        "text": "Она съела мой шарф!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Ну… зубов-то у неё сотни."
+      }
+    ]
+  },
+  {
+    "id": "zipper-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "How does a zipper lock hundreds of teeth together?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I pull up my jacket zipper — zip! Again, slowly… in we go. Every tooth has a bump. The one across has a dip. By hand, they won’t fit — the gaps are too tight! But the slider bends the row, and the gaps open up. A tooth slips in. The row straightens — trapped! I tug. It holds! Slide back down, and one little wedge pushes them apart."
+      },
+      {
+        "speaker": "second",
+        "text": "It ate my scarf!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Well… it does have hundreds of teeth."
+      }
+    ]
+  },
+  {
+    "id": "domino-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Как маленькая костяшка домино может повалить огромную?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Толкаю пальцем костяшку домино — меньше ногтя. Тук! Следующая в полтора раза больше. И следующая. И следующая! Стоячая костяшка уже хранит энергию: её ведь подняли. Падая, она отдаёт её соседке. И чем больше костяшка, тем сильнее удар! Двадцать девятая была бы ростом с небоскрёб. А толкал я только первую."
+      },
+      {
+        "speaker": "second",
+        "text": "А обратно кто поставит?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Тот, кто спросил."
+      }
+    ]
+  },
+  {
+    "id": "domino-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "How can a tiny domino knock down a giant one?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I tap a domino smaller than my fingernail. Tick! The next one is one and a half times bigger. And the next. And the next! A standing domino already holds energy — somebody lifted it. Falling, it passes that on. The bigger the domino, the bigger the hit! Number twenty-nine would be as tall as the Empire State Building. And I only tapped the first one."
+      },
+      {
+        "speaker": "second",
+        "text": "Who’s gonna set them back up?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Whoever asked."
+      }
+    ]
+  },
+  {
+    "id": "barcode-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "Что видит сканер, когда ты покупаешь шоколадку?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "Подношу шоколадку к сканеру — пик! Что он увидел? Летим вместе с лучом! Белое отражает свет, чёрное — глотает. Светло, темно, светло, темно… И полоски превращаются в цифры! Тринадцать цифр. Ни шоколада, ни орехов, ни даже цены. Только номер! А цену касса находит по номеру — у себя в памяти."
+      },
+      {
+        "speaker": "second",
+        "text": "А ну-ка, просканируй меня!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Товар не найден."
+      }
+    ]
+  },
+  {
+    "id": "barcode-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language.",
+      "second": "A friend just off camera reacts in one short spontaneous line, playful, clear, slightly louder, no exaggerated yelling. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "intrigued question to the viewer, then a clear pause",
+        "text": "What does the scanner see when you buy a candy bar?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "curious at first, then genuinely surprised",
+        "text": "I hold a candy bar up to the scanner — beep! So what did it see? Let’s ride the beam! White bounces the light back. Black swallows it. Bright, dark, bright, dark… And the stripes turn into numbers! Twelve digits. No chocolate, no nuts, not even a price. Just a number! The register uses it to look up the price in its memory."
+      },
+      {
+        "speaker": "second",
+        "text": "Okay, now scan me!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, deadpan dry humor",
+        "text": "Item not found."
+      }
+    ]
   }
 ]
