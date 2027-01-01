@@ -16,8 +16,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
-// Папка с texts.json и out/: своя у каждого канала (TTS_DIR), по умолчанию — эта.
-const dir = process.env.TTS_DIR ? path.resolve(process.env.TTS_DIR) : path.dirname(new URL(import.meta.url).pathname);
+const dir = path.dirname(new URL(import.meta.url).pathname);
 const texts = JSON.parse(readFileSync(path.join(dir, "texts.json"), "utf8"));
 const BASE = "https://generativelanguage.googleapis.com/v1beta";
 const keys = [process.env.GEMINI_API_KEY, process.env.GEMINI_API_KEY_2].map((k) => (k ?? "").trim()).filter(Boolean);
