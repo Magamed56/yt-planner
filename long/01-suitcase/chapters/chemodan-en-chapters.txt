@@ -1,0 +1,9 @@
+0:00 frag-en
+0:38 hotel-en
+1:14 tag-en
+1:57 plane-en
+2:29 transfer-en
+3:00 lost-en
+4:03 store-en
+4:32 final-en
+всего 9142 кадров, 304.73 с

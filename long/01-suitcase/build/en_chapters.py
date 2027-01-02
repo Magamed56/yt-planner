@@ -93,6 +93,13 @@ def main():
         C["voice"] = {w: f"../audio/voice/suitcase-{ch}-en-{w}.wav" for w in (M, F)}
         C["words"] = {w: f"../words/suitcase-{ch}-en-{w}.json" for w in (M, F)}
         C["lines"] = [{"speaker": who, **({"gap": gap} if gap else {}), **(S2 if who == F else {}), "text": text} for who, gap, text in lines]
+        if ch == "store":                                          # тихое последнее «you»: гул и свист под ним убраны, фраза чуть громче
+            C["lines"][-1]["gain"] = 3
+            for x in C["sfx"]:
+                if x["file"].endswith("store_room.wav"):
+                    x.update(to="when+0.06", fade=[0.3, 0.35])
+                elif x["at"] == "you-0.1":
+                    x["gain"] = -27
         (EP / f"chapters/{ch}-en.json").write_text(json.dumps(C, ensure_ascii=False, indent=1), encoding="utf-8")
     print("главы:", ", ".join(T))
 

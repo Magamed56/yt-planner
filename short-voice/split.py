@@ -40,7 +40,8 @@ for name, parts in batches.items():
     ep, who = name.rsplit("-", 1)
     lang = texts[ep]["language"][:2]
     words = src / f"{name}.words.json"
-    words.write_text(subprocess.run([str(asr / "venv/bin/python"), "-I", str(ROOT / "shorts/build/asr_words.py"), lang, str(asr), str(f)],
+    tool = ["islam-ky/build/asr_ky.py", str(asr.parent / "asr-ky")] if lang == "ky" else ["shorts/build/asr_words.py", lang, str(asr)]
+    words.write_text(subprocess.run([str(asr / "venv/bin/python"), "-I", str(ROOT / tool[0]), *tool[1:], str(f)],
                                     capture_output=True, text=True, check=True).stdout, encoding="utf-8")
     v = ch.Voice(f, words)
     scenes = [s["text"].split() for s in texts[ep]["scenes"] if s.get("speaker", "main") == who]

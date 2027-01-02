@@ -26,7 +26,8 @@
   {
    "speaker": "main",
    "gap": 0.45,
-   "text": "{@check}We’ll *find out…* | {+0.6}{@when}when we lose | {@you}*you*."
+   "text": "{@check}We’ll *find out…* | {+0.6}{@when}when we lose | {@you}*you*.",
+   "gain": 3
   }
  ],
  "timelines": {
@@ -129,13 +130,13 @@
   {
    "file": "../audio/sfx/store_room.wav",
    "at": "shop-0.1",
-   "to": "END",
+   "to": "when+0.06",
    "loop": true,
    "gain": -12,
    "duck": true,
    "fade": [
     0.3,
-    0.9
+    0.35
    ]
   },
   {
