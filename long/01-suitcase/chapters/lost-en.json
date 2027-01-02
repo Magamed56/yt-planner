@@ -1,0 +1,376 @@
+{
+ "id": "lost",
+ "lang": "en",
+ "voice": {
+  "main": "../audio/voice/suitcase-lost-en-main.wav",
+  "second": "../audio/voice/suitcase-lost-en-second.wav"
+ },
+ "words": {
+  "main": "../words/suitcase-lost-en-main.json",
+  "second": "../words/suitcase-lost-en-second.json"
+ },
+ "lead": 0.6,
+ "tail": 0.9,
+ "lines": [
+  {
+   "speaker": "main",
+   "text": "{@belt}The carousel *turns*. | {+0.3}{@none}*No sign* of ours. | {+0.55}{@panic}*Panic?* | {+0.2}{@calm}Easy — | {@letscount}let’s do the *math!* | {+0.2}{@thousand}For every *thousand* | passengers, | there are about {@five}*five* | baggage mishaps. | {+0.3}{@three}*Three* out of {@four}*four* | are just {@late}*delays*: | the suitcase | {@arrive}shows up *later*. | {+0.2}{@forever}The ones gone | *for good?* | About {@one}*one…* | in {@of5000}*five thousand* | passengers. | {+0.3}{@search}Still, | we have to *look*. | {@desk}So, to the *desk*. | {@base}There’s a shared *database* | used by {@more}more than | {@n500}*five hundred* | companies | around the {@world}*world*. | {+0.3}{@question}And one *simple* question: | {@which}what does your *suitcase* | look like?"
+  },
+  {
+   "speaker": "second",
+   "pan": 0.32,
+   "gain": -1,
+   "text": "{@black}It’s *black!* | {@wheels}It has *wheels!*"
+  },
+  {
+   "speaker": "main",
+   "gap": 0.5,
+   "text": "{@congrats}Congratulations. | {+0.15}{@half}So does | *half this room*. | {+0.3}{@ours}*Ours* is | {@yellow}*yellow*, | {@two}with *two* | {@stickers}stickers. | {+0.15}{@duck}And a *duck!* | {+0.25}{@remember}So remember | {@things}*two things*. | {+0.1}{@photo}*Take a photo* | of your suitcase | {@before}before you fly. | {+0.15}{@note}And put a *note* | with your {@phone}*phone number* | inside. | {+0.3}{@tag}The tag outside | can {@tear}*tear off* — | {@stays}the *note* | {@rest}stays."
+  }
+ ],
+ "timelines": {
+  "../scene-count/timeline-en.json": {
+   "origin": "thousand-0.25",
+   "up": "thousand+0.35",
+   "full": "five-0.25",
+   "five": "five",
+   "four": "three-0.1",
+   "late1": "four+0.05",
+   "late2": "late-0.05",
+   "late3": "arrive-0.25",
+   "stay": "forever-0.35",
+   "field": "forever+0.45",
+   "grow": "forever+0.7",
+   "one": "one-0.05",
+   "end": "search+0.3"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "../render/lost-en-hall.mp4",
+   "from": 0
+  },
+  {
+   "at": "thousand-0.25",
+   "clip": "../render/lost-en-count.mp4",
+   "from": 0
+  },
+  {
+   "at": "search-0.1",
+   "clip": "../render/lost-en-desk.mp4",
+   "from": 0
+  },
+  {
+   "at": "half-0.1",
+   "clip": "../render/lost-en-rows.mp4",
+   "from": 0
+  },
+  {
+   "at": "remember-0.1",
+   "clip": "../render/lost-en-photo.mp4",
+   "from": 0
+  },
+  {
+   "at": "note-0.12",
+   "clip": "../render/lost-en-note.mp4",
+   "from": 0
+  },
+  {
+   "at": "tag-0.12",
+   "clip": "../render/lost-en-tag.mp4",
+   "from": 0
+  },
+  {
+   "at": "stays-0.1",
+   "clip": "../render/lost-en-stays.mp4",
+   "from": 0
+  }
+ ],
+ "sfx": [
+  {
+   "file": "../audio/sfx/hall.wav",
+   "at": 0,
+   "to": "thousand-0.2",
+   "loop": true,
+   "gain": -14,
+   "duck": true,
+   "fade": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "file": "../audio/sfx/belt.wav",
+   "at": 0,
+   "to": "thousand-0.3",
+   "loop": true,
+   "gain": -17,
+   "duck": true,
+   "fade": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "file": "../audio/sfx/lost_clock.wav",
+   "at": "none-0.05",
+   "to": "panic-0.1",
+   "loop": true,
+   "gain": -13,
+   "duck": true,
+   "fade": [
+    0.05,
+    0.15
+   ]
+  },
+  {
+   "file": "../audio/sfx/flaps.wav",
+   "at": "none+0.4",
+   "pan": 0.3,
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/lost_jump.wav",
+   "at": "panic-0.15",
+   "gain": -10
+  },
+  {
+   "file": "../audio/sfx/lost_clock.wav",
+   "at": "calm",
+   "to": "thousand-0.3",
+   "loop": true,
+   "gain": -19,
+   "duck": true,
+   "fade": [
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "thousand-0.4",
+   "gain": -13
+  },
+  {
+   "file": "../audio/sfx/night.wav",
+   "at": "thousand-0.2",
+   "to": "search-0.1",
+   "loop": true,
+   "gain": -15,
+   "duck": true,
+   "fade": [
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "file": "../audio/sfx/deny.wav",
+   "at": "five+0.02",
+   "gain": -19
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "three-0.35",
+   "pan": -0.4,
+   "gain": -16
+  },
+  {
+   "file": "../audio/sfx/chute.wav",
+   "at": "four+0.05",
+   "pan": -0.45,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/chute.wav",
+   "at": "late-0.05",
+   "pan": -0.1,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/chute.wav",
+   "at": "arrive-0.25",
+   "pan": 0.25,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/ok.wav",
+   "at": "arrive+0.1",
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "forever-0.1",
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/deny.wav",
+   "at": "one-0.02",
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "search-0.35",
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/hall.wav",
+   "at": "search-0.1",
+   "to": "half-0.1",
+   "loop": true,
+   "gain": -15,
+   "duck": true,
+   "fade": [
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "file": "../audio/sfx/keys.wav",
+   "at": "search+0.25",
+   "pan": 0.45,
+   "gain": -18
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "base-0.15",
+   "pan": 0.4,
+   "gain": -16
+  },
+  {
+   "file": "../audio/sfx/lost_net.wav",
+   "at": "base+0.1",
+   "gain": -13
+  },
+  {
+   "file": "../audio/sfx/ok.wav",
+   "at": "n500+0.05",
+   "gain": -13
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "question-0.5",
+   "pan": 0.4,
+   "gain": -17
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "black-0.08",
+   "pan": 0.3,
+   "gain": -21
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "wheels-0.08",
+   "pan": 0.3,
+   "gain": -21
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "half-0.3",
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/night.wav",
+   "at": "half-0.1",
+   "to": "remember-0.1",
+   "loop": true,
+   "gain": -14,
+   "duck": true,
+   "fade": [
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "file": "../audio/sfx/lost_spot.wav",
+   "at": "ours-0.05",
+   "gain": -13
+  },
+  {
+   "file": "../audio/sfx/lost_spot.wav",
+   "at": "yellow-0.06",
+   "gain": -6
+  },
+  {
+   "file": "../audio/sfx/lost_stick.wav",
+   "at": "two+0.1",
+   "pan": 0.05,
+   "gain": -8
+  },
+  {
+   "file": "../audio/sfx/lost_stick.wav",
+   "at": "stickers+0.1",
+   "pan": 0.1,
+   "gain": -8
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "duck+0.06",
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "remember-0.3",
+   "gain": -16
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "photo-0.35",
+   "pan": 0.3,
+   "gain": -20
+  },
+  {
+   "file": "../audio/sfx/shutter.wav",
+   "at": "photo",
+   "pan": -0.2,
+   "gain": -4
+  },
+  {
+   "file": "../audio/sfx/page.wav",
+   "at": "photo+0.12",
+   "gain": -13
+  },
+  {
+   "file": "../audio/sfx/page.wav",
+   "at": "note-0.1",
+   "pan": 0.2,
+   "gain": -10
+  },
+  {
+   "file": "../audio/sfx/lost_pen.wav",
+   "at": "phone-0.35",
+   "pan": 0.05,
+   "gain": -10
+  },
+  {
+   "file": "../audio/sfx/belt.wav",
+   "at": "tag-0.15",
+   "to": "stays-0.1",
+   "loop": true,
+   "gain": -15,
+   "duck": true,
+   "fade": [
+    0.1,
+    0.15
+   ]
+  },
+  {
+   "file": "../audio/sfx/lost_tear.wav",
+   "at": "tear-0.12",
+   "gain": -4
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "tear+0.1",
+   "pan": -0.3,
+   "gain": -18
+  },
+  {
+   "file": "../audio/sfx/lost_ring.wav",
+   "at": "stays+0.45",
+   "gain": -15
+  }
+ ],
+ "out": "../out/chapters/lost-en.mp4"
+}

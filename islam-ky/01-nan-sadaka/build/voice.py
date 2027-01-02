@@ -27,6 +27,7 @@ import prep  # noqa: E402
 
 FPS = 24
 SCRIPT = json.loads((EP / "script.json").read_text(encoding="utf-8"))
+FINAL = json.loads((EP / "final/script.json").read_text(encoding="utf-8"))["scenes"]      # концовка: реплики приклеены к записи (join_final.py)
 ZONE = json.loads((ROOT / "islam-ky/profile.json").read_text(encoding="utf-8"))["frame"]
 FONT = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 ap = argparse.ArgumentParser()
@@ -39,9 +40,9 @@ for d in ("audio/voice", "build", "overlays"):
 HEARD = json.loads(Path(a.words).read_text(encoding="utf-8"))
 
 # ---------- паузы между репликами и внутри них, с ----------
-GAP = {"q": 0.60, "yes": 0.45, "what": 0.80, "prophet": 0.60, "hadith": 1.70, "home": 1.10}      # после реплики
-TAIL = 2.60                                      # тишина в конце: кивок и улыбка
-INNER = {"q": 0.40, "yes": 0.66, "what": 0.3, "prophet": None, "hadith": 0.90, "home": 0.7, "aim": 0.7}     # длиннее — ужать; None — не трогать
+GAP = {"q": 0.60, "yes": 0.45, "what": 0.80, "prophet": 0.60, "hadith": 1.70, "home": 1.10, "aim": 1.75, "tim": 0.70}      # после реплики
+TAIL = 1.90                                      # тишина в конце: Тим улыбается
+INNER = {"q": 0.40, "yes": 0.66, "what": 0.3, "prophet": None, "hadith": 0.90, "home": 0.7, "aim": 0.7, "tim": 0.3, "bless": 0.4}     # длиннее — ужать; None — не трогать
 PLATE = 0.90                                     # сколько плашка источника стоит после последнего слова хадиса
 
 
@@ -99,7 +100,7 @@ def variant(speaker, for_):
     return next(v["text"] for v in SCRIPT["variants"] if v["speaker"] == speaker and v["for"] == for_)
 
 
-lines_all = SCRIPT["scenes"] + SCRIPT["variants"]
+lines_all = SCRIPT["scenes"] + SCRIPT["variants"] + FINAL
 TAKE, WORDS, TIMES, START = {}, {}, {}, {}
 for who in ("main", "second"):
     tk = prep.Take(Path(a.voice) / f"ky-nan-sadaka-{who}.wav")
@@ -141,6 +142,8 @@ PLAN = {                                                     # реплики д
     "hadith": part("main", h_text, h_text),
     "home": part("main", c_text, home_text),
     "aim": part("main", c_text, aim_text),
+    "tim": part("second", *[FINAL[0]["text"]] * 2),
+    "bless": part("main", *[FINAL[1]["text"]] * 2),
 }
 
 # ---------- диалог: куски записи + тишина ----------
@@ -214,7 +217,7 @@ with wave.open(str(dialog), "wb") as w:
     w.setnchannels(1), w.setsampwidth(2), w.setframerate(sr)
     w.writeframes(np.clip(wav, -32767, 32767).astype("<i2").tobytes())
 L = LINE
-END = L["aim"]["end"] + TAIL
+END = L["bless"]["end"] + TAIL
 NF = round(END * FPS)
 
 # ---------- рот: громкость голоса покадрово ----------
@@ -257,6 +260,7 @@ SC = {
     "joy": L["hadith"]["end"] + 0.20,                          # тот же стол: семья рада хлебу — до конца «Нанды үйдөгүлөр көрөт»
     "mother": w("home", 2, 0.06),
     "final": w("aim", 0, -0.26),
+    "street": w("tim", 0, -0.70),                              # концовка: Тим тоже несёт хлеб домой
 }
 names = list(SC)
 if SC["hands"] - SC["walk"] < 1.8:
@@ -279,6 +283,7 @@ EV = {
     "joy": {"bread": w("home", 0), "home": w("home", 1)},
     "mother": {"see": w("home", 2), "done": L["home"]["end"]},
     "final": {"allah": w("aim", 1), "knows": w("aim", 2), "done": L["aim"]["end"]},
+    "street": {"say": w("tim", 0), "bread": w("tim", 3), "done": L["tim"]["end"], "bless": w("bless", 0), "end": L["bless"]["end"]},
 }
 source = [w("hadith", 0), L["hadith"]["end"] + PLATE]            # только при хадисе: последняя фраза — вывод автора, под ней ссылки быть не должно
 times = {"fps": FPS, "frames": NF, "scenes": {n: {"f0": f0, "f1": f1, "ev": {k: round(v - f0 / FPS, 3) for k, v in EV[n].items()}} for n, f0, f1 in zip(names, F, F[1:])},
@@ -299,6 +304,8 @@ CAPS = {
     "hadith": [(2, "Эгер адам"), (2, "Аллахтан *сооп*"), (2, "үмүт кылып"), (1, "*үй-бүлөсүнө*"), (2, "каражат жумшаса"), (3, "бул ага *садака*"), (2, "болуп эсептелет")],
     "home": [(3, "*Нанды* үйдөгүлөр\\Nкөрөт")],
     "aim": [(3, "*Ниетиңди*\\NАллах билет")],
+    "tim": [(3, "Мен да *үйгө*"), (3, "*нан* алып баратам!")],
+    "bless": [(3, "*Аллах*\\Nкабыл кылсын")],
 }
 plain = lambda s: re.sub(r"[*\\]N?", " ", s.replace("*", ""))      # noqa: E731
 face = ImageFont.truetype(FONT, 200)
@@ -346,7 +353,7 @@ for name, rows in CAPS.items():
             sys.exit(f"подпись «{text}» не совпадает с речью: {want}")
         opt = {"tag": place(), "size": fits(text, BIG)}
         if k == len(rows) - 1:
-            hold = {"yes": 0.12, "what": 0.34, "prophet": 0.16, "hadith": 0.16, "home": 0.30, "aim": 99}[name]      # последняя стоит до последнего кадра
+            hold = {"yes": 0.12, "what": 0.34, "prophet": 0.16, "hadith": 0.16, "home": 0.30, "aim": 0.45, "tim": 0.30, "bless": 99}[name]      # последняя стоит до последнего кадра
             opt["end"] = round(min(L[name]["end"] + hold, NF / FPS), 3)
         caps.append([round(w(name, i, -0.05), 3), text, opt])
         i += n
@@ -365,7 +372,7 @@ cut_at = L["yes"]["at"][0] - 0.10
 cfg = {
     "file": "ky-nan-sadaka.mp4", "narrator": "audio/voice/dialog.wav", "cuts": [],
     "split": round(cut_at, 3), "a_end": round(cut_at - 0.10, 3), "a_keep": 0.10, "puck_gap": 0.05, "b_gap": 0.05,
-    "speech_end": round(L["aim"]["end"], 3), "tail": TAIL,
+    "speech_end": round(L["bless"]["end"], 3), "tail": TAIL,
     "title": title, "first_line": {"from": 0.0, "to": round(L["q"]["end"], 3), "text": asked},
     "captions": caps,
     "style": {"font": "Inter ExtraBold", "size": min(BIG, q_size), "outline": 6, "shadow": 2, "top": TOP, "title_size": q_size, "title_top": TOP, "maxw": 4000, "title_maxw": 9000},

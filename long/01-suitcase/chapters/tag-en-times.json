@@ -1,0 +1,207 @@
+{
+ "total": 42.233333333333334,
+ "anchors": {
+  "bad": 0.78,
+  "tagword": 1.82,
+  "crumple": 2.38,
+  "lasers": 3.85,
+  "shine": 5.61,
+  "nothing": 6.88,
+  "noname": 8.08,
+  "such": 10.56,
+  "two": 10.96,
+  "where": 12.8,
+  "human": 14.4,
+  "he": 16.66,
+  "fix": 16.82,
+  "types": 17.78,
+  "number": 18.18,
+  "minutes": 19.79,
+  "back": 20.83,
+  "around": 23.03,
+  "l2": 23.03,
+  "robots": 23.99,
+  "ct": 24.79,
+  "hero": 27.11,
+  "keyb": 28.63,
+  "old": 29.99,
+  "collect": 31.11,
+  "off": 32.24,
+  "oldtag": 33.92,
+  "ticket": 34.72,
+  "scanner": 35.84,
+  "reads": 36.64,
+  "leaves": 37.36,
+  "vac": 38.48,
+  "without": 40.61,
+  "END": 42.233,
+  "VOICE_END": 41.32
+ },
+ "captions": [
+  [
+   0.41,
+   0.73,
+   "Now for"
+  ],
+  [
+   0.73,
+   1.77,
+   "some *trouble.*"
+  ],
+  [
+   1.77,
+   3.8,
+   "The tag got *crumpled.*"
+  ],
+  [
+   3.8,
+   5.56,
+   "The *lasers* try,"
+  ],
+  [
+   5.56,
+   6.83,
+   "and try…"
+  ],
+  [
+   6.83,
+   8.03,
+   "and *nothing.*"
+  ],
+  [
+   8.03,
+   10.51,
+   "A suitcase *with no name!*"
+  ],
+  [
+   10.51,
+   11.47,
+   "That’s *two or three*"
+  ],
+  [
+   11.47,
+   12.75,
+   "in every *hundred.*"
+  ],
+  [
+   12.75,
+   14.35,
+   "So where do they go?"
+  ],
+  [
+   14.35,
+   16.61,
+   "To a *human!*"
+  ],
+  [
+   16.61,
+   17.73,
+   "He *smooths out* the tag"
+  ],
+  [
+   17.73,
+   18.61,
+   "and types the *number*"
+  ],
+  [
+   18.61,
+   19.74,
+   "in himself."
+  ],
+  [
+   19.74,
+   20.78,
+   "A couple of *minutes —*"
+  ],
+  [
+   20.78,
+   21.5,
+   "and it’s *back*"
+  ],
+  [
+   21.5,
+   22.98,
+   "on the road."
+  ],
+  [
+   22.98,
+   23.94,
+   "*Lasers,*"
+  ],
+  [
+   23.94,
+   24.74,
+   "*robots,*"
+  ],
+  [
+   24.74,
+   27.06,
+   "*CT scanners* everywhere…"
+  ],
+  [
+   27.06,
+   27.94,
+   "and the *hero*"
+  ],
+  [
+   27.94,
+   28.58,
+   "is a guy"
+  ],
+  [
+   28.58,
+   29.61,
+   "*with a keyboard.*"
+  ],
+  [
+   29.94,
+   31.06,
+   "What about *old* tags?"
+  ],
+  [
+   31.06,
+   32.06,
+   "I *collect* them!"
+  ],
+  [
+   32.19,
+   33.87,
+   "*Take them off!*"
+  ],
+  [
+   33.87,
+   34.67,
+   "An old tag"
+  ],
+  [
+   34.67,
+   35.79,
+   "is an *old ticket.*"
+  ],
+  [
+   35.79,
+   36.59,
+   "The scanner might"
+  ],
+  [
+   36.59,
+   37.31,
+   "read *that one —*"
+  ],
+  [
+   37.31,
+   38.43,
+   "and your suitcase goes"
+  ],
+  [
+   38.43,
+   40.56,
+   "on *last year’s vacation.*"
+  ],
+  [
+   40.56,
+   41.47,
+   "*Without you.*"
+  ]
+ ]
+}

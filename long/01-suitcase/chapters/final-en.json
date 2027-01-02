@@ -1,0 +1,396 @@
+{
+ "id": "final",
+ "lang": "en",
+ "voice": {
+  "main": "../audio/voice/suitcase-final-en-main.wav",
+  "second": "../audio/voice/suitcase-final-en-second.wav"
+ },
+ "words": {
+  "main": "../words/suitcase-final-en-main.json",
+  "second": "../words/suitcase-final-en-second.json"
+ },
+ "lead": 0.35,
+ "tail": 3.4,
+ "lines": [
+  {
+   "speaker": "main",
+   "text": "{@stop}*Wait*. | {+0.35}{@quiet}Shh. | {+0.4}{@belt}The belt just *jerked*. | {+0.25}{@flaps}The flaps… | {+0.35}{@clap}*whap!* | {+0.3}{@yellow}*Yellow!* | {@two}Two *stickers!* | {@ours}*It’s ours!*"
+  },
+  {
+   "speaker": "second",
+   "pan": 0.32,
+   "gain": -1,
+   "text": "{@open}*Open it!* | {@quick}Hurry! | {+0.35}{@hooray}Yay, | she’s *okay!*"
+  },
+  {
+   "speaker": "main",
+   "gap": 0.5,
+   "text": "{@wait}Hold on. | {+0.35}{@laser}*Lasers*, | {@ct}a *CT scanner*, | {@hotel}a *hotel*, | {@planes}*two* {@plane2}*planes…* | {+0.3}{@all}*All of that* — | so {@yours}your *duck* | could go | {@vacation}on *vacation?*"
+  },
+  {
+   "speaker": "second",
+   "gap": 0.5,
+   "pan": 0.32,
+   "gain": -1,
+   "text": "{@tired}She’s *tired*. | {@onemore}She needs | *another one*."
+  },
+  {
+   "speaker": "main",
+   "gap": 0.5,
+   "text": "{@good}Fine. | {+0.3}{@but}But she brings | {@own}her *own* suitcase.{@said}"
+  }
+ ],
+ "timelines": {
+  "../scene-arrive/timeline-en.json": {
+   "origin": "belt-0.47",
+   "jerk": "belt-0.05",
+   "flaps": "clap-0.05",
+   "clear": "clap+0.45",
+   "outside": "yellow-0.1",
+   "out": "yellow+0.1",
+   "end": "two+0.3"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "clip": "../render/final-en-quiet.mp4",
+   "from": 0
+  },
+  {
+   "at": "belt-0.35",
+   "clip": "../render/final-en-3d.mp4",
+   "from": 0.12
+  },
+  {
+   "at": "two-0.08",
+   "clip": "../render/final-en-ours.mp4",
+   "from": 0
+  },
+  {
+   "at": "hooray-0.15",
+   "clip": "../render/final-en-safe.mp4",
+   "from": 0
+  },
+  {
+   "at": "laser-0.1",
+   "clip": "../render/final-en-count.mp4",
+   "from": 0
+  },
+  {
+   "at": "yours-0.12",
+   "clip": "../render/final-en-vacation.mp4",
+   "from": 0
+  },
+  {
+   "at": "good-0.12",
+   "clip": "../render/final-en-bye.mp4",
+   "from": 0
+  }
+ ],
+ "sfx": [
+  {
+   "file": "../audio/sfx/hall.wav",
+   "at": 0,
+   "to": "belt-0.3",
+   "loop": true,
+   "gain": -16,
+   "duck": true,
+   "fade": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "file": "../audio/sfx/belt.wav",
+   "at": 0,
+   "to": "stop+0.15",
+   "loop": true,
+   "gain": -15,
+   "duck": true,
+   "fade": [
+    0.1,
+    0.15
+   ]
+  },
+  {
+   "file": "../audio/sfx/final_stop.wav",
+   "at": "stop-0.16",
+   "pan": 0.2,
+   "gain": -7
+  },
+  {
+   "file": "../audio/sfx/lost_clock.wav",
+   "at": "stop+0.4",
+   "to": "belt-0.35",
+   "loop": true,
+   "gain": -16,
+   "duck": true,
+   "fade": [
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "file": "../audio/sfx/night.wav",
+   "at": "belt-0.4",
+   "to": "clap",
+   "loop": true,
+   "gain": -12,
+   "duck": true,
+   "fade": [
+    0.2,
+    0.2
+   ]
+  },
+  {
+   "file": "../audio/sfx/final_jerk.wav",
+   "at": "belt-0.05",
+   "gain": -6
+  },
+  {
+   "file": "../audio/sfx/belt.wav",
+   "at": "belt",
+   "to": "two-0.1",
+   "loop": true,
+   "gain": -12,
+   "duck": true,
+   "fade": [
+    0.4,
+    0.2
+   ]
+  },
+  {
+   "file": "../audio/sfx/flaps.wav",
+   "at": "clap-0.08",
+   "gain": -4
+  },
+  {
+   "file": "../audio/sfx/hall.wav",
+   "at": "clap",
+   "to": "yours-0.1",
+   "loop": true,
+   "gain": -15,
+   "duck": true,
+   "fade": [
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "file": "../audio/sfx/flaps.wav",
+   "at": "yellow+0.05",
+   "pan": 0.3,
+   "gain": -12
+  },
+  {
+   "file": "../audio/sfx/lost_stick.wav",
+   "at": "two+0.06",
+   "gain": -8
+  },
+  {
+   "file": "../audio/sfx/lost_stick.wav",
+   "at": "two+0.38",
+   "gain": -8
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "ours-0.2",
+   "gain": -16
+  },
+  {
+   "file": "../audio/sfx/final_steps.wav",
+   "at": "open",
+   "pan": -0.35,
+   "gain": -13
+  },
+  {
+   "file": "../audio/sfx/final_steps.wav",
+   "at": "quick",
+   "pan": -0.35,
+   "gain": -12
+  },
+  {
+   "file": "../audio/sfx/latch.wav",
+   "at": "open+0.1",
+   "pan": 0.2,
+   "gain": -16
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "hooray-0.35",
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/final_party.wav",
+   "at": "hooray",
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "hooray+0.08",
+   "pan": 0.1,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "hooray+0.5",
+   "pan": 0.1,
+   "gain": -14
+  },
+  {
+   "file": "../audio/sfx/final_slam.wav",
+   "at": "laser-0.25",
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/laser.wav",
+   "at": "laser-0.1",
+   "to": "ct",
+   "gain": -20
+  },
+  {
+   "file": "../audio/sfx/final_slam.wav",
+   "at": "ct-0.25",
+   "pan": 0.2,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/ct.wav",
+   "at": "ct-0.1",
+   "to": "hotel",
+   "gain": -17,
+   "fade": [
+    0.05,
+    0.1
+   ]
+  },
+  {
+   "file": "../audio/sfx/final_slam.wav",
+   "at": "hotel-0.25",
+   "pan": -0.2,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/final_slam.wav",
+   "at": "planes-0.25",
+   "pan": 0.2,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/apron.wav",
+   "at": "planes-0.1",
+   "to": "all",
+   "gain": -14,
+   "duck": true,
+   "fade": [
+    0.1,
+    0.3
+   ]
+  },
+  {
+   "file": "../audio/sfx/final_slam.wav",
+   "at": "plane2-0.25",
+   "pan": -0.2,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "all-0.2",
+   "gain": -11
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "all+0.25",
+   "gain": -10
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "yours-0.35",
+   "gain": -16
+  },
+  {
+   "file": "../audio/sfx/hall.wav",
+   "at": "yours-0.1",
+   "to": "END",
+   "loop": true,
+   "gain": -14,
+   "duck": true,
+   "fade": [
+    0.3,
+    1.0
+   ]
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "vacation+0.1",
+   "pan": 0.1,
+   "gain": -11
+  },
+  {
+   "file": "../audio/sfx/store_gleam.wav",
+   "at": "vacation+0.4",
+   "pan": 0.1,
+   "gain": -15
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "onemore+0.05",
+   "pan": 0.1,
+   "gain": -12
+  },
+  {
+   "file": "../audio/sfx/whoosh.wav",
+   "at": "good-0.35",
+   "gain": -17
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "good+0.5",
+   "pan": -0.3,
+   "gain": -14
+  },
+  {
+   "file": "../audio/sfx/final_plop.wav",
+   "at": "own-0.02",
+   "pan": -0.1,
+   "gain": -6
+  },
+  {
+   "file": "../audio/sfx/final_jerk.wav",
+   "at": "own+0.38",
+   "gain": -12
+  },
+  {
+   "file": "../audio/sfx/belt.wav",
+   "at": "own+0.45",
+   "to": "END",
+   "loop": true,
+   "gain": -15,
+   "duck": true,
+   "fade": [
+    0.4,
+    0.9
+   ]
+  },
+  {
+   "file": "../audio/sfx/flaps.wav",
+   "at": "own+1.75",
+   "pan": 0.3,
+   "gain": -9
+  },
+  {
+   "file": "../audio/sfx/flaps.wav",
+   "at": "own+2.55",
+   "pan": 0.35,
+   "gain": -6
+  },
+  {
+   "file": "../audio/sfx/duck.wav",
+   "at": "own+2.9",
+   "pan": 0.4,
+   "gain": -15
+  }
+ ],
+ "out": "../out/chapters/final-en.mp4"
+}

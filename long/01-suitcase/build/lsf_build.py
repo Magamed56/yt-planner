@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Сборка глав lost / store / final: времена → 3D → живые картинки → звук и субтитры.
 
-    python3 -I long/01-suitcase/build/lsf_build.py <lost|store|final> [--draft <папка>] [--step times,3d,live,join] [--only имя,имя]
+    python3 -I long/01-suitcase/build/lsf_build.py <lost|store|final> [--draft <папка>] [--step times,3d,live,join] [--only имя,имя] [--lang ru|en]
 
 Без --draft: настоящий голос, 3D 1080p30, клипы в long/01-suitcase/render/, глава в out/chapters/.
 С --draft:   всё складывается в <папку>, 3D 960×540@15, вместо голоса при его отсутствии — заглушка.
@@ -46,7 +46,7 @@ def main():
     ch = a[0]
     opt = {a[i]: a[i + 1] for i in range(1, len(a), 2)}
     steps = opt.get("--step", "times,3d,live,join").split(",")
-    src = EP / "chapters" / f"{ch}-ru.json"
+    src = EP / "chapters" / f"{ch}-{opt.get('--lang', 'ru')}.json"
     C = json.loads(src.read_text(encoding="utf-8"))
     draft = "--draft" in opt
     render = EP / "render"

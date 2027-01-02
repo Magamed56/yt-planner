@@ -95,7 +95,7 @@ def clink(t, level, f=2350):
 
 mix = np.zeros(N)
 end = T["frames"] / FPS
-oven0, crust0, answer0, town0, walk0, door0, joy0 = (S[k][0] for k in ("oven", "crust", "answer", "town", "walk", "door", "joy"))
+oven0, crust0, answer0, town0, walk0, door0, joy0, street0 = (S[k][0] for k in ("oven", "crust", "answer", "town", "walk", "door", "joy", "street"))
 (q0, q1), (h0, h1) = T["quiet"], T["hadith"]
 # пекарня: тихий воздух и печь, в самой печи чуть громче
 bakery = span(0, town0, 0.1, 0.5)
@@ -112,8 +112,14 @@ for k in range(12):
     for at, level in ((k * STEP, -25), ((k * np.pi - 1.35) / (0.97 * np.pi) * STEP, -29)):
         if walk0 + 0.15 < walk0 + at < h0 - 0.12:
             mix += step(walk0 + at, level + rng.uniform(-1.5, 1))
+# концовка: та же улица, Тим идёт один — шаги до его слов и в самом конце
+mix += band(N, 120, 1500, -0.9) * slow(N, 1.3, 0.75) * span(street0 - 0.1, end, 0.5, 0.7) * db(-38)
+for k in range(12):
+    at = street0 + 0.12 + k * STEP
+    if at < end - 0.35:
+        mix += step(at, (-25 if at < street0 + S["street"][2]["say"] - 0.1 else -33) + rng.uniform(-1.5, 1))
 # дом: ровный воздух; после хадиса, в тишине до следующей фразы, — ткань, хруст разломанной лепёшки, пиала
-mix += band(N, 90, 900, -0.8) * slow(N, 0.9, 0.85) * span(door0 + 0.25, end, 0.5, 0.5) * db(-38.5)
+mix += band(N, 90, 900, -0.8) * slow(N, 0.9, 0.85) * span(door0 + 0.25, street0 + 0.2, 0.5, 0.5) * db(-38.5)
 say = joy0 + S["joy"][2]["bread"]                              # слово «Нанды»
 mix += rustle(h1 + 0.22, 0.45, -35, 700, 3500) + crackle(h1 + 0.40, h1 + 0.75, 22, -33, 1800, 7000)
 mix += clink(min(h1 + 1.05, say - 0.45), -36)

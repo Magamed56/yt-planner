@@ -1,0 +1,185 @@
+{
+ "total": 36.233333333333334,
+ "anchors": {
+  "trouble": 0.41,
+  "where": 3.45,
+  "many": 7.13,
+  "then": 8.81,
+  "up": 9.45,
+  "shelf": 10.95,
+  "night": 13.53,
+  "this": 15.03,
+  "robots": 17.27,
+  "number": 24.95,
+  "counted": 26.03,
+  "duck": 26.3,
+  "gave": 28.61,
+  "view": 29.17,
+  "nobody": 31.25,
+  "wakes": 33.97,
+  "END": 36.233,
+  "VOICE_END": 35.73
+ },
+ "captions": [
+  [
+   0.36,
+   1.0,
+   "*One problem:*"
+  ],
+  [
+   1.0,
+   1.96,
+   "the flight isn’t for"
+  ],
+  [
+   1.96,
+   3.4,
+   "another *five hours.*"
+  ],
+  [
+   3.4,
+   4.12,
+   "So where does"
+  ],
+  [
+   4.12,
+   5.4,
+   "the *suitcase* go?"
+  ],
+  [
+   5.4,
+   6.76,
+   "Not on the floor —"
+  ],
+  [
+   6.76,
+   8.76,
+   "there are *thousands* of them."
+  ],
+  [
+   8.76,
+   9.4,
+   "So…"
+  ],
+  [
+   9.4,
+   10.9,
+   "up the *lift,*"
+  ],
+  [
+   10.9,
+   13.48,
+   "onto a *shelf,*"
+  ],
+  [
+   13.48,
+   14.98,
+   "*lights out.*"
+  ],
+  [
+   14.98,
+   15.86,
+   "It’s a *hotel*"
+  ],
+  [
+   15.86,
+   17.22,
+   "for *suitcases!*"
+  ],
+  [
+   17.22,
+   18.18,
+   "*Robot cranes*"
+  ],
+  [
+   18.18,
+   18.82,
+   "tuck each one"
+  ],
+  [
+   18.82,
+   20.18,
+   "into its *own spot*"
+  ],
+  [
+   20.18,
+   22.02,
+   "and *remember* who’s where."
+  ],
+  [
+   22.02,
+   22.9,
+   "In *Singapore,*"
+  ],
+  [
+   22.9,
+   24.02,
+   "one terminal alone"
+  ],
+  [
+   24.02,
+   24.9,
+   "has room for"
+  ],
+  [
+   24.9,
+   25.6,
+   "*twenty-four*"
+  ],
+  [
+   25.6,
+   26.18,
+   "*hundred.*"
+  ],
+  [
+   26.25,
+   27.21,
+   "Did my *duck* get"
+  ],
+  [
+   27.21,
+   28.31,
+   "a room *with a view?*"
+  ],
+  [
+   28.56,
+   29.12,
+   "Sure."
+  ],
+  [
+   29.12,
+   29.6,
+   "A view"
+  ],
+  [
+   29.6,
+   31.2,
+   "of *another suitcase.*"
+  ],
+  [
+   31.2,
+   32.08,
+   "But *nobody* sleeps"
+  ],
+  [
+   32.08,
+   33.12,
+   "through their flight:"
+  ],
+  [
+   33.12,
+   33.92,
+   "when it’s time,"
+  ],
+  [
+   33.92,
+   34.8,
+   "the *crane* comes"
+  ],
+  [
+   34.8,
+   35.88,
+   "with a *wake-up call.*"
+  ]
+ ]
+}

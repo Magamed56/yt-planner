@@ -31,7 +31,7 @@ class Times:
     def __init__(self, chapter, lang="ru", path=None):
         p = Path(path) if path else ROOT / "chapters" / f"{chapter}-{lang}-times.json"
         d = json.loads(p.read_text(encoding="utf-8"))
-        self.a, self.total = d["anchors"], d["total"]
+        self.a, self.total, self.lang = d["anchors"], d["total"], lang
 
     def __call__(self, x):
         if isinstance(x, (int, float)):

@@ -1,0 +1,212 @@
+{
+ "total": 38.733333333333334,
+ "anchors": {
+  "put": 0.3,
+  "theflaps": 2.06,
+  "whap": 2.86,
+  "gone": 3.5,
+  "whereto": 5.02,
+  "behind": 6.54,
+  "london": 9.34,
+  "eleven": 12.3,
+  "first": 14.3,
+  "hunt": 16.7,
+  "digits": 18.94,
+  "ticket": 20.14,
+  "next": 20.94,
+  "sees": 24.46,
+  "yep": 26.14,
+  "theduck": 27.34,
+  "hey": 28.45,
+  "my": 29.33,
+  "here": 30.78,
+  "system": 32.06,
+  "pusher": 33.82,
+  "bam": 34.7,
+  "slides": 35.42,
+  "END": 38.733,
+  "VOICE_END": 37.23
+ },
+ "captions": [
+  [
+   0.25,
+   1.21,
+   "You put your *suitcase*"
+  ],
+  [
+   1.21,
+   2.01,
+   "on the belt."
+  ],
+  [
+   2.01,
+   2.81,
+   "The flaps go —"
+  ],
+  [
+   2.81,
+   3.45,
+   "*whap!*"
+  ],
+  [
+   3.45,
+   4.97,
+   "And it’s *gone.*"
+  ],
+  [
+   4.97,
+   6.49,
+   "*Where to?*"
+  ],
+  [
+   6.49,
+   7.61,
+   "Behind that *wall,*"
+  ],
+  [
+   7.61,
+   8.33,
+   "it takes a *ride*"
+  ],
+  [
+   8.33,
+   9.29,
+   "of its own."
+  ],
+  [
+   9.29,
+   10.65,
+   "At London *Heathrow,*"
+  ],
+  [
+   10.65,
+   11.77,
+   "Terminal *Five* alone"
+  ],
+  [
+   11.77,
+   13.05,
+   "has *eleven miles*"
+  ],
+  [
+   13.05,
+   14.25,
+   "of *belts!*"
+  ],
+  [
+   14.25,
+   15.13,
+   "First stop —"
+  ],
+  [
+   15.13,
+   16.65,
+   "a gate full of *lasers.*"
+  ],
+  [
+   16.65,
+   17.77,
+   "They hunt for the *tag*"
+  ],
+  [
+   17.77,
+   18.89,
+   "from every side:"
+  ],
+  [
+   18.89,
+   19.69,
+   "*ten* digits,"
+  ],
+  [
+   19.69,
+   20.89,
+   "that’s its *ticket.*"
+  ],
+  [
+   20.89,
+   21.61,
+   "And next —"
+  ],
+  [
+   21.61,
+   23.05,
+   "a *CT scanner,*"
+  ],
+  [
+   23.05,
+   24.41,
+   "just like in a hospital."
+  ],
+  [
+   24.41,
+   26.09,
+   "It sees *everything.*"
+  ],
+  [
+   26.09,
+   27.05,
+   "Yep."
+  ],
+  [
+   27.05,
+   28.16,
+   "The *duck,* too."
+  ],
+  [
+   28.4,
+   29.28,
+   "*Hey!*"
+  ],
+  [
+   29.28,
+   30.59,
+   "That’s *my* duck!"
+  ],
+  [
+   30.73,
+   31.13,
+   "And here’s"
+  ],
+  [
+   31.13,
+   32.01,
+   "the *junction.*"
+  ],
+  [
+   32.01,
+   32.89,
+   "The system already"
+  ],
+  [
+   32.89,
+   33.77,
+   "knows the *flight.*"
+  ],
+  [
+   33.77,
+   34.65,
+   "The pusher goes —"
+  ],
+  [
+   34.65,
+   35.37,
+   "*bam!*"
+  ],
+  [
+   35.37,
+   36.09,
+   "and the suitcase"
+  ],
+  [
+   36.09,
+   36.57,
+   "slides onto"
+  ],
+  [
+   36.57,
+   37.38,
+   "its *own line.*"
+  ]
+ ]
+}

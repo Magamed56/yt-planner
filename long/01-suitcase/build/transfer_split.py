@@ -61,7 +61,7 @@ def clock(sec, t, red=0.0, heart=0.0):
 def split(T):
     from transfer_run import Runners
     R = Runners()
-    D = K.Clip(T.render / "transfer-ru-3d.mp4")
+    D = K.Clip(T.render / f"transfer-{T.lang}-3d.mp4")
     zero = T(ORIGIN)
     t0, t_him, t_full, t_late, t_end = T("you-0.1"), T("him-0.1"), T("hruns-0.1"), T("late"), T("late+1.0")
     bt = beats(T)

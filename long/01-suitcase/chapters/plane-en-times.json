@@ -1,0 +1,165 @@
+{
+ "total": 32.13333333333333,
+ "anchors": {
+  "ready": 0.37,
+  "cart": 1.25,
+  "air": 2.13,
+  "jet": 3.65,
+  "big": 5.01,
+  "cont": 6.61,
+  "packed": 7.65,
+  "closed": 8.61,
+  "pushed": 10.31,
+  "small": 12.13,
+  "loader": 14.13,
+  "stacks": 15.57,
+  "hands": 16.85,
+  "one": 17.73,
+  "other": 18.05,
+  "tight": 19.03,
+  "level": 19.93,
+  "tetris": 21.04,
+  "game": 21.36,
+  "only": 22.67,
+  "heavy": 23.15,
+  "there": 24.22,
+  "ours": 25.18,
+  "waves": 25.98,
+  "dont": 28.62,
+  "was": 30.52,
+  "END": 32.133,
+  "VOICE_END": 31.43
+ },
+ "captions": [
+  [
+   0.32,
+   1.2,
+   "The flight’s *ready.*"
+  ],
+  [
+   1.2,
+   2.08,
+   "A *cart,*"
+  ],
+  [
+   2.08,
+   3.6,
+   "some fresh air —"
+  ],
+  [
+   3.6,
+   4.96,
+   "and the *plane!*"
+  ],
+  [
+   4.96,
+   5.92,
+   "On *big* jets,"
+  ],
+  [
+   5.92,
+   6.56,
+   "bags go in"
+  ],
+  [
+   6.56,
+   7.6,
+   "by the *container:*"
+  ],
+  [
+   7.6,
+   8.56,
+   "packed early,"
+  ],
+  [
+   8.56,
+   10.26,
+   "*closed up,*"
+  ],
+  [
+   10.26,
+   12.08,
+   "*rolled in.*"
+  ],
+  [
+   12.08,
+   13.12,
+   "*Small* planes do it"
+  ],
+  [
+   13.12,
+   14.08,
+   "the honest way."
+  ],
+  [
+   14.08,
+   14.72,
+   "A *loader*"
+  ],
+  [
+   14.72,
+   15.52,
+   "climbs inside"
+  ],
+  [
+   15.52,
+   16.8,
+   "and stacks the suitcases"
+  ],
+  [
+   16.8,
+   17.68,
+   "*by hand.*"
+  ],
+  [
+   17.68,
+   18.98,
+   "Side by side."
+  ],
+  [
+   18.98,
+   19.88,
+   "*Tight.*"
+  ],
+  [
+   19.88,
+   20.99,
+   "*Level.*"
+  ],
+  [
+   20.99,
+   22.62,
+   "It’s *Tetris!*"
+  ],
+  [
+   22.62,
+   23.85,
+   "Just *heavier.*"
+  ],
+  [
+   24.17,
+   25.13,
+   "*There it is!*"
+  ],
+  [
+   25.13,
+   25.93,
+   "Ours!"
+  ],
+  [
+   25.93,
+   27.47,
+   "It’s *waving* at me!"
+  ],
+  [
+   28.57,
+   30.47,
+   "Suitcases *don’t wave.*"
+  ],
+  [
+   30.47,
+   31.58,
+   "That was the *tag.*"
+  ]
+ ]
+}
