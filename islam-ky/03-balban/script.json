@@ -2,76 +2,104 @@
   "id": "ky-balban",
   "title": "Чыныгы балбан ким?",
   "title_ru": "Кто настоящий богатырь?",
-  "queue_before": "mandarin",
   "sources": {
     "bukhari-6114": {
       "ref": "Сахих аль-Бухари, №6114 (Муслим, №2609)",
       "grade": "сахих",
       "url": "https://hadeethenc.com/ky/browse/hadith/5351"
+    },
+    "abudawud-4782": {
+      "ref": "Сунан Абу Дауд, №4782",
+      "grade": "сахих (аль-Албани)",
+      "url": "https://sunnah.com/abudawud:4782"
     }
   },
-  "source_line": "Сахих аль-Бухари • №6114",
-  "story": "Тапчан во дворе, Арди и Тим борются на руках. Тим побеждает, рука Арди задевает пиалу — айран летит Тиму на рубашку и очки. Кулак Тима сжат. После хадиса кулак медленно разжимается, Тим вытирает очки. Арди поднимает его руку, как судья.",
-  "imam": {
-    "ky": "Хадисте «күчтүү адам» делген. Акырында өз сөзүбүз катары «чыныгы балбан» десек болобу?",
-    "ru": "В хадисе сказано «сильный». Можно ли в конце от себя сказать «настоящий богатырь»?"
-  },
+  "source_line": "аль-Бухари • №6114, Абу Дауд • №4782",
+  "story": "Тим поднимает две дыни и хвастается. Сестрёнка Арди задевает стакан, сок летит на его рисунок. Тим сжимает кулаки, садится, ложится на ковёр. Сестрёнка ложится рядом.",
+  "imam": [
+    {
+      "ky": "Эки хадисти бир роликте айтсак болобу?",
+      "ru": "Можно ли привести два хадиса в одном ролике?"
+    },
+    {
+      "ky": "Хадисте «күчтүү адам» делген. Өз сөзүбүз катары «балбан» десек болобу?",
+      "ru": "В хадисе «сильный». Можно ли от себя говорить «богатырь»?"
+    }
+  ],
   "scenes": [
     {
       "scene": 1,
       "speaker": "second",
-      "emotion": "triumphant and playful after winning at arm wrestling",
-      "text": "Жеңдим! Арди, айтчы, чыныгы балбан ким?",
-      "ru": "Победил! Арди, скажи, кто настоящий богатырь?",
-      "kind": "question"
+      "emotion": "proud and playful, lifting something heavy",
+      "text": "Арди, чыныгы балбан ким? Мен!",
+      "ru": "Арди, кто настоящий богатырь? Я!"
     },
     {
       "scene": 2,
-      "speaker": "main",
-      "emotion": "startled and sorry, he has just knocked over a bowl of ayran",
-      "text": "Ой! Тим, кечир, байкабай калдым!",
-      "ru": "Ой! Тим, прости, я не заметил!"
+      "speaker": "sister",
+      "emotion": "frightened, very sorry",
+      "text": "Ой… Тим, кечирчи…",
+      "ru": "Ой… Тим, прости…"
     },
     {
       "scene": 3,
       "speaker": "second",
       "emotion": "holding back anger, slow, through his teeth, not shouting",
-      "text": "Менин… жаңы… көйнөгүм!",
-      "ru": "Моя… новая… рубашка!"
+      "text": "Менин… сүрөтүм! Үч күн тарткам!",
+      "ru": "Мой… рисунок! Три дня рисовал!"
     },
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then a short pause",
-      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, мындай деген.",
-      "ru": "Пророк наш Мухаммад, да благословит его Аллах и приветствует, сказал:",
-      "kind": "retelling",
-      "source": "bukhari-6114"
+      "emotion": "calm, encouraging, standing beside him",
+      "text": "Тим, чыныгы күрөш азыр башталды.",
+      "ru": "Тим, настоящая борьба началась сейчас."
     },
     {
       "scene": 5,
       "speaker": "main",
-      "emotion": "thoughtful, gentle, unhurried, every phrase clear",
-      "text": "Күрөштө башкаларды жыккан адам күчтүү эмес. Чыныгы күчтүү адам — ачууланганда өзүн кармай алган адам.",
-      "ru": "силён не тот, кто валит других в борьбе. По-настоящему силён тот, кто владеет собой в гневе.",
+      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: күчтүү адам — башкаларды жыккан эмес, ачууланганда өзүн кармай алган адам.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: силён не тот, кто валит других, а тот, кто владеет собой в гневе.",
       "kind": "retelling",
       "source": "bukhari-6114"
     },
     {
       "scene": 6,
-      "speaker": "second",
-      "emotion": "he breathes out, relaxes and smiles at himself",
-      "text": "Сени жеңүү оңой болду. Өзүмдү араң жеңдим!",
-      "ru": "Тебя победить было легко. Себя еле победил!"
+      "speaker": "main",
+      "emotion": "gentle advice, unhurried",
+      "text": "Дагы үйрөткөн: ачууң келсе — отур, өтпөсө — жат.",
+      "ru": "Ещё учил: разозлился — сядь, не прошло — ляг.",
+      "kind": "retelling",
+      "source": "abudawud-4782"
     },
     {
       "scene": 7,
-      "speaker": "main",
-      "emotion": "proud of his friend, warm and bright",
-      "text": "Мына, чыныгы балбан!",
-      "ru": "Вот он, настоящий богатырь!",
-      "kind": "author"
+      "speaker": "sister",
+      "emotion": "curious whisper",
+      "text": "Эмне кылып жатасың?",
+      "ru": "Что ты делаешь?"
+    },
+    {
+      "scene": 8,
+      "speaker": "second",
+      "emotion": "puffing, serious",
+      "text": "Күрөшүп жатам.",
+      "ru": "Борюсь."
+    },
+    {
+      "scene": 9,
+      "speaker": "sister",
+      "emotion": "curious, surprised",
+      "text": "Ким менен?",
+      "ru": "С кем?"
+    },
+    {
+      "scene": 10,
+      "speaker": "second",
+      "emotion": "dry, then slowly smiling",
+      "text": "Өзүм менен. Жеңип калдым окшойт.",
+      "ru": "С собой. Кажется, победил."
     }
-  ],
-  "variants": []
+  ]
 }

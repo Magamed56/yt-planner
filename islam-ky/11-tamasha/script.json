@@ -1,0 +1,80 @@
+{
+  "id": "ky-tamasha",
+  "title": "Тамашалап калп айтса болобу?",
+  "title_ru": "Можно ли соврать в шутку?",
+  "sources": {
+    "abudawud-4990": {
+      "ref": "Сунан Абу Дауд, №4990",
+      "grade": "хасан (аль-Албани)",
+      "url": "https://sunnah.com/abudawud:4990"
+    }
+  },
+  "source_line": "Абу Дауд • №4990",
+  "story": "Тим висит на яблоне вниз головой и зовёт на помощь, но сегодня он уже трижды обманул. Арди приставляет лестницу. В конце за спиной Тима правда стоит телёнок.",
+  "imam": [
+    {
+      "ky": "«Вайл» деген сөздү «кайгы болсун» деп которсок туурабы?",
+      "ru": "Верно ли передать «вайль» словами «кайгы болсун» («горе»)?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "upside down on a tree, calling for help, comic but sincere",
+      "text": "Жардам бергиле! Бул тамаша эмес!",
+      "ru": "Помогите! Это не шутка!"
+    },
+    {
+      "scene": 2,
+      "speaker": "main",
+      "emotion": "telling the viewer, with a light smile",
+      "text": "Бүгүн Тим үч жолу алдады. Эми ага ким ишенет?",
+      "ru": "Сегодня Тим обманул три раза. Кто ему теперь поверит?"
+    },
+    {
+      "scene": 3,
+      "speaker": "main",
+      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, serious",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: элди күлдүрүш үчүн калп сүйлөгөн адамга кайгы болсун. Муну үч жолу кайталаган.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: горе тому, кто говорит ложь, чтобы рассмешить людей. Повторил это трижды.",
+      "kind": "retelling",
+      "source": "abudawud-4990"
+    },
+    {
+      "scene": 4,
+      "speaker": "second",
+      "emotion": "disappointed, sincere question",
+      "text": "Анда такыр тамашалабайлыбы?",
+      "ru": "Тогда совсем не шутить?"
+    },
+    {
+      "scene": 5,
+      "speaker": "main",
+      "emotion": "warm, simple",
+      "text": "Тамашала. Бирок калп кошпой.",
+      "ru": "Шути. Только без вранья."
+    },
+    {
+      "scene": 6,
+      "speaker": "main",
+      "emotion": "calm, as if by the way",
+      "text": "Тим, артыңда музоо турат.",
+      "ru": "Тим, за тобой телёнок."
+    },
+    {
+      "scene": 7,
+      "speaker": "second",
+      "emotion": "laughing, not believing",
+      "text": "Ха-ха! Жакшы тамаша!",
+      "ru": "Ха-ха! Хорошая шутка!"
+    },
+    {
+      "scene": 8,
+      "speaker": "main",
+      "emotion": "dry, short pause before it",
+      "text": "Мен чын айттым.",
+      "ru": "Я сказал правду."
+    }
+  ]
+}

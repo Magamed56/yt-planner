@@ -34,6 +34,11 @@ const SPEAKERS = {
     voice: "Puck",
     style: "Speak like a real person in a spontaneous everyday conversation with a close friend. Warm, natural, expressive and emotionally engaging. Vary pitch, speed and intensity naturally, with a smiling voice. Brisk conversational pace. Avoid robotic rhythm, exaggerated acting and commercial announcer delivery. Read only the provided script.",
   },
+  // Младшая сестра Тима — только кыргызский канал (владелец, 02.01.2027: «если голос сестры нужен, её тоже можешь озвучить»).
+  sister: {
+    voice: "Leda",
+    style: "Speak like a lively little girl talking to her big brother at home. Light, clear, childlike voice, sincere emotions, natural conversational rhythm. Avoid exaggerated acting. Read only the provided script.",
+  },
 };
 const VOICE = SPEAKERS.main.voice;
 const STYLE = SPEAKERS.main.style;

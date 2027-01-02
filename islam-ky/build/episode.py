@@ -38,7 +38,7 @@ def check(ep):
                 for m in re.finditer(rf"\b{p}\b", t):
                     if not re.match(rf"[\s,(]*{PROFILE['prophets_formula']}", t[m.end():]):
                         bad.append(f"{where}: после «{p}» нет «{PROFILE['prophets_formula']}» (если это имя пророка)")
-        if re.search(r"Аллах|Пайгамбар|хадис|аят|сүрө|сооп|садака|күнөө|бейиш|тозок", s["text"], re.I) and "kind" not in s:
+        if re.search(r"Аллах|Пайгамбар|хадис|аят|сүрө(?!т)|сооп|садака|күнөө|бейиш|тозок", s["text"], re.I) and "kind" not in s:
             bad.append(f"реплика {n}: религиозные слова без пометки kind (question | retelling | quote | author)")
         if s.get("kind") in ("retelling", "quote") and s.get("source") not in sources:
             bad.append(f"реплика {n}: нет источника")

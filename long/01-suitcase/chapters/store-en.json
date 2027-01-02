@@ -238,7 +238,7 @@
   {
    "file": "../audio/sfx/whoosh.wav",
    "at": "you-0.1",
-   "gain": -15
+   "gain": -27
   },
   {
    "file": "../audio/sfx/duck.wav",

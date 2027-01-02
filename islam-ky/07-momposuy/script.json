@@ -1,0 +1,82 @@
+{
+  "id": "ky-momposuy",
+  "title": "«Кел, момпосуй берем!» — бул да калппы?",
+  "title_ru": "«Иди, конфету дам!» — это тоже ложь?",
+  "sources": {
+    "abudawud-4991": {
+      "ref": "Сунан Абу Дауд, №4991",
+      "grade": "хасан (аль-Албани)",
+      "url": "https://sunnah.com/abudawud:4991"
+    }
+  },
+  "source_line": "Абу Дауд • №4991",
+  "story": "Тим в гостях у Арди зовёт его сестрёнку конфетой, ладонь пустая. После хадиса отдаёт свою последнюю. Сестра делит её пополам и зовёт Тима теми же словами: её ладонь не пустая.",
+  "imam": [
+    {
+      "ky": "Хадистин санады жөнүндө ар түрдүү пикир бар. Аны айтсак болобу?",
+      "ru": "О цепочке этого хадиса есть разные мнения. Можно ли его приводить?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "cheerful, calling a little girl over",
+      "text": "Кел, момпосуй берем!",
+      "ru": "Иди, конфету дам!"
+    },
+    {
+      "scene": 2,
+      "speaker": "sister",
+      "emotion": "hopeful, then puzzled",
+      "text": "Кана момпосуй?",
+      "ru": "А где конфета?"
+    },
+    {
+      "scene": 3,
+      "speaker": "main",
+      "emotion": "gentle, not scolding, a real question",
+      "text": "Тим, бул да калп болуп калбайбы?",
+      "ru": "Тим, а это не получается ложь?"
+    },
+    {
+      "scene": 4,
+      "speaker": "second",
+      "emotion": "carefree, excusing himself",
+      "text": "Жөн эле айттым да! Келсин деп.",
+      "ru": "Да я просто так сказал! Чтобы пришла."
+    },
+    {
+      "scene": 5,
+      "speaker": "main",
+      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "text": "Бир эне баласын ушинтип чакырган. Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, андан: «Эмне бермек элең?» — деп сураган.",
+      "ru": "Одна мать так позвала ребёнка. Пророк наш Мухаммад ﷺ спросил её: «Что ты хотела дать?»",
+      "kind": "retelling",
+      "source": "abudawud-4991"
+    },
+    {
+      "scene": 6,
+      "speaker": "main",
+      "emotion": "thoughtful, unhurried",
+      "text": "Эне: «Курма», — деген. Ошондо ага: «Эч нерсе бербесең, сага бир калп жазылмак», — деген.",
+      "ru": "Мать сказала: «Финик». Тогда он сказал ей: «Если бы ты ничего не дала, тебе записали бы одну ложь».",
+      "kind": "retelling",
+      "source": "abudawud-4991"
+    },
+    {
+      "scene": 7,
+      "speaker": "second",
+      "emotion": "quiet, a little ashamed, giving away his last candy",
+      "text": "Мә, ал… Акыркысы.",
+      "ru": "На, возьми… Последняя."
+    },
+    {
+      "scene": 8,
+      "speaker": "sister",
+      "emotion": "bright and happy, calling him back",
+      "text": "Тим! Кел, момпосуй берем!",
+      "ru": "Тим! Иди, конфету дам!"
+    }
+  ]
+}

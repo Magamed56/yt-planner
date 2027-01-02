@@ -1,5 +1,434 @@
 [
   {
+    "id": "ky-a",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "gentle, not scolding, a real question",
+        "text": "Тим, бул да калп болуп калбайбы?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Бир эне баласын ушинтип чакырган. Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, андан: «Эмне бермек элең?» — деп сураган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "thoughtful, unhurried",
+        "text": "Эне: «Курма», — деген. Ошондо ага: «Эч нерсе бербесең, сага бир калп жазылмак», — деген."
+      },
+      {
+        "speaker": "main",
+        "emotion": "friendly, smiling",
+        "text": "Көз тийбесин деп жатасыңбы?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, үйрөткөн: бир тууганыңдан өзүңө жаккан нерсени көрсөң, ага береке тиле."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, simple",
+        "text": "Мисалы: «Аллах береке берсин!»"
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused, kind",
+        "text": "Мә, ал. Жарымы сага."
+      },
+      {
+        "speaker": "main",
+        "emotion": "friendly, asking in the middle of packing",
+        "text": "Тим, үч күнгө кетип жатабыз. Мышыгыңа ким тамак берет?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm, each short phrase separate",
+        "text": "Эшик жабык. Терезе жабык. Кайдан табат?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then quiet and sad",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял мышыкты камап койгон. Тамак да, суу да берген эмес, коё да берген эмес. Мышык өлүп калган. Ошол үчүн аял жазаланган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "quiet, warm",
+        "text": "Мышык айта албайт. Ал сени күтөт."
+      },
+      {
+        "speaker": "main",
+        "emotion": "smiling",
+        "text": "А сенчи?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт."
+      },
+      {
+        "speaker": "main",
+        "emotion": "almost a whisper, sincere, alone at night",
+        "text": "Аллахым, Тимдин жүрөгүн кубант."
+      }
+    ]
+  },
+  {
+    "id": "ky-t1",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "cheerful, calling a little girl over",
+        "text": "Кел, момпосуй берем!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "carefree, excusing himself",
+        "text": "Жөн эле айттым да! Келсин деп."
+      },
+      {
+        "speaker": "second",
+        "emotion": "quiet, a little ashamed, giving away his last candy",
+        "text": "Мә, ал… Акыркысы."
+      },
+      {
+        "speaker": "second",
+        "emotion": "delighted, admiring",
+        "text": "Арди, велосипедиң кандай сонун! Тфү-тфү-тфү!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sincere question",
+        "text": "Ооба! Башкача кантип айтам?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "happy, faster and faster, then slowing down at the last words, looking at food",
+        "text": "Аллах береке берсин! Велосипедиңе да! Мышыкка да! Самсаңа да…"
+      },
+      {
+        "speaker": "second",
+        "emotion": "with a full mouth, sincerely grateful",
+        "text": "Аллах береке берсин!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "careless, chewing",
+        "text": "Ал… өзү бир нерсе табат да!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "alarmed, shouting to the driver",
+        "text": "Токтоткула! Машинаны токтоткула!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "happy and tender, then suddenly puzzled",
+        "text": "Кел, сен да барасың! Ой… Самсам кана?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sincere evening question",
+        "text": "Арди, дуба кылганда адегенде кимге тилейсиң?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "dreamy, excited, three separate wishes",
+        "text": "Өзүмө! Велосипед! Кызыл!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sly pause, then cheerful",
+        "text": "Анда… Ардиге велосипед! Кызыл!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "moved, very quiet, almost a whisper",
+        "text": "Аллахым… Ардинин жүрөгүн да кубант."
+      },
+      {
+        "speaker": "second",
+        "emotion": "proud and playful, lifting something heavy",
+        "text": "Арди, чыныгы балбан ким? Мен!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "holding back anger, slow, through his teeth, not shouting",
+        "text": "Менин… сүрөтүм! Үч күн тарткам!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "puffing, serious",
+        "text": "Күрөшүп жатам."
+      },
+      {
+        "speaker": "second",
+        "emotion": "dry, then slowly smiling",
+        "text": "Өзүм менен. Жеңип калдым окшойт."
+      }
+    ]
+  },
+  {
+    "id": "ky-sis",
+    "language": "ky-KG",
+    "styles": {
+      "sister": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a lively little girl talking to two older boys at home: her brother and his best friend. Light, clear, high and childlike voice, sincere emotions, natural conversational rhythm. Avoid Russian accent and exaggerated acting. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "sister",
+        "emotion": "hopeful, then puzzled",
+        "text": "Кана момпосуй?"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "bright and happy, calling him back",
+        "text": "Тим! Кел, момпосуй берем!"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "frightened, very sorry",
+        "text": "Ой… Тим, кечирчи…"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "curious whisper",
+        "text": "Эмне кылып жатасың?"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "curious, surprised",
+        "text": "Ким менен?"
+      }
+    ]
+  },
+  {
+    "id": "ky-b",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "calm, encouraging, standing beside him",
+        "text": "Тим, чыныгы күрөш азыр башталды."
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: күчтүү адам — башкаларды жыккан эмес, ачууланганда өзүн кармай алган адам."
+      },
+      {
+        "speaker": "main",
+        "emotion": "gentle advice, unhurried",
+        "text": "Дагы үйрөткөн: ачууң келсе — отур, өтпөсө — жат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "telling the viewer, with a light smile",
+        "text": "Бүгүн Тим үч жолу алдады. Эми ага ким ишенет?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, serious",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: элди күлдүрүш үчүн калп сүйлөгөн адамга кайгы болсун. Муну үч жолу кайталаган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, simple",
+        "text": "Тамашала. Бирок калп кошпой."
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm, as if by the way",
+        "text": "Тим, артыңда музоо турат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "dry, short pause before it",
+        "text": "Мен чын айттым."
+      },
+      {
+        "speaker": "main",
+        "emotion": "kind, looking at the dog",
+        "text": "Карачы, ал да суусап турат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял суусап өлүп бараткан итти көргөн. Бут кийимин жоолугуна байлап, кудуктан суу алып берген."
+      },
+      {
+        "speaker": "main",
+        "emotion": "quiet, heartfelt",
+        "text": "Ошол үчүн Аллах анын күнөөсүн кечирген."
+      },
+      {
+        "speaker": "main",
+        "emotion": "trying not to laugh, two short phrases",
+        "text": "Тим… Идиш бар. Суу да бар."
+      }
+    ]
+  },
+  {
+    "id": "ky-t2",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "upside down on a tree, calling for help, comic but sincere",
+        "text": "Жардам бергиле! Бул тамаша эмес!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "disappointed, sincere question",
+        "text": "Анда такыр тамашалабайлыбы?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "laughing, not believing",
+        "text": "Ха-ха! Жакшы тамаша!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "hot, tired, really hesitating",
+        "text": "Бир ууртам суу калды. Өзүм ичейинби же итке берейинби?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "suddenly determined, generous",
+        "text": "Мә! Менин бут кийимимден ич!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "confident, a little proud",
+        "text": "Мен Аллахка тобокел кылдым!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sudden alarm, running after it",
+        "text": "Ой! Велосипедим! Токто!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "very proud, out of breath",
+        "text": "Байладым! Жети чынжыр менен!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sincere question",
+        "text": "Арди, чыныгы банкрот ким? Акчасы жок адамбы?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sudden worry",
+        "text": "Токто! Азаматтын калеми менде калыптыр!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "back again, out of breath, puzzled",
+        "text": "Азамат «меники эмес» дейт. Анда кимдики?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "embarrassed, sincere",
+        "text": "Кечирип кой!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "doubting, shrugging",
+        "text": "Арди, бул көчөт беш жылдан кийин гана мөмө берет. Отургуздук эмне, отургузбадык эмне?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "amazed, sincere",
+        "text": "Ошондо да?! Мөмөсүн ким жейт?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "proud, impatient",
+        "text": "Отургуздум! Алма качан чыгат?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "thinking, then decided",
+        "text": "Анда… күтөм."
+      }
+    ]
+  },
+  {
+    "id": "ky-c",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "surprised, friendly",
+        "text": "Тим, велосипедиңди эмнеге байлаган жоксуң?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммаддан, саллаллаху алейхи ва саллам, бир киши сураган: «Төөмдү байлап тобокел кылайынбы же бош коюппу?»"
+      },
+      {
+        "speaker": "main",
+        "emotion": "clear and simple",
+        "text": "Жооп мындай болгон: «Байла, анан тобокел кыл»."
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm, dry humor",
+        "text": "Ачкычы кайда?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: банкрот — кыяматка намазы, орозосу, зекети менен келген адам."
+      },
+      {
+        "speaker": "main",
+        "emotion": "serious, each part separate",
+        "text": "Бирок бирөөнү сөккөн, бирөөгө жалаа жапкан, бирөөнүн акысын жеген. Анын соопторун ошолорго бөлүп беришет."
+      },
+      {
+        "speaker": "main",
+        "emotion": "dry, one word, short pause before it",
+        "text": "Меники."
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: кыямат болоюн деп калса да, колуңда көчөт болсо, үлгүрсөң — отургуз."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, certain",
+        "text": "Сен отургуз. Калганы — Аллахтан."
+      },
+      {
+        "speaker": "main",
+        "emotion": "dry, calm",
+        "text": "Беш жылдан кийин."
+      }
+    ]
+  },
+  {
     "id": "ky-nan-final",
     "language": "ky-KG",
     "styles": {
