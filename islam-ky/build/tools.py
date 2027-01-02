@@ -113,3 +113,33 @@ def graft(pic, donor, src, dst, rx, ry, blur=7):
     out = pic.copy()
     out.paste(Image.fromarray(K.u8(a)), (dst[0] - w, dst[1] - h), m)
     return out
+
+
+def soft(a, sigma):
+    """Гауссово размытие массива float."""
+    x = np.arange(-int(sigma * 2.5), int(sigma * 2.5) + 1)
+    g = np.exp(-(x / sigma) ** 2 / 2)
+    g /= g.sum()
+    for ax in (0, 1):
+        a = np.apply_along_axis(lambda v: np.convolve(np.pad(v, len(x) // 2, mode="edge"), g, "valid"), ax, a)
+    return a
+
+
+def adopt(pic, donor, src, dst, rx, ry, scale=1.0, rot=0.0, blur=7):
+    """Как graft, но кусок donor можно уменьшить (scale) и повернуть (rot°, по часовой), а цвет подгоняется плавно по всему краю,
+    поэтому подходит и картинка с другим светом. rx, ry — размер в точках pic. → новая картинка."""
+    w, h = rx * 2 + blur * 2, ry * 2 + blur * 2
+    c, s = math.cos(math.radians(rot)) / scale, math.sin(math.radians(rot)) / scale
+    a = donor.transform((2 * w, 2 * h), Image.AFFINE, (c, s, src[0] - c * w - s * h, -s, c, src[1] + s * w - c * h), Image.BICUBIC)
+    a = np.asarray(a.convert("RGB"), np.float32)
+    b = np.asarray(pic.crop((dst[0] - w, dst[1] - h, dst[0] + w, dst[1] + h)).convert("RGB"), np.float32)
+    Y, X = np.mgrid[-h:h, -w:w].astype(np.float32)
+    d = np.hypot(X / rx, Y / ry)
+    ring = np.exp(-((d - 1.02) / 0.10) ** 2)
+    far = max(rx, ry) * 0.45
+    k = np.dstack([soft(np.log((b[..., i] + 6) / (a[..., i] + 6)) * ring, far) / (soft(ring, far) + 1e-6) for i in range(3)])
+    a = (a + 6) * np.exp(np.clip(k, -0.7, 0.7)) - 6
+    m = Image.fromarray(K.u8((d < 1) * 255.0)).filter(ImageFilter.GaussianBlur(blur))
+    out = pic.copy()
+    out.paste(Image.fromarray(K.u8(a)), (dst[0] - w, dst[1] - h), m)
+    return out

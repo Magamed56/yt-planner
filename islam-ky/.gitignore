@@ -9,4 +9,15 @@
 13-too/frames/*.png
 14-bankrot/frames/*.png
 15-kochot/frames/*.png
+serial/frames/*.png
+20-duba-istoriya/frames/*.png
+21-sazhenec/frames/*.png
+22-konfeta/frames/*.png
+23-bankrot/frames/*.png
+24-silach/frames/*.png
+25-sobaka/frames/*.png
+26-tfu/frames/*.png
+27-koshka/frames/*.png
+28-shutka/frames/*.png
+29-verblyud/frames/*.png
 !*/frames/*-mask.png
