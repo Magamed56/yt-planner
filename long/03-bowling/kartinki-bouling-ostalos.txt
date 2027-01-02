@@ -1,0 +1,102 @@
+БОУЛИНГ — что осталось дорисовать: 2 правки + 14 новых
+
+Все ГОРИЗОНТАЛЬНЫЕ 16:9, 1920×1080. Рисуй по порядку. В скобках — какую картинку приложить. b04-rail.png сначала исправь, потом рисуй b06 и b07: они делаются из неё. b03b теперь делается из b03a.
+Проверяй: пять пальцев, нет букв и цифр, у «правок» голова и фон не сдвинулись.
+Имена файлов оставляй как здесь.
+
+
+========================================
+b04-rail.png — ПРАВКА: по тексту «руки в карманах», а друг держится за перила
+(приложи готовую b04-rail.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and everything else exactly the same, so that both images can be switched without any shift; change only this: both hands of the ginger friend are now deep in the front pockets of his jeans, no hands on the rail; he still leans forward over the rail as far as he can, nose first. The mechanic and the dark-haired boy do not change at all.
+
+========================================
+b03a-legs-up.png — НОВАЯ: тот же мальчишка поджал ноги — летит шар! (b03-pinboy.png хорошая, она остаётся: ноги вниз → ноги вверх)
+(приложи готовую b03-pinboy.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and everything else exactly the same, so that both images can be switched without any shift; change only this: the boy has quickly pulled both knees up high to his chest, the soles of his shoes now rest on the edge of the ledge, no feet hang down any more; his right hand still holds his cap, his left hand still holds the edge of the ledge; eyes wide, excited, mouth open in a happy gasp. His head stays in the same place. Correct hands: five fingers on every hand.
+
+========================================
+b01b-hall-open.png — тот же кадр, рот ОТКРЫТ
+(приложи готовую b01-hall.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the boy's mouth is now open, as if saying “ah”; the eyes stay open.
+
+========================================
+b01c-hall-blink.png — тот же кадр, глаза ЗАКРЫТЫ (для моргания)
+(приложи готовую b01-hall.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: both eyes of the boy are now naturally closed, as in a normal blink, eyebrows relaxed; the mouth stays closed.
+
+========================================
+b03b-pingirl.png — тот же кадр: на полке девочка — это прабабушка Роза в четырнадцать лет (старая фотография из финала)
+(приложи готовую b03a-legs-up.png и h00-heroes.png)
+========================================
+Edit the first attached image. Keep the camera, framing, background, lighting, the ledge and everything else exactly the same, so that both images can be switched without any shift; change only this: instead of the boy there is a girl of about fourteen in the same place, of the same size and in the same pose, knees pulled up high. It is the great-grandmother from the second attached image when she was young: the same face shape, freckles and small gap between the two front teeth, messy ginger curls tied with a light ribbon; checked shirt with rolled-up sleeves, rolled-up jeans, light canvas shoes. Her right hand holds the edge of the ledge, her left hand rests on her knees; she looks straight into the camera with a wide happy smile that shows the gap between her teeth. Correct hands: five fingers on every hand.
+
+========================================
+b05b-corridor-open.png — тот же кадр, рот ОТКРЫТ
+(приложи готовую b05-corridor.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the boy's mouth is now open, as if saying “ah”; the eyes stay open.
+
+========================================
+b05c-corridor-blink.png — тот же кадр, глаза ЗАКРЫТЫ (для моргания)
+(приложи готовую b05-corridor.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: both eyes of the boy are now naturally closed, as in a normal blink, eyebrows relaxed; the mouth stays closed.
+
+========================================
+b06-told-you.png — «Держит! Я же говорил!»: друг торжествует
+(приложи готовую b04-rail.png)
+========================================
+Service corridor behind a bowling hall: plain dark grey walls, one warm work lamp at the upper left, a plain waist-high steel safety rail behind him. Close medium shot from the waist up, in the centre: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); triumphant, mouth wide open in a proud shout, the gap between his front teeth visible; his right index finger points straight up, his left hand lies flat on his own chest. Nobody else. No bowling balls, no pins, no lanes and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b07-twenty.png — «Их двадцать! А я один!»: друг маленький, вид сверху
+(приложи готовую b04-rail.png)
+========================================
+High camera looking steeply down at a plain dark grey concrete floor with a soft round pool of warm light. In the middle of the light, small in the frame, full body: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); he looks up into the camera, both hands on his head, fingers in his curls, mouth open, eyes huge, overwhelmed. A wide ring of empty dark floor around him. Nobody else. No bowling balls, no pins, no lanes and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b08-string.png — «Верёвочка!»: друг нашёл шнурок
+(приложи готовую b06-told-you.png)
+========================================
+Plain dark blue background, one soft warm light from the upper left. Close medium shot from the waist up, left of centre: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); one thin white cord hangs straight down from above the frame and ends in front of his face; he holds the end of the cord between the thumb and index finger of his right hand; his left index finger points up along the cord; eyes sparkling, mouth open in a delighted shout. Nobody else. No bowling balls, no pins, no lanes and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b09-number-six.png — «Шестая виновата?! Где она?»: друг высматривает виноватую
+(приложи готовую b02-holding.png — место, и h00-heroes.png — одежда)
+========================================
+Cosy bowling hall in the evening: warm wood panelling, a row of simple cream-coloured seats, soft amber ceiling lights, light polished wooden floor. Medium shot. In the centre: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); he kneels on one knee on a seat and looks out over its back like a sailor on the lookout, his right hand flat above his glasses as a visor, his left hand on the back of the seat; stern detective face, mouth open. Behind him on the left, slightly out of focus: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; plain mustard-yellow crew-neck T-shirt with short sleeves, bare forearms, plain dark navy-blue trousers without stripes, flat two-tone bowling shoes in navy and cream); arms crossed, mouth closed, trying not to laugh. No bowling balls, no pins, no lanes and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b10-release.png — бросок: шар только что ушёл из руки
+(приложи готовую b02-holding.png)
+========================================
+Cosy bowling hall in the evening: warm wood panelling, a row of simple cream-coloured seats, soft amber ceiling lights, light polished wooden floor. Low camera in front of him, looking back at the hall. In the centre, full body: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); he has just rolled a ball towards the camera and is frozen in the follow-through: left knee bent in front, right leg stretched back, right arm swung forward and up with an open empty hand, left arm out to the side for balance; total concentration, tip of the tongue between his lips. Both feet are behind a thin straight black line on the floor. The floor in front of the line is empty shiny wood. Nobody else. No bowling balls, no pins and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b11-fall.png — «Падай, падай!»: все смотрят на качающуюся кеглю
+(приложи готовую b02-holding.png — место, и h00-heroes.png — одежда)
+========================================
+Cosy bowling hall in the evening: warm wood panelling, a row of simple cream-coloured seats, soft amber ceiling lights, light polished wooden floor. Close medium shot from the front, in the centre: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); he crouches, both fists pressed under his chin, eyes huge, staring just past the camera, mouth open, begging. Behind him, slightly out of focus: on the left the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; plain mustard-yellow crew-neck T-shirt with short sleeves, bare forearms, plain dark navy-blue trousers without stripes, flat two-tone bowling shoes in navy and cream); he bites his lip, both hands on his head; on the right the great-grandmother (tiny cheerful woman of eighty-eight, short curly silver-white hair, freckles, deep smile wrinkles, a small gap between her two front teeth; soft lavender cardigan over a white blouse, light grey trousers, flat two-tone bowling shoes in lavender and white); she calmly drinks through a straw from a plain white paper cup in her right hand, her left hand in her cardigan pocket. No bowling balls, no pins, no lanes and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b12-slide.png — заступ: друг перелетел черту и едет по маслу, «Но она же упала!»
+(приложи готовую b10-release.png — место, и h00-heroes.png — одежда)
+========================================
+Cosy bowling hall in the evening: warm wood panelling, a row of simple cream-coloured seats, soft amber ceiling lights, light polished wooden floor. Low camera looking back at the hall. In front, in the centre, full body: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); he sits on very shiny wet-looking wooden floor and slides towards the camera on the seat of his jeans, legs forward, soles of the shoes to the camera, glasses crooked; his right arm points back over his shoulder with the thumb, his left hand is spread in protest, mouth open, offended. A thin straight black line crosses the floor two metres behind him. Behind the line on the left: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; plain mustard-yellow crew-neck T-shirt with short sleeves, bare forearms, plain dark navy-blue trousers without stripes, flat two-tone bowling shoes in navy and cream); he covers his eyes with his right hand, his left arm hangs down, mouth closed. Behind the line on the right: the great-grandmother (tiny cheerful woman of eighty-eight, short curly silver-white hair, freckles, deep smile wrinkles, a small gap between her two front teeth; soft lavender cardigan over a white blouse, light grey trousers, flat two-tone bowling shoes in lavender and white); she claps her hands, laughing with her mouth closed. Funny, nobody is hurt. No bowling balls, no pins and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b13-photo.png — прабабушка показывает старую фотографию (снимок вставлю сам)
+(приложи готовую b02-holding.png — место, и h00-heroes.png — одежда)
+========================================
+Cosy bowling hall in the evening: warm wood panelling, a row of simple cream-coloured seats, soft amber ceiling lights, light polished wooden floor. Close medium shot from the front, three people close together. In the centre: the great-grandmother (tiny cheerful woman of eighty-eight, short curly silver-white hair, freckles, deep smile wrinkles, a small gap between her two front teeth; soft lavender cardigan over a white blouse, light grey trousers, flat two-tone bowling shoes in lavender and white); with both hands she holds one old photo print in front of her chest, one hand on each side edge, the print faces the camera flat and straight, landscape format, about one third of the frame width, with a thin cream border; inside the border it is plain empty grey. She looks into the camera, gentle secret smile, mouth closed. On the left: the dark-haired boy (messy dark curly hair, thick dark eyebrows, freckles; plain mustard-yellow crew-neck T-shirt with short sleeves, bare forearms, plain dark navy-blue trousers without stripes, flat two-tone bowling shoes in navy and cream); he bends down to the photo, looks at it, eyebrows high, mouth closed. On the right: the ginger friend (messy ginger curls, round dark-framed glasses, freckles, a small gap between his two front teeth; chunky dark-red cable-knit sweater with a ribbed crew neck, ribbed cuffs and hem, grey-blue jeans with rolled-up hems, flat two-tone bowling shoes in red and cream); he bends down to the photo too, squints at it through his glasses, mouth closed. The whole photo is above the bottom 18% of the frame. No bowling balls, no pins, no lanes and no machines in the picture, they will be added later. Horizontal 16:9, 1920x1080. Same 3D animated-film style, lighting quality and character design as the attached image. No text, no letters, no numbers, no logos, no watermark. Keep the bottom 18% of the frame calm and uncluttered. Keep the faces, hair, freckles, proportions and clothes of the characters exactly as in the attached image. Correct hands: five fingers on every hand.
+
+========================================
+b13b-it-was-you.png — тот же кадр: «Так это ТЫ её держала?!», прабабушка подмигивает
+(приложи готовую b13-photo.png)
+========================================
+Edit the attached image. Keep the camera, framing, background, lighting, character design, clothes, positions of the heads and bodies and everything else exactly the same, so that both images can be switched without any shift; change only this: the ginger friend now looks at the great-grandmother's face, eyes huge, mouth wide open in happy shock; the dark-haired boy has turned his eyes to her too, a slow smile, mouth closed; the great-grandmother winks at the camera with her right eye closed and smiles so that the small gap between her front teeth is visible. Her hands and the photo do not move.
