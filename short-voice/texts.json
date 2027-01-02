@@ -1,5 +1,82 @@
 [
   {
+    "id": "ky-v1",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "laughing a little, generous, bright and full voice; the first word «Ме» is the Kyrgyz word for “here, take it”: one short open syllable, vowel as in «эне» and «мен», never ma",
+        "text": "Ме! Ал. Жарымы сага."
+      },
+      {
+        "speaker": "main",
+        "emotion": "laughing a little, generous, bright and full voice; the first word «Мээ» is the Kyrgyz word for “here, take it”: one short open syllable, vowel as in «эне» and «мен», never ma",
+        "text": "Мээ! Ал. Жарымы сага."
+      },
+      {
+        "speaker": "main",
+        "emotion": "laughing a little, generous, bright and full voice; the first word «Мэ» is the Kyrgyz word for “here, take it”: one short open syllable, vowel as in «эне» and «мен», never ma",
+        "text": "Мэ! Ал, жарымы сага."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full, confident, lively voice with a wide melody, sharing something important with a friend; every word of the salawat complete and clear; «Оомийин» starts with a long round O: oo-mee-yin",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин! Сага да ошондой болсун!» — дейт."
+      }
+    ]
+  },
+  {
+    "id": "ky-v2",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "a little ashamed but warm and clear; the first word is the Kyrgyz word for “here, take it”: one short syllable, vowel as in «эне» and «мен», never ma",
+        "text": "Ме! Ал… Акыркысы."
+      },
+      {
+        "speaker": "second",
+        "emotion": "a little ashamed but warm and clear; the first word is the Kyrgyz word for “here, take it”: one short syllable, vowel as in «эне» and «мен», never ma",
+        "text": "Мэ! Ал… Акыркысы."
+      },
+      {
+        "speaker": "second",
+        "emotion": "a little ashamed but warm and clear; the first word is the Kyrgyz word for “here, take it”: one short syllable, vowel as in «эне» and «мен», never ma",
+        "text": "Мээ! Ал… Акыркысы."
+      }
+    ]
+  },
+  {
+    "id": "ky-v3",
+    "language": "ky-KG",
+    "styles": {
+      "sister": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a lively little girl talking to two older boys at home: her brother and his best friend. Light, clear, high and childlike voice, sincere emotions, natural conversational rhythm. Avoid Russian accent and exaggerated acting. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "sister",
+        "emotion": "curious little girl, clear and close, unhurried, every syllable distinct",
+        "text": "Эмне кылып жатасың?"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "curious little girl, clear and close, unhurried, every syllable distinct",
+        "text": "Эмне… кылып жатасың?"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "curious little girl, clear and close, unhurried, every syllable distinct",
+        "text": "Сен эмне кылып жатасың?"
+      }
+    ]
+  },
+  {
     "id": "ky-p1",
     "language": "ky-KG",
     "styles": {
@@ -34,20 +111,6 @@
         "speaker": "main",
         "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; «Оомийин» is pronounced the Kyrgyz way: oo-mee-yin, starting with a long O, never amin",
         "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт."
-      }
-    ]
-  },
-  {
-    "id": "ky-p3",
-    "language": "ky-KG",
-    "styles": {
-      "sister": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a lively little girl talking to two older boys at home: her brother and his best friend. Light, clear, high and childlike voice, sincere emotions, natural conversational rhythm. Avoid Russian accent and exaggerated acting. Read only the provided dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "sister",
-        "emotion": "curious, clear childlike voice, close, not a whisper",
-        "text": "Эмне кылып жатасың?"
       }
     ]
   },

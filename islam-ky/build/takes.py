@@ -6,6 +6,9 @@
 
 Только отдельные реплики (переписать слово или слабое место): ky-p1=second:07-momposuy#7,12-it#5 — номера сцен через «+».
 
+Трудное слово — несколько написаний сразу, выбираем лучшее на слух и по замеру: ky-v1=main:08-koz#7~Ме! Ал. Жарымы сага.~Мээ! Ал. Жарымы сага.
+Так пишется только для озвучки, на экране остаётся текст сценария. Выбор — в dialog.py: ky-koz-main#7=ky-koz-main#7~2. Дубли в аргументе делит «|», а не запятая.
+
 Каждый выпуск сперва проверяется по правилам канала. Дубли встают в начало очереди в порядке аргументов.
 После записи: python3 -I short-voice/split.py <папка с WAV> <папка распознавателя> <дубль>-<голос> …
 """
@@ -22,10 +25,11 @@ P = episode.PROFILE
 queue, batches = ROOT / P["voice_queue"], ROOT / "short-voice/batches.json"
 texts, cuts, new = json.loads(queue.read_text(encoding="utf-8")), json.loads(batches.read_text(encoding="utf-8")), []
 for arg in sys.argv[1:]:
-    name, rest = arg.split("=")
-    who, folders = rest.split(":")
+    name, rest = arg.split("=", 1)
+    who, folders = rest.split(":", 1)
     scenes, parts = [], []
-    for f in folders.split(","):
+    for f in folders.split("|" if "~" in folders else ","):
+        f, *say = f.split("~")
         f, _, only = f.partition("#")
         ep = json.loads((ROOT / "islam-ky" / f / "script.json").read_text(encoding="utf-8"))
         if bad := episode.check(ep):
@@ -34,7 +38,10 @@ for arg in sys.argv[1:]:
                if s["speaker"] == who and (not only or str(s["scene"]) in only.split("+"))]
         if only and len(own) != len(only.split("+")):
             sys.exit(f"{f}#{only}: таких реплик у «{who}» нет")
-        if own:
+        if say:
+            scenes += [{**own[0], "text": t} for t in say]
+            parts += [[f"{ep['id']}-{who}#{only}~{k}", 1] for k in range(1, len(say) + 1)]
+        elif own:
             scenes += own
             parts += [[f"{ep['id']}-{who}#{n}", 1] for n in only.split("+")] if only else [[f"{ep['id']}-{who}", len(own)]]
     new.append({"id": name, "language": P["language"], "styles": {who: P["characters"][who]["style"]}, "scenes": scenes})

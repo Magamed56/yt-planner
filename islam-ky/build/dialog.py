@@ -5,6 +5,8 @@
 
 Если реплики записаны в нескольких дублях, берётся указанный дубль (ky-koz-main=ky-a2-main), иначе — первый по списку.
 
+Реплика в нескольких написаниях (ky-koz-main#7~1, ~2): нужное — ky-koz-main#7=ky-koz-main#7~2.
+
 Слова узнаёт split.py (он же пишет .words.json). Голос не ускоряется и не меняется, только режется по тишине.
 На выходе <куда>/<id>.wav и <id>.json: [{scene, speaker, text, ru, file, from, to, at, gain}], общая длина.
 """
@@ -62,6 +64,7 @@ for name, parts in batches.items():
             own, rest = rest[:k], rest[k:]
             if pick.get(part, name) == name:
                 lines.setdefault(part, own)
+lines.update({k: lines[v] for k, v in pick.items() if "#" in v})      # из нескольких написаний выбрано одно
 for folder in [a for a in sys.argv[3:] if "=" not in a]:
     ep = json.loads((Path(folder) / "script.json").read_text(encoding="utf-8"))
     own = {w: iter(lines[f"{ep['id']}-{w}"]) for w in {s["speaker"] for s in ep["scenes"]}}

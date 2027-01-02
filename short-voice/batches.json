@@ -38,5 +38,7 @@
  "bowl-tim-en-second": [["bowling-pin-en-second", 1], ["bowling-boys-en-second", 1], ["bowling-wall-en-second", 2], ["bowling-twenty-en-second", 1], ["bowling-strings-en-second", 1], ["bowling-chain-en-second", 1], ["bowling-throw-en-second", 2], ["bowling-rosa-en-second", 1]],
  "ky-p1-second": [["ky-momposuy-second#7", 1], ["ky-it-second#5", 1]],
  "ky-p2-main": [["ky-koz-main#7", 1], ["ky-duba-main#4", 1]],
- "ky-p3-sister": [["ky-balban-sister#7", 1]]
+ "ky-v1-main": [["ky-koz-main#7~1", 1], ["ky-koz-main#7~2", 1], ["ky-koz-main#7~3", 1], ["ky-duba-main#4~1", 1]],
+ "ky-v2-second": [["ky-momposuy-second#7~1", 1], ["ky-momposuy-second#7~2", 1], ["ky-momposuy-second#7~3", 1]],
+ "ky-v3-sister": [["ky-balban-sister#7~1", 1], ["ky-balban-sister#7~2", 1], ["ky-balban-sister#7~3", 1]]
 }
