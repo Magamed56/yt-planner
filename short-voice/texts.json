@@ -1,5 +1,474 @@
 [
   {
+    "id": "ky-et1",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "impatient, demanding, bright, three separate exclamations",
+        "text": "Велосипед жок. Анда алма! Азыр!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "hopeful quick question",
+        "text": "Качан?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "outraged, then firm refusal",
+        "text": "Беш жыл?! Жок!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "delighted, mouth almost full, savouring",
+        "text": "Ой, кандай таттуу!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "honestly puzzled, slower",
+        "text": "Анда… эмнеге отургузган?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sudden alarm, he remembers",
+        "text": "Менин көчөтүм!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "out of breath, caring, encouraging",
+        "text": "Чыда… Азыр суу алып келем!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "happy, to a small child",
+        "text": "Чогуу күтөбүз."
+      },
+      {
+        "speaker": "second",
+        "emotion": "gleeful, laughing at his own trick",
+        "text": "Алдадым!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "strict, like a grown-up",
+        "text": "Муну сага ким үйрөттү?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "searching his pockets, each thing separately, then a joyful find",
+        "text": "Топчу… Кагаз… Бирөө калыптыр!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "comic distrust",
+        "text": "Жок, ишенбейм!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "counting with hope, then disappointed by the last word",
+        "text": "Үч тыйын… жана топчу."
+      },
+      {
+        "speaker": "second",
+        "emotion": "dramatic, tragic and funny",
+        "text": "Болду. Мен банкротмун!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "curious",
+        "text": "Анда ким?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sincerely sorry, respectful, to an elderly woman",
+        "text": "Апа, кечирип коюңузчу."
+      },
+      {
+        "speaker": "second",
+        "emotion": "triumphant, delighted",
+        "text": "Эми мен баймын!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "comically honest, sighing",
+        "text": "Жок. Коңгуроосуна да жетпейт."
+      },
+      {
+        "speaker": "second",
+        "emotion": "kind, giving back a toy to a small boy",
+        "text": "Ме! Топуң."
+      },
+      {
+        "speaker": "second",
+        "emotion": "kind, giving back a toy to a small boy",
+        "text": "Мээ! Топуң."
+      }
+    ]
+  },
+  {
+    "id": "ky-et2",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "boasting, absolutely sure",
+        "text": "Мен жеңем!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "inspired, happy",
+        "text": "Жоогазын! Толгон жоогазын!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "overjoyed, then comically serious about the rest",
+        "text": "Коңгуроо бар! Эми велосипед гана калды!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "kind, making peace",
+        "text": "Ме! Кызыл карандаш. Чогуу тартабыз."
+      },
+      {
+        "speaker": "second",
+        "emotion": "kind, making peace",
+        "text": "Мээ! Кызыл карандаш. Чогуу тартабыз."
+      },
+      {
+        "speaker": "second",
+        "emotion": "tired, hiding his guilt",
+        "text": "Бир ууртам суу калды. Өзүмө да аз."
+      },
+      {
+        "speaker": "second",
+        "emotion": "making an excuse, walking away",
+        "text": "Биз шашып жатабыз…"
+      },
+      {
+        "speaker": "second",
+        "emotion": "comically offended",
+        "text": "Рахмат да айтпады…"
+      },
+      {
+        "speaker": "second",
+        "emotion": "lost, a little frightened",
+        "text": "Арди, жол кана?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "overjoyed shout",
+        "text": "Суу! Булак!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "happy, calling the dog",
+        "text": "Жүр, үйгө кеттик!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "alone, honest with himself, hurt",
+        "text": "Мен өзүм Ардиге тилегем… Анан эмнеге ичим күйүп жатат?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "frightened, to himself",
+        "text": "Менден улам болдубу?.."
+      },
+      {
+        "speaker": "second",
+        "emotion": "ashamed, brave confession",
+        "text": "Арди… мен сага ичи тардык кылдым."
+      },
+      {
+        "speaker": "second",
+        "emotion": "eager, rolling up his sleeves",
+        "text": "Өзүм оңдойм!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "self-satisfied, ticking off a list",
+        "text": "Итти чоң ата багат. Самса бар. Эч нерсе унуткан жокмун!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "cheerful search, then the voice drops in surprise",
+        "text": "Самсам кана?.. Бул эмне?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "shaken, ashamed",
+        "text": "Бөтөн итке суу бердим… Өз мышыгымды унутуп калдым."
+      },
+      {
+        "speaker": "second",
+        "emotion": "tender, guilty, close",
+        "text": "Кечирчи… Мен келдим."
+      },
+      {
+        "speaker": "second",
+        "emotion": "happy, counting on his fingers",
+        "text": "Арди, самса, мышык… Бир, эки, үч!"
+      }
+    ]
+  },
+  {
+    "id": "ky-et3",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "fake panic, loud",
+        "text": "Арди! Велосипедиңди уурдап кетишти!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "roaring with laughter",
+        "text": "Ха-ха! Тамаша!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "careless, sure he is right",
+        "text": "Момпосуйду убада кылгам. А бул жөн эле тамаша!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "fake alarm, to an old woman",
+        "text": "Чоң эне! Уюңуз качып кетти!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "tired, hopeless, but every word clear",
+        "text": "Эй… Кимдир бирөө…"
+      },
+      {
+        "speaker": "second",
+        "emotion": "surprised, grateful",
+        "text": "Арди? Эмнеге келдиң?"
+      },
+      {
+        "speaker": "second",
+        "emotion": "sincerely sorry, respectful",
+        "text": "Чоң эне, кечирип коюңузчу."
+      },
+      {
+        "speaker": "second",
+        "emotion": "proud and solemn, then joyful",
+        "text": "Өзүм алдым! Өз акчама!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "ashamed, hurrying to help",
+        "text": "Кечирип коюңузчу! Азыр терип берем."
+      },
+      {
+        "speaker": "second",
+        "emotion": "noticing, thoughtful",
+        "text": "Сеники байлоодо турат…"
+      },
+      {
+        "speaker": "second",
+        "emotion": "out of breath, then amazed and happy",
+        "text": "Арди, карачы! Гүлдөптүр!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "patient now, proud of it",
+        "text": "Күтөбүз!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "surprised, overjoyed",
+        "text": "Ачкыч!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "happy, generous invitation",
+        "text": "Эми мен айдайм, сен артына отур!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "laughing, loud, as if riding fast",
+        "text": "Кармандыңбы?"
+      }
+    ]
+  },
+  {
+    "id": "ky-ea1",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "proud, telling a family story with feeling, full voice",
+        "text": "Бул даракты чоң атамдын атасы отургузган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a short pause, meaningful, full clear voice",
+        "text": "Өзү андан бир да алма жеген эмес."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, smiling, offering a present",
+        "text": "Ме! Отургузсаң, өз алмаң болот."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, smiling, offering a present",
+        "text": "Мээ! Отургузсаң, өз алмаң болот."
+      },
+      {
+        "speaker": "main",
+        "emotion": "intriguing, lively",
+        "text": "Чыныгы банкрот башка."
+      },
+      {
+        "speaker": "main",
+        "emotion": "embarrassed but honest, clear voice",
+        "text": "Тим… менин да карызым бар."
+      },
+      {
+        "speaker": "main",
+        "emotion": "confessing with a guilty smile, clear voice",
+        "text": "Бир тыйыныңды алып, унутуп калыпмын. Кечир."
+      },
+      {
+        "speaker": "main",
+        "emotion": "teasing, smiling question",
+        "text": "Велосипедге жетеби?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "excited announcement, the prize stressed",
+        "text": "Эртең сүрөт сынагы. Байгеси — велосипедге коңгуроо!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "worried, strong voice",
+        "text": "Тим! Ал турбай калды."
+      },
+      {
+        "speaker": "main",
+        "emotion": "suddenly listening, then excited",
+        "text": "Угуп жатасыңбы? Үрүп жатат!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, smiling, clear voice",
+        "text": "Рахмат айтканы ушул окшойт."
+      }
+    ]
+  },
+  {
+    "id": "ky-ea2",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "bursting with joy",
+        "text": "Тим! Чоң атам эски велосипедин оңдоп берди!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "surprised, upset",
+        "text": "Ой! Дөңгөлөктүн жели чыгып кетти!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "friendly, relieved, showing what he found",
+        "text": "Мына, себеби мында. Мык!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "serious, worried, strong voice",
+        "text": "Мышыгыңдын жиби. Ага ким тамак берет?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "laughing",
+        "text": "Самса жок. Мышык жеп койду."
+      },
+      {
+        "speaker": "main",
+        "emotion": "real panic, loud",
+        "text": "Кана?! Ким?!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "wet and upset, strong voice",
+        "text": "Тим, дагы калппы?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "simple, warm, clear full voice",
+        "text": "Кечки тамакка келбей калдың. Мен байкадым."
+      },
+      {
+        "speaker": "main",
+        "emotion": "teasing, smiling",
+        "text": "Алма качан чыгат?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "laughing with delight, shouting into the wind",
+        "text": "Кармандым! Айда!"
+      }
+    ]
+  },
+  {
+    "id": "ky-es",
+    "language": "ky-KG",
+    "styles": {
+      "sister": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a lively little girl talking to two older boys at home: her brother and his best friend. Light, clear, high and childlike voice, sincere emotions, natural conversational rhythm. Avoid Russian accent and exaggerated acting. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "sister",
+        "emotion": "sly, copying the older boy's trick, sing-song",
+        "text": "Кел, момпосуй берем!"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "honest, surprised, one clear word",
+        "text": "Сен!"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "laughing, sincere",
+        "text": "Бул жолу чын!"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "tender and bright, to a small child",
+        "text": "Ме! Чын эле момпосуй!"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "tender and bright, to a small child",
+        "text": "Мээ! Чын эле момпосуй!"
+      },
+      {
+        "speaker": "sister",
+        "emotion": "timid, curious question",
+        "text": "Бул… гүлбү?"
+      }
+    ]
+  },
+  {
     "id": "ky-dt",
     "language": "ky-KG",
     "styles": {
