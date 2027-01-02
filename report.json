@@ -1,0 +1,649 @@
+{
+  "at": "2027-01-02T13:02:07.697Z",
+  "queue": [
+    "ky-et1-second",
+    "ky-et3-second",
+    "ky-es-sister"
+  ],
+  "jobs": [
+    {
+      "id": "ky-et1-second",
+      "voice": "Puck",
+      "error": "модель не ответила (квота или сбой)"
+    },
+    {
+      "id": "ky-et2-second",
+      "voice": "Puck",
+      "model": "gemini-3.8-flash-tts",
+      "key": 2,
+      "language": "ky-KG",
+      "bytes": 2724560
+    },
+    {
+      "id": "ky-et3-second",
+      "voice": "Puck",
+      "error": "модель не ответила (квота или сбой)"
+    },
+    {
+      "id": "ky-ea1-main",
+      "voice": "Achird",
+      "model": "gemini-3.8-flash-tts",
+      "key": 1,
+      "language": "ky-KG",
+      "bytes": 1734800
+    },
+    {
+      "id": "ky-ea2-main",
+      "voice": "Achird",
+      "model": "gemini-3.8-flash-tts",
+      "key": 1,
+      "language": "ky-KG",
+      "bytes": 1231760
+    },
+    {
+      "id": "ky-es-sister",
+      "voice": "Leda",
+      "error": "модель не ответила (квота или сбой)"
+    },
+    {
+      "id": "ky-dt-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-da-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-tim-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-v4-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-v5-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-v1-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-v3-sister",
+      "voice": "Leda",
+      "kept": true
+    },
+    {
+      "id": "ky-p1-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-p2-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-a-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-b-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-c-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-b2-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-c2-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-t1-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-sis-sister",
+      "voice": "Leda",
+      "kept": true
+    },
+    {
+      "id": "ky-t2-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-nan-final-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-nan-final-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "mandarin-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "mandarin-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "mandarin-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "mandarin-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "orbit-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "orbit-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "orbit-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "orbit-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "grapes-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "grapes-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "grapes-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "grapes-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "santa-code-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "santa-code-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "santa-code-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "santa-code-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "reindeer-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "reindeer-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "reindeer-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "reindeer-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "nose-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "nose-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "nose-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "nose-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "santa-code-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "santa-code-en-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "grapes-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "grapes-en-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "orbit-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "orbit-en-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "reindeer-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "reindeer-en-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "nose-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "nose-en-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "static-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "static-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "static-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "static-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "static-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-frag-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-frag-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "bubble-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bubble-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "bubble-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bubble-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bubble-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "bubble-en-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ice-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ice-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ice-ru-q-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ice-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ice-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "wrap-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "wrap-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "wrap-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "wrap-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "barcode-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-hotel-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "ky-nan-sadaka-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "ky-nan-sadaka-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "friends-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "zipper-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "zipper-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "domino-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "barcode-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "friends-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "zipper-static-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "domino-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "domino-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "suitcase-tag-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-tag-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "suitcase-lost-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-plane-final-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-store-transfer-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-frag-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-hotel-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-tag-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-lost-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-plane-store-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "suitcase-transfer-final-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-a-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-b-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-c-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-d-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-e-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-tim-ru-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "snow-a-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-b-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-c-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-d-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-e-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "snow-tim-en-second",
+      "voice": "Puck",
+      "kept": true
+    },
+    {
+      "id": "bowl-a-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-b-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-c-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-d-ru-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-a-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-b-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-c-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-d-en-main",
+      "voice": "Achird",
+      "kept": true
+    },
+    {
+      "id": "bowl-tim-en-second",
+      "voice": "Puck",
+      "kept": true
+    }
+  ]
+}

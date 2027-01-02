@@ -1,0 +1,2571 @@
+{
+  "ky-a-main": {
+    "at": "2027-01-02T10:09:36.015Z",
+    "which": {
+      "A": "new",
+      "B": "old"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Живое, естественное прочтение с хорошей энергетикой и динамикой."
+      },
+      {
+        "recording": "B",
+        "energy": 5,
+        "intonation": 6,
+        "clarity": 7,
+        "naturalness": 6,
+        "native_accent": 8,
+        "comment": "Звучит вяло и приглушенно, интонации местами монотонные."
+      }
+    ],
+    "stronger": "A",
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 6,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 7,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 10,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 11,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 12,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 13,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 14,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 1,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 2,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 3,
+        "energy": 5,
+        "weak": true,
+        "problem": "Звучит вяло"
+      },
+      {
+        "recording": "B",
+        "line": 4,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 5,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 6,
+        "energy": 5,
+        "weak": true,
+        "problem": "Слишком тихо и неуверенно"
+      },
+      {
+        "recording": "B",
+        "line": 7,
+        "energy": 5,
+        "weak": true,
+        "problem": "Мало энергии"
+      },
+      {
+        "recording": "B",
+        "line": 8,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 9,
+        "energy": 5,
+        "weak": true,
+        "problem": "Сухо и тихо"
+      },
+      {
+        "recording": "B",
+        "line": 10,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 11,
+        "energy": 5,
+        "weak": true,
+        "problem": "Голос угасает"
+      },
+      {
+        "recording": "B",
+        "line": 12,
+        "energy": 5,
+        "weak": true,
+        "problem": "Слабая подача"
+      },
+      {
+        "recording": "B",
+        "line": 13,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 14,
+        "energy": 5,
+        "weak": true,
+        "problem": "Шепотная, вялая интонация"
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 13,
+        "expected": "Оомийин",
+        "heard": "Амин"
+      },
+      {
+        "recording": "B",
+        "line": 13,
+        "expected": "Оомийин",
+        "heard": "Оомин"
+      }
+    ]
+  },
+  "ky-b-main": {
+    "at": "2027-01-02T10:10:31.479Z",
+    "which": {
+      "A": "old",
+      "B": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 9,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная подача, естественные паузы и выдержанный темп повествования."
+      },
+      {
+        "recording": "B",
+        "energy": 8,
+        "intonation": 7,
+        "clarity": 9,
+        "naturalness": 8,
+        "native_accent": 10,
+        "comment": "Хорошая начитка, но темп немного ускорен, паузы между репликами короче."
+      }
+    ],
+    "stronger": "A",
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 6,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 7,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 10,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 11,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 12,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 6,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 7,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 10,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 11,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 12,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 11,
+        "expected": "Ошол үчүн",
+        "heard": "Ошон үчүн"
+      },
+      {
+        "recording": "B",
+        "line": 11,
+        "expected": "Ошол үчүн",
+        "heard": "Ушул үчүн"
+      }
+    ]
+  },
+  "ky-c-main": {
+    "at": "2027-01-02T10:11:03.680Z",
+    "which": {
+      "A": "old",
+      "B": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 7,
+        "intonation": 8,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Хорошая начитка, но в 4-й строке допущена неточность по тексту."
+      },
+      {
+        "recording": "B",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 9,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Чистая, уверенная начитка без расхождений со скриптом."
+      }
+    ],
+    "stronger": "B",
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 7,
+        "weak": false,
+        "problem": "Лишнее окончание в слове"
+      },
+      {
+        "recording": "A",
+        "line": 5,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 6,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 7,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 8,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 9,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 10,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 6,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 7,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "B",
+        "line": 10,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 4,
+        "expected": "Ачкычы",
+        "heard": "Ачкычың"
+      }
+    ]
+  },
+  "ky-b2-main": {
+    "at": "2027-01-02T10:15:45.350Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная запись, хорошая интонация и выразительность."
+      }
+    ],
+    "lines": [],
+    "wrong_words": []
+  },
+  "ky-c2-main": {
+    "at": "2027-01-02T10:16:32.111Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная интонация и выразительное чтение."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-p1-second": {
+    "at": "2027-01-02T10:26:12.715Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 6,
+        "intonation": 7,
+        "clarity": 7,
+        "naturalness": 7,
+        "native_accent": 8,
+        "comment": "Эмоциональная актерская игра с отдышкой, но местами звучит слишком тихо."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 4,
+        "weak": true,
+        "problem": "Шепот и прерывистое дыхание, очень тихо"
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-p2-main": {
+    "at": "2027-01-02T10:26:21.849Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 7,
+        "intonation": 7,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Хорошая, ровная начитка с естественным акцентом."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 2,
+        "expected": "Оомийин",
+        "heard": "Аамин"
+      }
+    ]
+  },
+  "ky-p3-sister": {
+    "at": "2027-01-02T10:26:29.520Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 6,
+        "intonation": 6,
+        "clarity": 6,
+        "naturalness": 6,
+        "native_accent": 8,
+        "comment": "Вместо «Эмне» отчетливо слышится «Эми»."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 6,
+        "weak": false,
+        "problem": "Оговорка в первом слове"
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 1,
+        "expected": "Эмне",
+        "heard": "Эми"
+      }
+    ]
+  },
+  "bowl-b-ru-main": {
+    "at": "2027-01-02T10:27:15.184Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная живая подача, выразительные интонации и безупречная дикция."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-d-ru-main": {
+    "at": "2027-01-02T10:28:18.481Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличное, выразительное и атмосферное чтение с хорошей динамикой и актерской подачей."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-a-ru-main": {
+    "at": "2027-01-02T10:29:24.048Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 9,
+        "naturalness": 8,
+        "native_accent": 10,
+        "comment": "Отличная, живая и выразительная подача сказочника/рассказчика, чистая дикция."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-t1-second": {
+    "at": "2027-01-02T10:29:42.366Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Хорошая актерская подача с передачей разных персонажей, живая интонация."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 5,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 6,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 7,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 8,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 10,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 11,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 12,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 13,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 14,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 15,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 16,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 17,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 18,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 4,
+        "expected": "Тфү-тфү-тфү",
+        "heard": "Тө-тө-тө-тө"
+      }
+    ]
+  },
+  "ky-t2-second": {
+    "at": "2027-01-02T10:30:12.017Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 10,
+        "native_accent": 10,
+        "comment": "Отличная интонация и живость."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 11,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 12,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 13,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 14,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 15,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 16,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-sis-sister": {
+    "at": "2027-01-02T10:31:23.429Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Хорошая и естественная подача, но в четвертой реплике использована разговорная форма."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 6,
+        "weak": false,
+        "problem": "Разговорное сокращение"
+      },
+      {
+        "recording": "A",
+        "line": 5,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 4,
+        "expected": "кылып жатасың",
+        "heard": "кылатасың"
+      }
+    ]
+  },
+  "ky-v1-main": {
+    "at": "2027-01-02T10:39:22.579Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 7,
+        "intonation": 7,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Хорошая, четкая начитка с естественной интонацией."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 4,
+        "expected": "дуба",
+        "heard": "дуа"
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "expected": "Оомийин",
+        "heard": "Оомийн"
+      }
+    ]
+  },
+  "ky-v2-second": {
+    "at": "2027-01-02T10:39:43.163Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 3,
+        "intonation": 4,
+        "clarity": 5,
+        "naturalness": 5,
+        "native_accent": 7,
+        "comment": "Слишком вялая, хриплая и уставшая подача, не хватает громкости и энергии."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 3,
+        "weak": true,
+        "problem": "Очень тихо, сильный хрип на связках"
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 3,
+        "weak": true,
+        "problem": "Слабая подача, глухой звук"
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 3,
+        "weak": true,
+        "problem": "Слишком вяло, на остатках дыхания"
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-c-ru-main": {
+    "at": "2027-01-02T10:40:00.869Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная живая подача, выразительные интонации и чёткая дикция."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-v3-sister": {
+    "at": "2027-01-02T10:40:05.590Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 7,
+        "intonation": 8,
+        "clarity": 7,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Естественная интонация, но в 1-й и 3-й строках допущено разговорное стяжение глагольной формы."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": "Разговорное стяжение «кылып жатасың»"
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": "Разговорное стяжение «кылып жатасың»"
+      }
+    ],
+    "wrong_words": [
+      {
+        "recording": "A",
+        "line": 1,
+        "expected": "кылып жатасың",
+        "heard": "кылотасың"
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "expected": "кылып жатасың",
+        "heard": "кылотасың"
+      }
+    ]
+  },
+  "bowl-b-en-main": {
+    "at": "2027-01-02T10:40:56.799Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 10,
+        "native_accent": 10,
+        "comment": "Отличная динамика и интонация."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-a-en-main": {
+    "at": "2027-01-02T10:41:10.058Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 8,
+        "intonation": 9,
+        "clarity": 9,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная живая и выразительная подача, прекрасное владение паузами и интонацией."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-d-en-main": {
+    "at": "2027-01-02T10:41:33.346Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 10,
+        "native_accent": 10,
+        "comment": "Отличная интонация, естественная подача."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-c-en-main": {
+    "at": "2027-01-02T10:42:16.386Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 10,
+        "native_accent": 10,
+        "comment": "Отличная динамичная озвучка."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-tim-en-second": {
+    "at": "2027-01-02T10:42:56.903Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 10,
+        "native_accent": 10,
+        "comment": "Отличная игра, очень экспрессивно."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-v4-second": {
+    "at": "2027-01-02T10:47:52.272Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 9,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Хорошее исполнение, живой голос."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "bowl-tim-ru-second": {
+    "at": "2027-01-02T10:47:53.832Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 9,
+        "naturalness": 8,
+        "native_accent": 10,
+        "comment": "Хорошая эмоциональная озвучка, живой темп."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-v5-main": {
+    "at": "2027-01-02T10:49:08.126Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 7,
+        "intonation": 8,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 9,
+        "comment": "Хорошая, четкая начитка с живой и естественной интонацией."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-da-main": {
+    "at": "2027-01-02T12:28:48.330Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.8-flash",
+    "ratings": [
+      {
+        "recording": "A",
+        "energy": 7,
+        "intonation": 7,
+        "clarity": 8,
+        "naturalness": 8,
+        "native_accent": 8,
+        "comment": "Хорошая подача, живая интонация и четкая дикция."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "A",
+        "line": 1,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 2,
+        "energy": 6,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 3,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "A",
+        "line": 4,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-dt-second": {
+    "at": "2027-01-02T12:30:22.875Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная игра, живые эмоции."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 10,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 11,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 12,
+        "energy": 10,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-et2-second": {
+    "at": "2027-01-02T13:04:16.067Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 9,
+        "intonation": 9,
+        "clarity": 10,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Отличная интонация, хорошая подача."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 11,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 12,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 13,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 14,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 15,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 16,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 17,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 18,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 19,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 20,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-ea1-main": {
+    "at": "2027-01-02T13:05:36.889Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 9,
+        "naturalness": 9,
+        "native_accent": 10,
+        "comment": "Хорошая эмоциональная подача."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 11,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 12,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  },
+  "ky-ea2-main": {
+    "at": "2027-01-02T13:06:30.609Z",
+    "which": {
+      "A": "new"
+    },
+    "model": "gemini-3.5-flash-lite",
+    "ratings": [
+      {
+        "recording": "Recording A",
+        "energy": 8,
+        "intonation": 8,
+        "clarity": 9,
+        "naturalness": 8,
+        "native_accent": 8,
+        "comment": "Хорошая энергетика, естественная речь."
+      }
+    ],
+    "lines": [
+      {
+        "recording": "Recording A",
+        "line": 1,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 2,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 3,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 4,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 5,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 6,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 7,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 8,
+        "energy": 7,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 9,
+        "energy": 8,
+        "weak": false,
+        "problem": ""
+      },
+      {
+        "recording": "Recording A",
+        "line": 10,
+        "energy": 9,
+        "weak": false,
+        "problem": ""
+      }
+    ],
+    "wrong_words": []
+  }
+}

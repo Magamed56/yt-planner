@@ -1,0 +1,1042 @@
+{
+  "mandarin-main": {
+    "hash": "875914415b808c3f",
+    "voice": "Achird"
+  },
+  "mandarin-second": {
+    "hash": "2692c22411f69f14",
+    "voice": "Puck"
+  },
+  "mandarin-en-main": {
+    "hash": "fd79c69cda1f1fda",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1158800,
+    "at": "2026-12-31T21:23:04.580Z"
+  },
+  "mandarin-en-second": {
+    "hash": "aea6ecd9f25575f5",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 83120,
+    "at": "2026-12-31T21:23:29.626Z"
+  },
+  "orbit-ru-second": {
+    "hash": "84cf8f1461c114a9",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 69200,
+    "at": "2026-12-31T21:40:42.908Z"
+  },
+  "orbit-en-main": {
+    "hash": "e93986056d894461",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 864560,
+    "at": "2026-12-31T21:41:11.264Z"
+  },
+  "orbit-en-second": {
+    "hash": "02586a019d03def1",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 69680,
+    "at": "2026-12-31T21:41:36.473Z"
+  },
+  "grapes-ru-main": {
+    "hash": "63bfb217b99ec9a9",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1010960,
+    "at": "2026-12-31T21:50:45.543Z"
+  },
+  "grapes-ru-second": {
+    "hash": "a35394125415dd99",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 59600,
+    "at": "2026-12-31T21:42:29.886Z"
+  },
+  "grapes-en-main": {
+    "hash": "84a55c55b632645f",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 948080,
+    "at": "2026-12-31T21:51:14.135Z"
+  },
+  "grapes-en-second": {
+    "hash": "0ff1ea59d72fe741",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 65360,
+    "at": "2026-12-31T21:43:23.311Z"
+  },
+  "timeball-ru-main": {
+    "hash": "a250fe7a689a40dd",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 889520,
+    "at": "2026-12-31T21:43:52.480Z"
+  },
+  "timeball-ru-second": {
+    "hash": "20ae1b88d718d533",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 60080,
+    "at": "2026-12-31T21:44:17.614Z"
+  },
+  "timeball-en-main": {
+    "hash": "eb32dfd3ac6b46e4",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 778160,
+    "at": "2026-12-31T21:44:45.940Z"
+  },
+  "timeball-en-second": {
+    "hash": "e856235efc47f5dd",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 73040,
+    "at": "2026-12-31T21:45:10.920Z"
+  },
+  "santa-code-ru-second": {
+    "hash": "be3d662322dad1db",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 63920,
+    "at": "2026-12-31T21:45:58.185Z"
+  },
+  "santa-code-en-main": {
+    "hash": "85f716f3d7868623",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 829520,
+    "at": "2026-12-31T21:46:26.814Z"
+  },
+  "santa-code-en-second": {
+    "hash": "7a099b75ed2135b3",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 70640,
+    "at": "2026-12-31T21:46:51.655Z"
+  },
+  "reindeer-ru-main": {
+    "hash": "930282de9db23ea0",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 911120,
+    "at": "2026-12-31T21:47:20.724Z"
+  },
+  "reindeer-en-main": {
+    "hash": "2dc98393dad77002",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1016240,
+    "at": "2026-12-31T21:48:12.211Z"
+  },
+  "reindeer-en-second": {
+    "hash": "83b873ae428ea242",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 63440,
+    "at": "2026-12-31T21:48:37.039Z"
+  },
+  "orbit-ru-main": {
+    "hash": "252d3fa6024100dd",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 886160,
+    "at": "2026-12-31T21:50:16.654Z"
+  },
+  "santa-code-ru-main": {
+    "hash": "8135667c220ded97",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 905360,
+    "at": "2026-12-31T21:51:42.851Z"
+  },
+  "reindeer-ru-second": {
+    "hash": "fbf737598b2d3481",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 96560,
+    "at": "2026-12-31T21:52:07.572Z"
+  },
+  "nose-en-second": {
+    "hash": "00641675dadd5844",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 47600,
+    "at": "2026-12-31T22:48:21.854Z"
+  },
+  "nose-en-main": {
+    "hash": "a947f467c9b4b1dc",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1130960,
+    "at": "2026-12-31T22:51:08.313Z"
+  },
+  "nose-ru-main": {
+    "hash": "984455827dc7ac67",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1008080,
+    "at": "2026-12-31T22:52:45.448Z"
+  },
+  "nose-ru-second": {
+    "hash": "6f666bd22959bf7d",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 49520,
+    "at": "2026-12-31T22:53:10.215Z"
+  },
+  "santa-code-ru-q-main": {
+    "hash": "220c202095ca47d0",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 102320,
+    "at": "2026-12-31T23:48:11.337Z"
+  },
+  "grapes-ru-q-main": {
+    "hash": "035148dcc31b3a22",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 109040,
+    "at": "2026-12-31T23:48:58.474Z"
+  },
+  "orbit-ru-q-main": {
+    "hash": "b592ac27a5839fb8",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 138800,
+    "at": "2026-12-31T23:49:45.770Z"
+  },
+  "orbit-en-q-main": {
+    "hash": "b65aa35ca91a782f",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 140720,
+    "at": "2026-12-31T23:50:11.469Z"
+  },
+  "reindeer-ru-q-main": {
+    "hash": "a605a26a79a6bc2a",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 169040,
+    "at": "2026-12-31T23:50:36.646Z"
+  },
+  "reindeer-en-q-main": {
+    "hash": "77a0e63dd0564eb1",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 133520,
+    "at": "2026-12-31T23:51:01.489Z"
+  },
+  "nose-en-q-main": {
+    "hash": "b5df00b724822af1",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 94640,
+    "at": "2026-12-31T23:51:48.455Z"
+  },
+  "santa-code-en-q-main": {
+    "hash": "3023795d54377bd1",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 179600,
+    "at": "2026-12-31T23:54:35.918Z"
+  },
+  "grapes-en-q-main": {
+    "hash": "38eaa26ea1bff483",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 104240,
+    "at": "2026-12-31T23:55:00.866Z"
+  },
+  "nose-ru-q-main": {
+    "hash": "d5333e49513952d2",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 97040,
+    "at": "2026-12-31T23:55:25.735Z"
+  },
+  "static-ru-main": {
+    "hash": "dc8f346173e131ab",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 896240,
+    "at": "2027-01-01T00:34:55.118Z"
+  },
+  "static-ru-second": {
+    "hash": "d1047dbb304c2af2",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 44240,
+    "at": "2027-01-01T00:35:19.428Z"
+  },
+  "static-en-main": {
+    "hash": "7fbf3e49322281bb",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 962960,
+    "at": "2027-01-01T00:35:48.386Z"
+  },
+  "static-en-second": {
+    "hash": "de0767047e48a6fa",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 72560,
+    "at": "2027-01-01T00:36:13.103Z"
+  },
+  "static-ru-q-main": {
+    "hash": "c2421679b3c539b2",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 186320,
+    "at": "2027-01-01T01:48:01.821Z"
+  },
+  "bubble-ru-main": {
+    "hash": "73e0a0c4f9df8ffd",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1130480,
+    "at": "2027-01-01T00:44:52.832Z"
+  },
+  "static-en-q-main": {
+    "hash": "1d3a4b087168b749",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 129200,
+    "at": "2027-01-01T00:49:25.165Z"
+  },
+  "bubble-ru-q-main": {
+    "hash": "008f364f66af0c60",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 116720,
+    "at": "2027-01-01T00:50:12.384Z"
+  },
+  "bubble-en-main": {
+    "hash": "88e1fe72541e781c",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1225520,
+    "at": "2027-01-01T00:50:42.122Z"
+  },
+  "ice-ru-second": {
+    "hash": "d7c56e3b2f8b1733",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 63920,
+    "at": "2027-01-01T00:52:13.489Z"
+  },
+  "ice-ru-q-main": {
+    "hash": "50b3cd7c68a2b69e",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 101360,
+    "at": "2027-01-01T00:52:39.145Z"
+  },
+  "suitcase-frag-ru-second": {
+    "hash": "97023850023a7953",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 116240,
+    "at": "2027-01-01T00:55:14.879Z"
+  },
+  "bubble-ru-second": {
+    "hash": "96247c26f777ee87",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 99440,
+    "at": "2027-01-01T00:55:39.980Z"
+  },
+  "ice-en-second": {
+    "hash": "43151fe16458dfb2",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 87440,
+    "at": "2027-01-01T00:57:34.442Z"
+  },
+  "ice-en-main": {
+    "hash": "f0313bdce18045bc",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1290800,
+    "at": "2027-01-01T01:00:11.944Z"
+  },
+  "suitcase-frag-ru-main": {
+    "hash": "4f02209c146c9fd2",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1531760,
+    "at": "2027-01-01T01:04:26.835Z"
+  },
+  "bubble-en-second": {
+    "hash": "235d8bd4f76d97c0",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 91760,
+    "at": "2027-01-01T01:04:52.315Z"
+  },
+  "ice-ru-main": {
+    "hash": "7dc0b201ec55876e",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1096400,
+    "at": "2027-01-01T01:05:44.119Z"
+  },
+  "bubble-en-q-main": {
+    "hash": "b5132d3b54dc09ed",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 153200,
+    "at": "2027-01-01T01:08:42.929Z"
+  },
+  "wrap-ru-second": {
+    "hash": "91bb081bafb47ca2",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 101840,
+    "at": "2027-01-01T01:54:49.025Z"
+  },
+  "wrap-en-second": {
+    "hash": "c3c9e8f286165ff2",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 63920,
+    "at": "2027-01-01T01:55:36.363Z"
+  },
+  "wrap-ru-main": {
+    "hash": "e927d99d33438c40",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1623440,
+    "at": "2027-01-01T02:01:03.571Z"
+  },
+  "domino-en-second": {
+    "hash": "e041b9efc178eda5",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 90320,
+    "at": "2027-01-01T02:04:26.349Z"
+  },
+  "barcode-en-main": {
+    "hash": "f0bae4b90aadab50",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1408400,
+    "at": "2027-01-01T02:05:41.547Z"
+  },
+  "zipper-ru-second": {
+    "hash": "c30b30e228d30c38",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 105680,
+    "at": "2027-01-01T02:18:47.062Z"
+  },
+  "suitcase-hotel-ru-main": {
+    "hash": "8caab3cdb8439215",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1344080,
+    "at": "2027-01-01T02:22:15.330Z"
+  },
+  "wrap-en-main": {
+    "hash": "6fb906061236fde4",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1907120,
+    "at": "2027-01-01T02:34:09.704Z"
+  },
+  "suitcase-tag-ru-second": {
+    "hash": "8e584a73f658cdad",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 139760,
+    "at": "2027-01-01T02:38:40.004Z"
+  },
+  "suitcase-plane-en-main": {
+    "hash": "614ccef357388ecb",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1435280,
+    "at": "2027-01-01T03:14:27.690Z"
+  },
+  "ky-nan-sadaka-second": {
+    "hash": "220117b96f90cbf0",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 428240,
+    "at": "2027-01-01T08:01:24.841Z"
+  },
+  "ky-nan-sadaka-main": {
+    "hash": "faa9b89bab2a64b5",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 1166480,
+    "at": "2027-01-01T08:01:55.554Z"
+  },
+  "friends-ru-second": {
+    "hash": "f45657d33a551e28",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1006160,
+    "at": "2027-01-01T08:02:25.974Z"
+  },
+  "zipper-ru-main": {
+    "hash": "ffb0a9c531f05612",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1442000,
+    "at": "2027-01-01T08:17:15.636Z"
+  },
+  "domino-ru-main": {
+    "hash": "99c7ea2b1decd92a",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1510640,
+    "at": "2027-01-01T08:03:32.416Z"
+  },
+  "barcode-ru-main": {
+    "hash": "70615eb26b06c9d5",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1401200,
+    "at": "2027-01-01T08:04:04.381Z"
+  },
+  "friends-en-second": {
+    "hash": "786286068c525d8a",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1374320,
+    "at": "2027-01-01T08:04:36.286Z"
+  },
+  "zipper-static-en-main": {
+    "hash": "77d4274a7ff6a458",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1727120,
+    "at": "2027-01-01T08:05:09.751Z"
+  },
+  "domino-en-main": {
+    "hash": "e6704abe280fc5b6",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1471760,
+    "at": "2027-01-01T08:05:41.541Z"
+  },
+  "suitcase-tag-ru-main": {
+    "hash": "bca21473f73ab726",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1478960,
+    "at": "2027-01-01T08:06:13.041Z"
+  },
+  "suitcase-lost-ru-main": {
+    "hash": "d045a66cf89016cb",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 2419280,
+    "at": "2027-01-01T08:06:49.788Z"
+  },
+  "suitcase-plane-final-ru-main": {
+    "hash": "ded1e625e8814fa4",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 2120720,
+    "at": "2027-01-01T08:07:25.108Z"
+  },
+  "suitcase-store-transfer-ru-main": {
+    "hash": "2741d41e6b4b8920",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 2235440,
+    "at": "2027-01-01T08:08:05.300Z"
+  },
+  "suitcase-frag-en-main": {
+    "hash": "1744d5049bf3039b",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1672880,
+    "at": "2027-01-01T08:08:37.599Z"
+  },
+  "suitcase-hotel-en-main": {
+    "hash": "900ba3597fedbb43",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1559120,
+    "at": "2027-01-01T08:09:09.654Z"
+  },
+  "suitcase-tag-en-main": {
+    "hash": "425c2310dd697caf",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1773680,
+    "at": "2027-01-01T08:09:42.506Z"
+  },
+  "suitcase-lost-en-main": {
+    "hash": "71c37db7bf00915b",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 2708240,
+    "at": "2027-01-01T08:10:19.717Z"
+  },
+  "suitcase-plane-store-en-main": {
+    "hash": "c4bca9c31fb5b1bc",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 2392400,
+    "at": "2027-01-01T08:10:56.296Z"
+  },
+  "suitcase-transfer-final-en-main": {
+    "hash": "3e694d056b9f9ac1",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 2204240,
+    "at": "2027-01-01T08:11:31.330Z"
+  },
+  "ky-nan-final-second": {
+    "hash": "364ee74efafa9b01",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 182000,
+    "at": "2027-01-02T08:36:47.912Z"
+  },
+  "ky-nan-final-main": {
+    "hash": "dbec7b859271e6e3",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 249200,
+    "at": "2027-01-02T08:37:13.897Z"
+  },
+  "snow-a-ru-main": {
+    "hash": "1dde362c977b5776",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 2787440,
+    "at": "2027-01-02T09:20:42.686Z"
+  },
+  "snow-b-ru-main": {
+    "hash": "b6b4eaf3419f21f7",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 3472880,
+    "at": "2027-01-02T09:21:29.487Z"
+  },
+  "snow-c-ru-main": {
+    "hash": "db54ac45a3699965",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 2840720,
+    "at": "2027-01-02T09:22:08.766Z"
+  },
+  "snow-d-ru-main": {
+    "hash": "184d2f8ebb30ea91",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 3499760,
+    "at": "2027-01-02T09:22:51.778Z"
+  },
+  "snow-e-ru-main": {
+    "hash": "3b3d5c7e459bfdb0",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 2896880,
+    "at": "2027-01-02T09:23:30.556Z"
+  },
+  "snow-tim-ru-second": {
+    "hash": "d791b735e8542a08",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1365200,
+    "at": "2027-01-02T09:24:02.914Z"
+  },
+  "snow-a-en-main": {
+    "hash": "e0eaaa91889fd309",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 3458960,
+    "at": "2027-01-02T09:24:44.429Z"
+  },
+  "snow-b-en-main": {
+    "hash": "0b5ac57a2d180860",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 3461360,
+    "at": "2027-01-02T09:25:26.628Z"
+  },
+  "snow-c-en-main": {
+    "hash": "9c16c26c4b72dce6",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 2528240,
+    "at": "2027-01-02T09:26:03.737Z"
+  },
+  "snow-d-en-main": {
+    "hash": "f1ccc08ac8be67b0",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 3146000,
+    "at": "2027-01-02T09:26:43.924Z"
+  },
+  "snow-e-en-main": {
+    "hash": "15ef3da2add0a481",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 3187760,
+    "at": "2027-01-02T09:27:22.911Z"
+  },
+  "snow-tim-en-second": {
+    "hash": "3fb27e93d06daab7",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1241840,
+    "at": "2027-01-02T09:27:54.476Z"
+  },
+  "ky-a-main": {
+    "hash": "4d37b2f3632cfb1e",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 3291920,
+    "at": "2027-01-02T10:02:39.834Z"
+  },
+  "ky-t1-second": {
+    "hash": "ce33bfc2c9f6f498",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 2546000,
+    "at": "2027-01-02T09:46:19.733Z"
+  },
+  "ky-sis-sister": {
+    "hash": "44b8a648b0a77ea0",
+    "voice": "Leda",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 482480,
+    "at": "2027-01-02T09:46:47.722Z"
+  },
+  "ky-b-main": {
+    "hash": "b8b5ed3d7df7d421",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 2599280,
+    "at": "2027-01-02T10:03:18.719Z"
+  },
+  "ky-t2-second": {
+    "hash": "6a992a48110778d9",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 2080400,
+    "at": "2027-01-02T09:48:07.342Z"
+  },
+  "ky-c-main": {
+    "hash": "43b5ac34ff83e5fa",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 2078960,
+    "at": "2027-01-02T10:03:55.375Z"
+  },
+  "ky-b2-main": {
+    "hash": "2a2446d6ec606ef6",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 2392880,
+    "at": "2027-01-02T10:04:56.618Z"
+  },
+  "ky-c2-main": {
+    "hash": "416754b96deffa42",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 2442800,
+    "at": "2027-01-02T10:05:34.112Z"
+  },
+  "ky-p1-second": {
+    "hash": "5a66ae1effc900a2",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 282800,
+    "at": "2027-01-02T10:20:15.112Z"
+  },
+  "ky-p2-main": {
+    "hash": "50b6f0a0dd840403",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 615920,
+    "at": "2027-01-02T10:20:42.615Z"
+  },
+  "ky-p3-sister": {
+    "hash": "f253909b7d158808",
+    "voice": "Leda",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 50000,
+    "at": "2027-01-02T10:21:07.373Z"
+  },
+  "bowl-a-ru-main": {
+    "hash": "984fbc37fcda8418",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 3683120,
+    "at": "2027-01-02T10:21:49.231Z"
+  },
+  "bowl-b-ru-main": {
+    "hash": "4af0e636e658bbba",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 3954320,
+    "at": "2027-01-02T10:22:33.897Z"
+  },
+  "bowl-d-ru-main": {
+    "hash": "3296866618b2f8ab",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 3556880,
+    "at": "2027-01-02T10:23:38.241Z"
+  },
+  "ky-v1-main": {
+    "hash": "a032e7d70d3c062e",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 803120,
+    "at": "2027-01-02T10:32:55.283Z"
+  },
+  "ky-v2-second": {
+    "hash": "30c2f011cbbf441e",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 561680,
+    "at": "2027-01-02T10:33:22.445Z"
+  },
+  "ky-v3-sister": {
+    "hash": "6943c3d40b01a124",
+    "voice": "Leda",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 361040,
+    "at": "2027-01-02T10:33:48.350Z"
+  },
+  "bowl-c-ru-main": {
+    "hash": "1b8abdde60ccd9c2",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 3372560,
+    "at": "2027-01-02T10:34:29.993Z"
+  },
+  "bowl-a-en-main": {
+    "hash": "5f7f221a07875353",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 3349040,
+    "at": "2027-01-02T10:35:33.184Z"
+  },
+  "bowl-b-en-main": {
+    "hash": "257a4cf8c7405e5d",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 3656720,
+    "at": "2027-01-02T10:36:15.893Z"
+  },
+  "bowl-c-en-main": {
+    "hash": "08b2984150a99cad",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 3758000,
+    "at": "2027-01-02T10:36:58.035Z"
+  },
+  "bowl-d-en-main": {
+    "hash": "9205a609e736d5ea",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 4538480,
+    "at": "2027-01-02T10:37:43.081Z"
+  },
+  "bowl-tim-en-second": {
+    "hash": "913fdb950201295b",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "en-US",
+    "bytes": 1222640,
+    "at": "2027-01-02T10:38:14.150Z"
+  },
+  "bowl-tim-ru-second": {
+    "hash": "185a0472d3029649",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ru",
+    "bytes": 1082960,
+    "at": "2027-01-02T10:44:45.907Z"
+  },
+  "ky-v4-second": {
+    "hash": "860759496b88579b",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 782960,
+    "at": "2027-01-02T10:45:15.067Z"
+  },
+  "ky-v5-main": {
+    "hash": "c12646a858c0bf43",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 1098800,
+    "at": "2027-01-02T10:45:45.927Z"
+  },
+  "ky-dt-second": {
+    "hash": "4e71808b1bef8298",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 1370480,
+    "at": "2027-01-02T12:25:58.871Z"
+  },
+  "ky-da-main": {
+    "hash": "35f8f741efb9f09b",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 245840,
+    "at": "2027-01-02T12:26:25.538Z"
+  },
+  "ky-et2-second": {
+    "hash": "d2d27c752d10a52e",
+    "voice": "Puck",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 2724560,
+    "at": "2027-01-02T13:00:16.221Z"
+  },
+  "ky-ea1-main": {
+    "hash": "cc68e3e8df739bba",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 1734800,
+    "at": "2027-01-02T13:01:13.361Z"
+  },
+  "ky-ea2-main": {
+    "hash": "16aec9d5f58d6fcd",
+    "voice": "Achird",
+    "model": "gemini-3.8-flash-tts",
+    "language": "ky-KG",
+    "bytes": 1231760,
+    "at": "2027-01-02T13:01:45.341Z"
+  }
+}
