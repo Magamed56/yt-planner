@@ -11,5 +11,8 @@
  "ky-sis-sister": [["ky-momposuy-sister", 2], ["ky-balban-sister", 3]],
  "ky-b-main": [["ky-balban-main", 3], ["ky-tamasha-main", 5], ["ky-it-main", 4]],
  "ky-t2-second": [["ky-tamasha-second", 3], ["ky-it-second", 2], ["ky-too-second", 3], ["ky-bankrot-second", 4], ["ky-kochot-second", 4]],
- "ky-c-main": [["ky-too-main", 4], ["ky-bankrot-main", 3], ["ky-kochot-main", 3]]
+ "ky-c-main": [["ky-too-main", 4], ["ky-bankrot-main", 3], ["ky-kochot-main", 3]],
+ "ky-a2-main": [["ky-duba-main", 3], ["ky-myshyk-main", 4], ["ky-koz-main", 4], ["ky-momposuy-main", 3]],
+ "ky-b2-main": [["ky-it-main", 4], ["ky-tamasha-main", 5], ["ky-balban-main", 3]],
+ "ky-c2-main": [["ky-kochot-main", 3], ["ky-bankrot-main", 3], ["ky-too-main", 4]]
 }

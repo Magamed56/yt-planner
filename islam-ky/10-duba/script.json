@@ -33,7 +33,7 @@
     {
       "scene": 2,
       "speaker": "main",
-      "emotion": "smiling",
+      "emotion": "lively, smiling, clear rising question",
       "text": "А сенчи?",
       "ru": "А ты?"
     },
@@ -47,7 +47,7 @@
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт.",
       "ru": "Пророк наш Мухаммад ﷺ сказал: если сделаешь дуа за брата без его ведома, ангел говорит: «Аминь, и тебе того же».",
       "kind": "retelling",
@@ -63,7 +63,7 @@
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "almost a whisper, sincere, alone at night",
+      "emotion": "sincere, from the heart, soft but clear and close, not a whisper",
       "text": "Аллахым, Тимдин жүрөгүн кубант.",
       "ru": "О Аллах, обрадуй сердце Тима.",
       "kind": "author"

@@ -28,14 +28,14 @@
     {
       "scene": 2,
       "speaker": "main",
-      "emotion": "kind, looking at the dog",
+      "emotion": "lively, pointing at the dog, full voice",
       "text": "Карачы, ал да суусап турат.",
       "ru": "Посмотри, она тоже хочет пить."
     },
     {
       "scene": 3,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял суусап өлүп бараткан итти көргөн. Бут кийимин жоолугуна байлап, кудуктан суу алып берген.",
       "ru": "Пророк наш Мухаммад ﷺ сказал: одна женщина увидела собаку, которая умирала от жажды. Привязала обувь к платку и достала ей воды из колодца.",
       "kind": "retelling",
@@ -44,7 +44,7 @@
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "quiet, heartfelt",
+      "emotion": "heartfelt and glad, full voice",
       "text": "Ошол үчүн Аллах анын күнөөсүн кечирген.",
       "ru": "За это Аллах простил ей грехи.",
       "kind": "retelling",
@@ -60,7 +60,7 @@
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "trying not to laugh, two short phrases",
+      "emotion": "trying not to laugh, two short clear phrases",
       "text": "Тим… Идиш бар. Суу да бар.",
       "ru": "Тим… Есть миска. И вода есть."
     }

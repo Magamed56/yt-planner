@@ -32,7 +32,7 @@
     {
       "scene": 2,
       "speaker": "main",
-      "emotion": "friendly, smiling",
+      "emotion": "amused and curious, smiling, clear rising question",
       "text": "Көз тийбесин деп жатасыңбы?",
       "ru": "Это чтобы не сглазить?"
     },
@@ -46,7 +46,7 @@
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, үйрөткөн: бир тууганыңдан өзүңө жаккан нерсени көрсөң, ага береке тиле.",
       "ru": "Пророк наш Мухаммад ﷺ учил: увидишь у брата то, что тебе понравилось, — попроси для него баракат.",
       "kind": "retelling",
@@ -55,7 +55,7 @@
     {
       "scene": 5,
       "speaker": "main",
-      "emotion": "warm, simple",
+      "emotion": "bright and warm, clear voice",
       "text": "Мисалы: «Аллах береке берсин!»",
       "ru": "Например: «Пусть Аллах даст баракат!»",
       "kind": "author"
@@ -71,7 +71,7 @@
     {
       "scene": 7,
       "speaker": "main",
-      "emotion": "amused, kind",
+      "emotion": "laughing a little, generous, bright",
       "text": "Мә, ал. Жарымы сага.",
       "ru": "На, держи. Половина тебе."
     },

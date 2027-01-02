@@ -28,14 +28,14 @@
     {
       "scene": 2,
       "speaker": "main",
-      "emotion": "telling the viewer, with a light smile",
+      "emotion": "telling the viewer with energy and a smile, rising question",
       "text": "Бүгүн Тим үч жолу алдады. Эми ага ким ишенет?",
       "ru": "Сегодня Тим обманул три раза. Кто ему теперь поверит?"
     },
     {
       "scene": 3,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, serious",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; serious, strong",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: элди күлдүрүш үчүн калп сүйлөгөн адамга кайгы болсун. Муну үч жолу кайталаган.",
       "ru": "Пророк наш Мухаммад ﷺ сказал: горе тому, кто говорит ложь, чтобы рассмешить людей. Повторил это трижды.",
       "kind": "retelling",
@@ -51,14 +51,14 @@
     {
       "scene": 5,
       "speaker": "main",
-      "emotion": "warm, simple",
+      "emotion": "bright and warm, clear voice",
       "text": "Тамашала. Бирок калп кошпой.",
       "ru": "Шути. Только без вранья."
     },
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "calm, as if by the way",
+      "emotion": "quick and lively, holding back a smile",
       "text": "Тим, артыңда музоо турат.",
       "ru": "Тим, за тобой телёнок."
     },
@@ -72,7 +72,7 @@
     {
       "scene": 8,
       "speaker": "main",
-      "emotion": "dry, short pause before it",
+      "emotion": "triumphant, smiling, short pause before it",
       "text": "Мен чын айттым.",
       "ru": "Я сказал правду."
     }

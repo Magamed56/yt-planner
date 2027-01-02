@@ -3,78 +3,413 @@
     "id": "ky-a",
     "language": "ky-KG",
     "styles": {
-      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
     },
     "scenes": [
       {
         "speaker": "main",
-        "emotion": "gentle, not scolding, a real question",
+        "emotion": "surprised, a lively real question, voice rises at the end",
         "text": "Тим, бул да калп болуп калбайбы?"
       },
       {
         "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
         "text": "Бир эне баласын ушинтип чакырган. Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, андан: «Эмне бермек элең?» — деп сураган."
       },
       {
         "speaker": "main",
-        "emotion": "thoughtful, unhurried",
+        "emotion": "storytelling, engaged, strong stress on the last words",
         "text": "Эне: «Курма», — деген. Ошондо ага: «Эч нерсе бербесең, сага бир калп жазылмак», — деген."
       },
       {
         "speaker": "main",
-        "emotion": "friendly, smiling",
+        "emotion": "amused and curious, smiling, clear rising question",
         "text": "Көз тийбесин деп жатасыңбы?"
       },
       {
         "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
         "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, үйрөткөн: бир тууганыңдан өзүңө жаккан нерсени көрсөң, ага береке тиле."
       },
       {
         "speaker": "main",
-        "emotion": "warm, simple",
+        "emotion": "bright and warm, clear voice",
         "text": "Мисалы: «Аллах береке берсин!»"
       },
       {
         "speaker": "main",
-        "emotion": "amused, kind",
+        "emotion": "laughing a little, generous, bright",
         "text": "Мә, ал. Жарымы сага."
       },
       {
         "speaker": "main",
-        "emotion": "friendly, asking in the middle of packing",
+        "emotion": "energetic, in the middle of packing, clear rising question",
         "text": "Тим, үч күнгө кетип жатабыз. Мышыгыңа ким тамак берет?"
       },
       {
         "speaker": "main",
-        "emotion": "calm, each short phrase separate",
+        "emotion": "firm and clear, each short phrase separate, worry grows towards the last question",
         "text": "Эшик жабык. Терезе жабык. Кайдан табат?"
       },
       {
         "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then quiet and sad",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; the end is serious and heartfelt, still in full voice",
         "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял мышыкты камап койгон. Тамак да, суу да берген эмес, коё да берген эмес. Мышык өлүп калган. Ошол үчүн аял жазаланган."
       },
       {
         "speaker": "main",
-        "emotion": "quiet, warm",
+        "emotion": "warm and heartfelt, full voice",
         "text": "Мышык айта албайт. Ал сени күтөт."
       },
       {
         "speaker": "main",
-        "emotion": "smiling",
+        "emotion": "lively, smiling, clear rising question",
         "text": "А сенчи?"
       },
       {
         "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
         "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт."
       },
       {
         "speaker": "main",
-        "emotion": "almost a whisper, sincere, alone at night",
+        "emotion": "sincere, from the heart, soft but clear and close, not a whisper",
         "text": "Аллахым, Тимдин жүрөгүн кубант."
+      }
+    ]
+  },
+  {
+    "id": "ky-b",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "encouraging like a coach, strong voice",
+        "text": "Тим, чыныгы күрөш азыр башталды."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: күчтүү адам — башкаларды жыккан эмес, ачууланганда өзүн кармай алган адам."
+      },
+      {
+        "speaker": "main",
+        "emotion": "clear confident advice, each key word stressed",
+        "text": "Дагы үйрөткөн: ачууң келсе — отур, өтпөсө — жат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "telling the viewer with energy and a smile, rising question",
+        "text": "Бүгүн Тим үч жолу алдады. Эми ага ким ишенет?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; serious, strong",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: элди күлдүрүш үчүн калп сүйлөгөн адамга кайгы болсун. Муну үч жолу кайталаган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "bright and warm, clear voice",
+        "text": "Тамашала. Бирок калп кошпой."
+      },
+      {
+        "speaker": "main",
+        "emotion": "quick and lively, holding back a smile",
+        "text": "Тим, артыңда музоо турат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "triumphant, smiling, short pause before it",
+        "text": "Мен чын айттым."
+      },
+      {
+        "speaker": "main",
+        "emotion": "lively, pointing at the dog, full voice",
+        "text": "Карачы, ал да суусап турат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял суусап өлүп бараткан итти көргөн. Бут кийимин жоолугуна байлап, кудуктан суу алып берген."
+      },
+      {
+        "speaker": "main",
+        "emotion": "heartfelt and glad, full voice",
+        "text": "Ошол үчүн Аллах анын күнөөсүн кечирген."
+      },
+      {
+        "speaker": "main",
+        "emotion": "trying not to laugh, two short clear phrases",
+        "text": "Тим… Идиш бар. Суу да бар."
+      }
+    ]
+  },
+  {
+    "id": "ky-c",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "surprised, lively, rising question",
+        "text": "Тим, велосипедиңди эмнеге байлаган жоксуң?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммаддан, саллаллаху алейхи ва саллам, бир киши сураган: «Төөмдү байлап тобокел кылайынбы же бош коюппу?»"
+      },
+      {
+        "speaker": "main",
+        "emotion": "clear, strong and simple, key words stressed",
+        "text": "Жооп мындай болгон: «Байла, анан тобокел кыл»."
+      },
+      {
+        "speaker": "main",
+        "emotion": "teasing, bright, smiling, clear rising question",
+        "text": "Ачкычы кайда?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: банкрот — кыяматка намазы, орозосу, зекети менен келген адам."
+      },
+      {
+        "speaker": "main",
+        "emotion": "serious, strong voice, each part separate and stressed",
+        "text": "Бирок бирөөнү сөккөн, бирөөгө жалаа жапкан, бирөөнүн акысын жеген. Анын соопторун ошолорго бөлүп беришет."
+      },
+      {
+        "speaker": "main",
+        "emotion": "one clear strong word, embarrassed smile, short pause before it",
+        "text": "Меники."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: кыямат болоюн деп калса да, колуңда көчөт болсо, үлгүрсөң — отургуз."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm and certain, strong voice",
+        "text": "Сен отургуз. Калганы — Аллахтан."
+      },
+      {
+        "speaker": "main",
+        "emotion": "deadpan but clear and strong, a hint of a smile",
+        "text": "Беш жылдан кийин."
+      }
+    ]
+  },
+  {
+    "id": "ky-a2",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lively, smiling, clear rising question",
+        "text": "А сенчи?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт."
+      },
+      {
+        "speaker": "main",
+        "emotion": "sincere, from the heart, soft but clear and close, not a whisper",
+        "text": "Аллахым, Тимдин жүрөгүн кубант."
+      },
+      {
+        "speaker": "main",
+        "emotion": "energetic, in the middle of packing, clear rising question",
+        "text": "Тим, үч күнгө кетип жатабыз. Мышыгыңа ким тамак берет?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "firm and clear, each short phrase separate, worry grows towards the last question",
+        "text": "Эшик жабык. Терезе жабык. Кайдан табат?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; the end is serious and heartfelt, still in full voice",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял мышыкты камап койгон. Тамак да, суу да берген эмес, коё да берген эмес. Мышык өлүп калган. Ошол үчүн аял жазаланган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm and heartfelt, full voice",
+        "text": "Мышык айта албайт. Ал сени күтөт."
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused and curious, smiling, clear rising question",
+        "text": "Көз тийбесин деп жатасыңбы?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, үйрөткөн: бир тууганыңдан өзүңө жаккан нерсени көрсөң, ага береке тиле."
+      },
+      {
+        "speaker": "main",
+        "emotion": "bright and warm, clear voice",
+        "text": "Мисалы: «Аллах береке берсин!»"
+      },
+      {
+        "speaker": "main",
+        "emotion": "laughing a little, generous, bright",
+        "text": "Мә, ал. Жарымы сага."
+      },
+      {
+        "speaker": "main",
+        "emotion": "surprised, a lively real question, voice rises at the end",
+        "text": "Тим, бул да калп болуп калбайбы?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Бир эне баласын ушинтип чакырган. Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, андан: «Эмне бермек элең?» — деп сураган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "storytelling, engaged, strong stress on the last words",
+        "text": "Эне: «Курма», — деген. Ошондо ага: «Эч нерсе бербесең, сага бир калп жазылмак», — деген."
+      }
+    ]
+  },
+  {
+    "id": "ky-b2",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lively, pointing at the dog, full voice",
+        "text": "Карачы, ал да суусап турат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял суусап өлүп бараткан итти көргөн. Бут кийимин жоолугуна байлап, кудуктан суу алып берген."
+      },
+      {
+        "speaker": "main",
+        "emotion": "heartfelt and glad, full voice",
+        "text": "Ошол үчүн Аллах анын күнөөсүн кечирген."
+      },
+      {
+        "speaker": "main",
+        "emotion": "trying not to laugh, two short clear phrases",
+        "text": "Тим… Идиш бар. Суу да бар."
+      },
+      {
+        "speaker": "main",
+        "emotion": "telling the viewer with energy and a smile, rising question",
+        "text": "Бүгүн Тим үч жолу алдады. Эми ага ким ишенет?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; serious, strong",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: элди күлдүрүш үчүн калп сүйлөгөн адамга кайгы болсун. Муну үч жолу кайталаган."
+      },
+      {
+        "speaker": "main",
+        "emotion": "bright and warm, clear voice",
+        "text": "Тамашала. Бирок калп кошпой."
+      },
+      {
+        "speaker": "main",
+        "emotion": "quick and lively, holding back a smile",
+        "text": "Тим, артыңда музоо турат."
+      },
+      {
+        "speaker": "main",
+        "emotion": "triumphant, smiling, short pause before it",
+        "text": "Мен чын айттым."
+      },
+      {
+        "speaker": "main",
+        "emotion": "encouraging like a coach, strong voice",
+        "text": "Тим, чыныгы күрөш азыр башталды."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: күчтүү адам — башкаларды жыккан эмес, ачууланганда өзүн кармай алган адам."
+      },
+      {
+        "speaker": "main",
+        "emotion": "clear confident advice, each key word stressed",
+        "text": "Дагы үйрөткөн: ачууң келсе — отур, өтпөсө — жат."
+      }
+    ]
+  },
+  {
+    "id": "ky-c2",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: кыямат болоюн деп калса да, колуңда көчөт болсо, үлгүрсөң — отургуз."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm and certain, strong voice",
+        "text": "Сен отургуз. Калганы — Аллахтан."
+      },
+      {
+        "speaker": "main",
+        "emotion": "deadpan but clear and strong, a hint of a smile",
+        "text": "Беш жылдан кийин."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: банкрот — кыяматка намазы, орозосу, зекети менен келген адам."
+      },
+      {
+        "speaker": "main",
+        "emotion": "serious, strong voice, each part separate and stressed",
+        "text": "Бирок бирөөнү сөккөн, бирөөгө жалаа жапкан, бирөөнүн акысын жеген. Анын соопторун ошолорго бөлүп беришет."
+      },
+      {
+        "speaker": "main",
+        "emotion": "one clear strong word, embarrassed smile, short pause before it",
+        "text": "Меники."
+      },
+      {
+        "speaker": "main",
+        "emotion": "surprised, lively, rising question",
+        "text": "Тим, велосипедиңди эмнеге байлаган жоксуң?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+        "text": "Пайгамбарыбыз Мухаммаддан, саллаллаху алейхи ва саллам, бир киши сураган: «Төөмдү байлап тобокел кылайынбы же бош коюппу?»"
+      },
+      {
+        "speaker": "main",
+        "emotion": "clear, strong and simple, key words stressed",
+        "text": "Жооп мындай болгон: «Байла, анан тобокел кыл»."
+      },
+      {
+        "speaker": "main",
+        "emotion": "teasing, bright, smiling, clear rising question",
+        "text": "Ачкычы кайда?"
       }
     ]
   },
@@ -212,75 +547,6 @@
     ]
   },
   {
-    "id": "ky-b",
-    "language": "ky-KG",
-    "styles": {
-      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "calm, encouraging, standing beside him",
-        "text": "Тим, чыныгы күрөш азыр башталды."
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: күчтүү адам — башкаларды жыккан эмес, ачууланганда өзүн кармай алган адам."
-      },
-      {
-        "speaker": "main",
-        "emotion": "gentle advice, unhurried",
-        "text": "Дагы үйрөткөн: ачууң келсе — отур, өтпөсө — жат."
-      },
-      {
-        "speaker": "main",
-        "emotion": "telling the viewer, with a light smile",
-        "text": "Бүгүн Тим үч жолу алдады. Эми ага ким ишенет?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, serious",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: элди күлдүрүш үчүн калп сүйлөгөн адамга кайгы болсун. Муну үч жолу кайталаган."
-      },
-      {
-        "speaker": "main",
-        "emotion": "warm, simple",
-        "text": "Тамашала. Бирок калп кошпой."
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm, as if by the way",
-        "text": "Тим, артыңда музоо турат."
-      },
-      {
-        "speaker": "main",
-        "emotion": "dry, short pause before it",
-        "text": "Мен чын айттым."
-      },
-      {
-        "speaker": "main",
-        "emotion": "kind, looking at the dog",
-        "text": "Карачы, ал да суусап турат."
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял суусап өлүп бараткан итти көргөн. Бут кийимин жоолугуна байлап, кудуктан суу алып берген."
-      },
-      {
-        "speaker": "main",
-        "emotion": "quiet, heartfelt",
-        "text": "Ошол үчүн Аллах анын күнөөсүн кечирген."
-      },
-      {
-        "speaker": "main",
-        "emotion": "trying not to laugh, two short phrases",
-        "text": "Тим… Идиш бар. Суу да бар."
-      }
-    ]
-  },
-  {
     "id": "ky-t2",
     "language": "ky-KG",
     "styles": {
@@ -366,65 +632,6 @@
         "speaker": "second",
         "emotion": "thinking, then decided",
         "text": "Анда… күтөм."
-      }
-    ]
-  },
-  {
-    "id": "ky-c",
-    "language": "ky-KG",
-    "styles": {
-      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "surprised, friendly",
-        "text": "Тим, велосипедиңди эмнеге байлаган жоксуң?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
-        "text": "Пайгамбарыбыз Мухаммаддан, саллаллаху алейхи ва саллам, бир киши сураган: «Төөмдү байлап тобокел кылайынбы же бош коюппу?»"
-      },
-      {
-        "speaker": "main",
-        "emotion": "clear and simple",
-        "text": "Жооп мындай болгон: «Байла, анан тобокел кыл»."
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm, dry humor",
-        "text": "Ачкычы кайда?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: банкрот — кыяматка намазы, орозосу, зекети менен келген адам."
-      },
-      {
-        "speaker": "main",
-        "emotion": "serious, each part separate",
-        "text": "Бирок бирөөнү сөккөн, бирөөгө жалаа жапкан, бирөөнүн акысын жеген. Анын соопторун ошолорго бөлүп беришет."
-      },
-      {
-        "speaker": "main",
-        "emotion": "dry, one word, short pause before it",
-        "text": "Меники."
-      },
-      {
-        "speaker": "main",
-        "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: кыямат болоюн деп калса да, колуңда көчөт болсо, үлгүрсөң — отургуз."
-      },
-      {
-        "speaker": "main",
-        "emotion": "warm, certain",
-        "text": "Сен отургуз. Калганы — Аллахтан."
-      },
-      {
-        "speaker": "main",
-        "emotion": "dry, calm",
-        "text": "Беш жылдан кийин."
       }
     ]
   },

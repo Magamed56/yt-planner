@@ -51,14 +51,14 @@
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "calm, encouraging, standing beside him",
+      "emotion": "encouraging like a coach, strong voice",
       "text": "Тим, чыныгы күрөш азыр башталды.",
       "ru": "Тим, настоящая борьба началась сейчас."
     },
     {
       "scene": 5,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: күчтүү адам — башкаларды жыккан эмес, ачууланганда өзүн кармай алган адам.",
       "ru": "Пророк наш Мухаммад ﷺ сказал: силён не тот, кто валит других, а тот, кто владеет собой в гневе.",
       "kind": "retelling",
@@ -67,7 +67,7 @@
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "gentle advice, unhurried",
+      "emotion": "clear confident advice, each key word stressed",
       "text": "Дагы үйрөткөн: ачууң келсе — отур, өтпөсө — жат.",
       "ru": "Ещё учил: разозлился — сядь, не прошло — ляг.",
       "kind": "retelling",

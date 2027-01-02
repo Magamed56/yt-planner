@@ -32,7 +32,7 @@
     {
       "scene": 2,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: банкрот — кыяматка намазы, орозосу, зекети менен келген адам.",
       "ru": "Пророк наш Мухаммад ﷺ сказал: банкрот — тот, кто придёт в Судный день с намазом, постом и закятом.",
       "kind": "retelling",
@@ -41,7 +41,7 @@
     {
       "scene": 3,
       "speaker": "main",
-      "emotion": "serious, each part separate",
+      "emotion": "serious, strong voice, each part separate and stressed",
       "text": "Бирок бирөөнү сөккөн, бирөөгө жалаа жапкан, бирөөнүн акысын жеген. Анын соопторун ошолорго бөлүп беришет.",
       "ru": "Но одного обругал, другого оклеветал, у третьего съел его долю. Его награды раздадут им.",
       "kind": "retelling",
@@ -64,7 +64,7 @@
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "dry, one word, short pause before it",
+      "emotion": "one clear strong word, embarrassed smile, short pause before it",
       "text": "Меники.",
       "ru": "Моя."
     },

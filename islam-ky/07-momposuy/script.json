@@ -35,7 +35,7 @@
     {
       "scene": 3,
       "speaker": "main",
-      "emotion": "gentle, not scolding, a real question",
+      "emotion": "surprised, a lively real question, voice rises at the end",
       "text": "Тим, бул да калп болуп калбайбы?",
       "ru": "Тим, а это не получается ложь?"
     },
@@ -49,7 +49,7 @@
     {
       "scene": 5,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
       "text": "Бир эне баласын ушинтип чакырган. Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, андан: «Эмне бермек элең?» — деп сураган.",
       "ru": "Одна мать так позвала ребёнка. Пророк наш Мухаммад ﷺ спросил её: «Что ты хотела дать?»",
       "kind": "retelling",
@@ -58,7 +58,7 @@
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "thoughtful, unhurried",
+      "emotion": "storytelling, engaged, strong stress on the last words",
       "text": "Эне: «Курма», — деген. Ошондо ага: «Эч нерсе бербесең, сага бир калп жазылмак», — деген.",
       "ru": "Мать сказала: «Финик». Тогда он сказал ей: «Если бы ты ничего не дала, тебе записали бы одну ложь».",
       "kind": "retelling",

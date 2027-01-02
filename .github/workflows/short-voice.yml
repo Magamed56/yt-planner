@@ -38,11 +38,20 @@ jobs:
           else
             echo "Ветки с записями ещё нет — начинаем с пустой папки."
           fi
+      - name: Прежние записи — в сторону, для сравнения на слух
+        run: cp -r short-voice/out "$RUNNER_TEMP/prev"
       - name: Gemini TTS
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
         run: node short-voice/tts.mjs
+      - name: Проверка на слух (бесплатная модель Gemini)
+        if: always()
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+        run: PREV_DIR="$RUNNER_TEMP/prev" node short-voice/listen.mjs
       - name: Результат — в ветку claude/short-voice-out
         if: always()
         env:

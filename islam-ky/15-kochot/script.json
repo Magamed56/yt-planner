@@ -32,7 +32,7 @@
     {
       "scene": 2,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: кыямат болоюн деп калса да, колуңда көчөт болсо, үлгүрсөң — отургуз.",
       "ru": "Пророк наш Мухаммад ﷺ сказал: даже если вот-вот наступит Судный час, а у тебя в руке саженец, успеваешь — посади.",
       "kind": "retelling",
@@ -48,7 +48,7 @@
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "warm, certain",
+      "emotion": "warm and certain, strong voice",
       "text": "Сен отургуз. Калганы — Аллахтан.",
       "ru": "Ты посади. Остальное — от Аллаха.",
       "kind": "author"
@@ -63,7 +63,7 @@
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "dry, calm",
+      "emotion": "deadpan but clear and strong, a hint of a smile",
       "text": "Беш жылдан кийин.",
       "ru": "Через пять лет."
     },

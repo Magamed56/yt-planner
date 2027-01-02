@@ -25,7 +25,7 @@
     {
       "scene": 1,
       "speaker": "main",
-      "emotion": "friendly, asking in the middle of packing",
+      "emotion": "energetic, in the middle of packing, clear rising question",
       "text": "Тим, үч күнгө кетип жатабыз. Мышыгыңа ким тамак берет?",
       "ru": "Тим, мы уезжаем на три дня. Кто покормит твою кошку?"
     },
@@ -39,14 +39,14 @@
     {
       "scene": 3,
       "speaker": "main",
-      "emotion": "calm, each short phrase separate",
+      "emotion": "firm and clear, each short phrase separate, worry grows towards the last question",
       "text": "Эшик жабык. Терезе жабык. Кайдан табат?",
       "ru": "Дверь закрыта. Окно закрыто. Откуда найдёт?"
     },
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then quiet and sad",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; the end is serious and heartfelt, still in full voice",
       "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял мышыкты камап койгон. Тамак да, суу да берген эмес, коё да берген эмес. Мышык өлүп калган. Ошол үчүн аял жазаланган.",
       "ru": "Пророк наш Мухаммад ﷺ сказал: одна женщина заперла кошку. Не давала ни еды, ни воды и не отпускала. Кошка умерла. За это женщина была наказана.",
       "kind": "retelling",
@@ -62,7 +62,7 @@
     {
       "scene": 6,
       "speaker": "main",
-      "emotion": "quiet, warm",
+      "emotion": "warm and heartfelt, full voice",
       "text": "Мышык айта албайт. Ал сени күтөт.",
       "ru": "Кошка не может сказать. Она тебя ждёт."
     },
