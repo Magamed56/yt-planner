@@ -1340,5 +1340,393 @@
         "text": "Fine. But she brings her own suitcase."
       }
     ]
+  },
+  {
+    "id": "snow-a-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "playful and sure of himself, hopeful countdown, then deflated deadpan",
+        "text": "Как делают снег, когда снега нет? Смотри! Шланг вверх, вода летит, сейчас станет снегом… сейчас… Нет. Это дождь."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm and amused, conspiratorial, ends determined",
+        "text": "Тиму срочно нужен один снежок. Прошлой зимой я в него попал. Всего разок! И он целый год ждёт ответного броска. Варежка готова. Замах готов. А на улице — плюс шесть и зелёная трава. Хорошо, Тим. Не падает сам — значит, добудем."
+      },
+      {
+        "speaker": "main",
+        "emotion": "bright idea, then amused storytelling, a little wonder at the end",
+        "text": "Где снег идёт даже летом? В кино! Только в старых фильмах с неба часто сыпались… кукурузные хлопья. Крашеные, белые. И так хрустели под ногами, что актёрам приходилось записывать слова заново. А в сорок шестом, для фильма «Эта прекрасная жизнь», смешали пену из огнетушителя, мыло, сахар и воду. Тихо, красиво — и награда киноакадемии!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "kind, clear, a small smile",
+        "text": "Потому что это пена, Тим. Она только играет снег. А нам нужен настоящий — из замёрзшей воды."
+      }
+    ]
+  },
+  {
+    "id": "snow-b-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, sympathetic, building up to a happy surprise",
+        "text": "И тут — история. Америка, тысяча девятьсот пятидесятый. Зима без снега. Хозяин одной горы покупает примерно пятьсот тонн льда, дробит и сыплет на склон. Через две недели — вези ещё! А в том же штате грустят инженеры. Они делают лыжи. Нет снега — нет покупателей! И вот в марте они берут садовый шланг, компрессор для краски и насадку. Вода, сжатый воздух, холод… Пшш! И на земле — больше полуметра снега!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "deadpan, then brisk",
+        "text": "Шланг есть. Нет мороза и сжатого воздуха. Поехали в горы."
+      },
+      {
+        "speaker": "main",
+        "emotion": "teasing riddle, intrigued",
+        "text": "А теперь загадка. На горе плюс один — а пушка работает! Как? Посмотри на Тима: он с утра мокрый."
+      },
+      {
+        "speaker": "main",
+        "emotion": "delighted that the friend is right, then clear and unhurried",
+        "text": "Вот именно! Ты — мокрый градусник. Вода испаряется и уносит тепло. Оберни термометр мокрой тряпочкой — он покажет меньше сухого. Пушка смотрит именно на мокрый! Ей нужно минус два с половиной. И чем суше воздух, тем это проще. Влажность двадцать процентов — снег получится даже при плюс трёх. А в сыром тумане и ноля мало: нужен мороз. Капли остывают на лету — и сами помогают себе замёрзнуть."
+      }
+    ]
+  },
+  {
+    "id": "snow-c-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "fascinated, close and clear, like looking inside a toy, quick on the click",
+        "text": "Знакомься: снежная пушка. Стреляет водой. Заглянем внутрь! По кругу — форсунки. Одни дробят воду на мелкие капли. Другие, совсем крошечные, выдувают её вместе со сжатым воздухом. Воздух вырывается наружу, резко остывает — и водяная пыль становится ледяными крупинками. Это зародыши. Без них вода упрямится: может не замёрзнуть и при минус пяти. А тут вентилятор бросает всё в небо, капля встречает крупинку — щёлк! Сначала твердеет корочка, потом серединка. И вниз падает не звёздочка, а ледяной шарик. Звёздочки растут в облаках, из водяного пара. А это — просто замёрзшая вода. Зато самая настоящая!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "lower voice, sharing a slightly creepy secret",
+        "text": "Есть и помощник похитрее: белок бактерии. Она живёт на растениях и умеет замораживать воду уже около минус двух. На некоторых курортах его подмешивают прямо в воду."
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm, reassuring, dry humor",
+        "text": "Убитые, Тим. И не здесь. Тут только вода и воздух."
+      }
+    ]
+  },
+  {
+    "id": "snow-d-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "raising the stakes, impressed",
+        "text": "А если совсем жара? Есть машина и для этого. Снаружи контейнер, внутри морозильник. Вода намерзает на холодной стенке, лёд соскребают чешуйками, вентилятор выдувает их наружу. Хоть при плюс тридцати пяти! Правда, и энергии она ест больше, чем пушка в мороз."
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused anecdote, enjoying the absurdity",
+        "text": "А другую машину нашли вообще случайно. Южная Африка, золотой рудник. Лёд там делали, чтобы остужать глубокую шахту. Инженер посмотрел на кучу: да это же снег! Отыскал в прокате лыжи… и прокатился."
+      },
+      {
+        "speaker": "main",
+        "emotion": "switches from joke to real scale, growing amazement, then warm",
+        "text": "Смешно? А на таком снегу проводят Олимпиады. Впервые — в тысяча девятьсот восьмидесятом: зима в Лейк-Плэсиде выдалась сухой. А к Играм две тысячи двадцать шестого, в Италии, сделали почти миллион шестьсот тысяч кубометров. Сложи всё в один куб — выйдет высотой почти с сорокаэтажный дом! Воды на него — примерно двести пятьдесят олимпийских бассейнов. Поэтому снег берегут. В Давосе целую гору на лето накрыли опилками. Слой — сорок сантиметров. Открыли осенью — три четверти на месте!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "suspicious, slow, dry humor",
+        "text": "Можно. А почему ты покраснел?"
+      }
+    ]
+  },
+  {
+    "id": "snow-e-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "hushed excitement, cold night, close to the microphone",
+        "text": "Ночь. Мороз. Пушка ревёт, и на склоне растёт белая гора. Мастер подставляет рукав: крупинки отскакивают — снег сухой, прилипают — мокрый. Тим хватает горсть, лепит…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "quick and encouraging, then awe, then tense whisper",
+        "text": "Слишком сухой! Крупинкам нужно немного воды — это их клей. Мастер прибавляет воды. Тим лепит ещё раз. Держится! Круглый. Тяжёлый. Тот самый. Тим замахивается… Я закрываю глаза…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "relieved, then slowly puzzled",
+        "text": "Везём его домой, в морозилку. Открываю дверцу. А там… уже лежит снежок. Тим. Это чей?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "rising disbelief, cut off mid-sentence",
+        "text": "То есть весь год у тебя был снежок?! И мы всё это…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a pause, deadpan calm, then quiet wonder, then a slow sly smile on the last words",
+        "text": "Ладно. Честно. А за окном… снег. Сам пошёл. Бесплатно. Тим… Беги."
+      }
+    ]
+  },
+  {
+    "id": "snow-tim-ru",
+    "language": "ru",
+    "styles": {
+      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: the mood may differ, but it is always the same person with the same voice, the same age and the same medium pitch range. Make a clear two-second pause between paragraphs. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "text": "Я заказывал снег!"
+      },
+      {
+        "speaker": "second",
+        "text": "Бросаю!.. Ой. Она прилипла."
+      },
+      {
+        "speaker": "second",
+        "text": "Шланг у нас есть!"
+      },
+      {
+        "speaker": "second",
+        "text": "Микробы?! В моём снежке?!"
+      },
+      {
+        "speaker": "second",
+        "text": "И мне холодно! Я что, градусник?"
+      },
+      {
+        "speaker": "second",
+        "text": "Берём лыжи — и в шахту!"
+      },
+      {
+        "speaker": "second",
+        "text": "То есть снег… можно хранить?"
+      },
+      {
+        "speaker": "second",
+        "text": "Рассыпался!"
+      },
+      {
+        "speaker": "second",
+        "text": "Не могу. Он такой красивый."
+      },
+      {
+        "speaker": "second",
+        "text": "Твой! Прошлогодний! Это улика!"
+      }
+    ]
+  },
+  {
+    "id": "snow-a-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "playful and sure of himself, hopeful countdown, then deflated deadpan",
+        "text": "How do you make snow when there is no snow? Watch this! Hose up, water flies, any second now it’s snow… any second… Nope. That’s rain."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm and amused, conspiratorial, ends determined",
+        "text": "Tim needs one snowball. Badly. Last winter, I hit him with one. Just one! He’s been waiting all year to throw back. Mitten: ready. Windup: ready. But it’s forty-three degrees out, and the grass is green. Okay, Tim. If snow won’t come to us, we’ll go get it."
+      },
+      {
+        "speaker": "main",
+        "emotion": "bright idea, then amused storytelling, a little wonder at the end",
+        "text": "Where does it snow in July? In the movies! Except in old movies, that snow was often… cornflakes. Painted white. So crunchy that actors had to re-record their lines. Then, in nineteen forty-six, came “It’s a Wonderful Life”: fire-extinguisher foam, soap, sugar and water. Quiet, pretty — and it won an award from the Academy!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "kind, clear, a small smile",
+        "text": "That’s foam, Tim. It just plays snow in the movies. We need the real thing: frozen water."
+      }
+    ]
+  },
+  {
+    "id": "snow-b-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, sympathetic, building up to a happy surprise",
+        "text": "Here’s a story. Connecticut, nineteen fifty. A winter with no snow. One ski hill owner crushes about five hundred tons of ice and spreads it on the slope. Two weeks later, he needs more! In the same state, engineers who make skis are having a terrible year. No snow, no customers! So in March, they grab a garden hose, a paint-spray compressor and a nozzle. Water, compressed air, cold… Pssssh! On the ground: almost two feet of snow!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "deadpan, then brisk",
+        "text": "We’ve got a hose. We don’t have the cold or the compressor. To the mountains!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "teasing riddle, intrigued",
+        "text": "Now, a riddle. It’s thirty-four degrees up here, above freezing — and the snow gun is running! How? Look at Tim. He’s been wet all day."
+      },
+      {
+        "speaker": "main",
+        "emotion": "delighted that the friend is right, then clear and unhurried",
+        "text": "Exactly! You’re a wet thermometer. Water evaporates and carries heat away. Wrap a thermometer in a wet cloth, and it reads lower. That’s the one the snow gun cares about: it needs twenty-seven and a half. The drier the air, the easier it gets. At twenty percent humidity, you can make snow even at thirty-seven! In damp fog, even thirty-two won’t do. The drops cool as they fly — they help themselves freeze."
+      }
+    ]
+  },
+  {
+    "id": "snow-c-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "fascinated, close and clear, like looking inside a toy, quick on the click",
+        "text": "Meet the snow gun. It shoots water. Let’s look inside! Some nozzles chop the water into tiny drops. Others, even smaller, blast it out with compressed air. The air bursts out, chills in an instant, and the mist turns into specks of ice. Those are the seeds. Without them, water gets stubborn: it can stay liquid even at twenty-three degrees. The fan throws it all into the sky, a drop bumps into a seed — click! First the shell freezes, then the middle. So what lands isn’t a star. It’s a tiny ball of ice. Stars grow in the clouds, out of water vapor. This is just frozen water. But it’s the real deal!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "lower voice, sharing a slightly creepy secret",
+        "text": "There’s a sneakier helper, too: a protein from bacteria. They live on plants and can freeze water at around twenty-eight degrees. Some resorts mix it right in."
+      },
+      {
+        "speaker": "main",
+        "emotion": "calm, reassuring, dry humor",
+        "text": "Dead ones, Tim. And not here. This is just water and air."
+      }
+    ]
+  },
+  {
+    "id": "snow-d-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "raising the stakes, impressed",
+        "text": "What if it’s hot? There’s a machine for that, too: a freezer in a shipping container. Water freezes onto a cold wall, the ice gets scraped off in flakes, and a fan blows them out. Even at ninety-five degrees! It just eats more energy than a snow gun on a cold night."
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused anecdote, enjoying the absurdity",
+        "text": "Another kind was found by accident. A gold mine in South Africa made ice to cool its deep shafts. One engineer looked at the pile: wait, that’s snow! He tracked down some rental skis… and went for a ride."
+      },
+      {
+        "speaker": "main",
+        "emotion": "switches from joke to real scale, growing amazement, then warm",
+        "text": "Sounds silly? They hold the Olympics on this stuff. First time: nineteen eighty, when Lake Placid had a dry winter. For the twenty twenty-six Games in Italy, they made about two million cubic yards. Stack it into one cube — it’s almost forty stories tall! The water would fill about two hundred fifty Olympic pools. So snow is worth saving. In Davos, Switzerland, a whole hill of it spent the summer under sawdust. Sixteen inches deep. In the fall, three quarters was still there!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "suspicious, slow, dry humor",
+        "text": "You can. Why are you turning red?"
+      }
+    ]
+  },
+  {
+    "id": "snow-e-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "hushed excitement, cold night, close to the microphone",
+        "text": "Night. Freezing cold. The gun roars, and a white hill grows on the slope. The snowmaker holds out a sleeve: if the grains bounce, the snow is dry. If they stick, it’s wet. Tim grabs a handful, squeezes…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "quick and encouraging, then awe, then tense whisper",
+        "text": "Too dry! The grains need a little water: that’s their glue. The snowmaker adds some. Tim tries again. It holds! Round. Heavy. The one. Tim winds up… I close my eyes…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "relieved, then slowly puzzled",
+        "text": "We take it home, to the freezer. I open the door. And in there… is a snowball. Tim. Whose is this?"
+      },
+      {
+        "speaker": "main",
+        "emotion": "rising disbelief, cut off mid-sentence",
+        "text": "You had a snowball this whole time?! And we went all the way…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a pause, deadpan calm, then quiet wonder, then a slow sly smile on the last words",
+        "text": "Okay. Fair. And outside the window… it’s snowing. All by itself. For free. Tim… Run."
+      }
+    ]
+  },
+  {
+    "id": "snow-tim-en",
+    "language": "en-US",
+    "styles": {
+      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: the mood may differ, but it is always the same person with the same voice, the same age and the same medium pitch range. Make a clear two-second pause between paragraphs. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "text": "I ordered snow!"
+      },
+      {
+        "speaker": "second",
+        "text": "Here it comes!.. Uh-oh. It’s stuck to me."
+      },
+      {
+        "speaker": "second",
+        "text": "We’ve got a hose!"
+      },
+      {
+        "speaker": "second",
+        "text": "Germs?! In my snowball?!"
+      },
+      {
+        "speaker": "second",
+        "text": "And I’m freezing! What am I, a thermometer?"
+      },
+      {
+        "speaker": "second",
+        "text": "Grab the skis! To the mine!"
+      },
+      {
+        "speaker": "second",
+        "text": "So you can… keep snow?"
+      },
+      {
+        "speaker": "second",
+        "text": "It fell apart!"
+      },
+      {
+        "speaker": "second",
+        "text": "I can’t. It’s too pretty."
+      },
+      {
+        "speaker": "second",
+        "text": "Yours! From last year! It’s evidence!"
+      }
+    ]
   }
 ]
