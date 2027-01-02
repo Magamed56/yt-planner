@@ -25,9 +25,10 @@ from kit import Cam, Mouth, Rays, Rig, Specks, W, H, FPS, blink_at, breath, bump
 CHIN = 1108                                                  # ниже этой строки лиц нет: там подписи
 NEED = {"hook": ["n01-ask", "n01b-ask"], "oven": ["n02-tandoor"], "crust": ["n03-crust"], "answer": ["n04-ardi", "n04b-ardi"], "friend": ["n05-friend", "n05b-friend"],
         "town": ["n07-morning"], "walk": ["n06-walk", "n06b-walk", "n06c-empty"], "hands": ["n08-hands"], "door": ["n09-door"], "table": ["n10b-table"],
-        "joy": ["n14-joy", "n14b-joy", "n10b-table"], "mother": ["n12-mother", "n12b-mother"], "final": ["n13-ardi", "n13b-ardi"]}
-DISSOLVE = {"town": 8, "walk": 8, "door": 7, "table": 7, "joy": 10, "mother": 7, "final": 8}      # кадров; остальные стыки — пар или склейка
-USES = {"oven": ["hook"], "joy": ["table"]}                 # чьим кодом ещё пользуется сцена (для отпечатка в make.py)
+        "joy": ["n14-joy", "n14b-joy", "n10b-table"], "mother": ["n12-mother", "n12b-mother"], "final": ["n13-ardi", "n13b-ardi"],
+        "street": ["n15-tim", "n15b-tim", "n06c-empty"]}
+DISSOLVE = {"town": 8, "walk": 8, "door": 7, "table": 7, "joy": 10, "mother": 7, "final": 8, "street": 9}      # кадров; остальные стыки — пар или склейка
+USES = {"oven": ["hook"], "joy": ["table"], "street": ["walk"]}                 # чьим кодом ещё пользуется сцена (для отпечатка в make.py)
 
 
 def check_pictures(names):
@@ -802,7 +803,49 @@ class Final(Scene):
         return self.dust.draw(f, t, 0.24)
 
 
-SCENES = {"hook": Hook, "oven": Oven, "crust": Crust, "answer": Answer, "friend": Friend, "town": Town, "walk": Walk, "hands": Hands, "door": Door, "table": Table, "joy": Joy, "mother": Mother, "final": Final}
+class Street(Scene):
+    """n15: концовка. Тим несёт хлеб домой по той же улице и говорит в камеру; слышит дуа Арди за кадром, кивает и улыбается."""
+    STEP = 0.56
+
+    def __init__(self, T, name="street"):
+        super().__init__(T, name)
+        a, b = pic("n15-tim"), pic("n15b-tim")
+        self.back = K.blurred(pic("n06c-empty"), 4.6)
+        self.tim = cut_layer("n15-tim")
+        self.lids = K.Lids(a, b, ellipses=[(485, 946, 33, 27), (597, 941, 33, 27)], blur=4)
+        self.say = Mouth(a, b, [((491, 1019), (496, 1022)), ((600, 1011), (597, 1016)), ((541, 1026), (541, 1024)), ((541, 1028), (543, 1047)), ((542, 1034), (543, 1055)), ((543, 1089), (543, 1098))],
+                         polys=[[(484, 1008), (540, 1012), (600, 1000), (612, 1008), (608, 1046), (586, 1080), (562, 1104), (522, 1104), (500, 1080), (480, 1046), (478, 1016)]], blur=7)
+        head = [(330, 900), (340, 800), (385, 725), (480, 695), (570, 700), (690, 745), (735, 830), (730, 930), (700, 1020), (640, 1070), (590, 1085), (543, 1094), (495, 1080), (430, 1068), (380, 1000)]
+        self.rig = Rig(head=(zone(polys=[head], grow=12, blur=16), (543, 1100)), curls=(zone(ellipses=[(535, 770, 220, 90)], blur=34), (535, 880)),
+                       bread=(zone(ellipses=[(540, 1390, 270, 190)], blur=46), (540, 1420)), chest=(zone(ellipses=[(540, 1190, 200, 100)], blur=46), (540, 1400)),
+                       low=(np.clip((K.FY - 1480) / 400, 0, 1).astype(np.float32), (540, 1480)))
+        self.glow = halo(980, 620, 640, 760)
+        self.leaf = Specks(26, (0, 380, 1080, 1500), "dust", seed=71)
+
+    dapple = Walk.dapple
+
+    def frame(self, t):
+        ev, u = self.ev, ramp(t, -0.6, self.sec + 0.6)
+        ph = math.pi * t / self.STEP
+        up_, late, side = abs(math.sin(ph)), abs(math.sin(ph - 0.45)), math.cos(ph)
+        f = np.asarray(shoot(self.back, Cam(540 + 14 * u + 3 * side, 1000 + 1.3 * math.sin(2 * ph + 0.6), 1.20 - 0.10 * u)), np.float32)
+        im = self.tim.copy()
+        self.lids.on(im, blink_at(t, [0.34, ev["done"] + 0.18, ev["bless"] + 0.95, ev["end"] + 0.75]))
+        self.say.on(im, self.mouth("second", t))
+        talk, show = self.talk("second", t), bump(t, ev["bread"] - 0.08, 0.24, 0.85)                 # на слове «нан» чуть поднимает хлеб
+        nod, glad = bump(t, ev["bless"] + 0.55, 0.42, 0.8), ramp(t, ev["bless"] + 0.2, ev["end"])
+        fld = lambda X, Y: self.rig.field(X, Y, head=dict(dy=4.5 * (late - 0.6) + 2.5 * talk + 7 * nod, rot=-0.7 * side + 0.9 * sway(t, 6, 2.9) + 0.8 * talk - 1.3 * glad), curls=dict(dy=3.2 * (late - up_), dx=1.6 * side),      # noqa: E731
+                                          bread=dict(dy=4.5 * (late - 0.5) - 13 * show, rot=0.6 * side, grow=0.022 * show), chest=dict(dy=1.5 * late - 1.5 * show), low=dict(dx=7 * side))
+        dy, dx, r = -7.0 * (up_ - 0.62), 4.0 * side, math.radians(0.32 * side)
+        body = lambda X, Y: (lambda d: (d[0] + dx - r * (Y - 1900), d[1] + dy + r * (X - 540) * 0.5 + 8))(fld(X, Y))      # noqa: E731
+        lay = np.asarray(shoot(im.convert("RGBa"), Cam(540, 1056, 1.125 + 0.035 * u), body), np.float32)
+        lay[..., :3] *= (1 + self.dapple(t) * 0.085)[..., None]
+        f = over(f, lay)
+        f = warm(f, self.glow, 0.05 + 0.05 * glad + 0.012 * sway(t, 3, 1.7), (1.0, 0.82, 0.52))
+        return self.leaf.draw(f, t * 1.5, 0.20)
+
+
+SCENES = {"hook": Hook, "oven": Oven, "crust": Crust, "answer": Answer, "friend": Friend, "town": Town, "walk": Walk, "hands": Hands, "door": Door, "table": Table, "joy": Joy, "mother": Mother, "final": Final, "street": Street}
 
 
 class Shot:
