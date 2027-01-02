@@ -51,7 +51,7 @@
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "worried, strong voice",
+      "emotion": "worried, low and firm chest voice",
       "text": "Тим! Ал турбай калды.",
       "ru": "Тим! Она не встаёт."
     },
@@ -110,7 +110,7 @@
       "scene": 10,
       "speaker": "main",
       "emotion": "suddenly listening, then excited",
-      "text": "Угуп жатасыңбы? Үрүп жатат!",
+      "text": "Уктуңбу? Үрүп жатат!",
       "ru": "Слышишь? Лает!"
     },
     {

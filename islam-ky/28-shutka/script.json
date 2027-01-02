@@ -33,7 +33,7 @@
     {
       "scene": 2,
       "speaker": "main",
-      "emotion": "real panic, loud",
+      "emotion": "alarmed, strong chest voice, both words clear, not shrill",
       "text": "Кана?! Ким?!",
       "ru": "Где?! Кто?!"
     },
@@ -47,7 +47,7 @@
     {
       "scene": 4,
       "speaker": "main",
-      "emotion": "wet and upset, strong voice",
+      "emotion": "wet and upset, low firm voice, question rises only a little",
       "text": "Тим, дагы калппы?",
       "ru": "Тим, опять неправда?"
     },

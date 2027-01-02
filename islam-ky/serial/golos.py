@@ -22,7 +22,7 @@ GAP = {2: {1: .5, 6: 2.6, 7: .8, 8: .5, 9: 1.3, 10: .8, 11: 1.0, 12: 1.6, 13: 3.
        9: {1: .3, 2: .5, 3: 1.6, 4: .8, 6: 1.5, 7: 3.2, 8: 2.4, 9: 1.8, 10: .6, 11: 1.3, 12: .8, 14: 1.8, 15: 1.8, 16: .5, 17: 1.1},
        10: {1: 1.0, 2: 1.3, 3: 1.2, 5: 1.3, 6: 2.6, 7: 1.4, 8: .9, 9: .5, 10: 2.6, 11: .7, 12: 2.8, 13: .6, 15: 1.8, 16: 1.0, 17: 1.2, 18: .3}}
 batches = json.loads((R.parent / "short-voice/batches.json").read_text()); texts = {e["id"]: e for e in json.loads((R.parent / "short-voice/texts.json").read_text())}
-pick = dict(a.split("=") for a in sys.argv[2:])
+pick = {"ky-s05-second#13": "2", **dict(a.split("=") for a in sys.argv[2:])}    # выбрано по живости и замеру гласной
 
 
 def take(name):
@@ -52,6 +52,9 @@ for name in batches:
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True); cache = {}
 for folder in sorted(R.glob("2[1-9]-*")):
     ep = json.loads((folder / "script.json").read_text()); n = ep["serial"]["episode"]; at, rows, mix = 0.0, [], []
+    lack = [s["scene"] for s in ep["scenes"] if "recorded" not in s and not any(k.split("~")[0] == f"{ep['id']}-{s['speaker']}#{s['scene']}" for k in new)]
+    if lack:
+        print(f"серия {n}: не записаны реплики {lack}"); continue
     for s in ep["scenes"]:
         k = f"{ep['id']}-{s['speaker']}#{s['scene']}"
         if "recorded" in s:
