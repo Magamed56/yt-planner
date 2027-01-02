@@ -11,7 +11,7 @@
     {"scene": 1, "speaker": "second", "kind": "question", "emotion": "sincere surprise, he has just noticed his friend buying bread", "text": "Арди, үйгө нан сатып келсең, бул да садака болобу?"},
     {"scene": 2, "speaker": "main", "kind": "retelling", "source": "bukhari-1", "emotion": "warm smile, kind and certain", "text": "Ооба, болот! Бул жерде ниет маанилүү."},
     {"scene": 2, "speaker": "second", "emotion": "short curious question", "text": "Кандай ниет?"},
-    {"scene": 3, "speaker": "main", "kind": "retelling", "source": "bukhari-55", "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then a short pause", "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллям, бул тууралуу айткан. Хадистин мааниси мындай."},
+    {"scene": 3, "speaker": "main", "kind": "retelling", "source": "bukhari-55", "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then a short pause", "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, бул тууралуу айткан. Хадистин мааниси мындай."},
     {"scene": 4, "speaker": "main", "kind": "retelling", "source": "bukhari-55", "emotion": "thoughtful, gentle, unhurried, every phrase clear", "text": "Эгер адам Аллахтан сооп үмүт кылып, үй-бүлөсүнө каражат жумшаса, бул ага садака болуп эсептелет."},
     {"scene": 5, "speaker": "main", "kind": "author", "emotion": "quiet, heartfelt closing thought, a small pause between the two sentences", "text": "Нанды үйдөгүлөр көрөт. Ниетиңди Аллах билет."}
   ],

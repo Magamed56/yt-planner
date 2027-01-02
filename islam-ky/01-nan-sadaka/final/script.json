@@ -1,0 +1,14 @@
+{
+  "id": "ky-nan-final",
+  "title": "Концовка «Нана»: Тим тоже несёт хлеб домой",
+  "queue_before": "mandarin",
+  "sources": {},
+  "scenes": [
+    {"scene": 1, "speaker": "second", "kind": "author", "emotion": "happy and a little proud, he is carrying warm bread home, he speaks warmly to his friend", "text": "Мен да үйгө нан алып баратам!"},
+    {"scene": 2, "speaker": "main", "kind": "author", "emotion": "quiet, kind and sincere, a short warm wish, unhurried", "text": "Аллах кабыл кылсын."}
+  ],
+  "variants": [
+    {"for": 1, "speaker": "second", "kind": "author", "emotion": "the same happy warm tone, a little softer", "text": "Мен да үйгө нан алып баратам!"},
+    {"for": 2, "speaker": "main", "kind": "author", "emotion": "the same quiet sincere wish, a little warmer, with a smile", "text": "Аллах кабыл кылсын."}
+  ]
+}

@@ -1,5 +1,35 @@
 [
   {
+    "id": "ky-nan-final",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue.",
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a warm, sincere young man explaining something meaningful to a close friend. Calm confidence, genuine kindness, natural breathing and expressive conversational intonation. Use gentle emotional emphasis and meaningful pauses. Pronounce Islamic expressions carefully and respectfully. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "happy and a little proud, he is carrying warm bread home, he speaks warmly to his friend",
+        "text": "Мен да үйгө нан алып баратам!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "quiet, kind and sincere, a short warm wish, unhurried",
+        "text": "Аллах кабыл кылсын."
+      },
+      {
+        "speaker": "second",
+        "emotion": "the same happy warm tone, a little softer",
+        "text": "Мен да үйгө нан алып баратам!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "the same quiet sincere wish, a little warmer, with a smile",
+        "text": "Аллах кабыл кылсын."
+      }
+    ]
+  },
+  {
     "id": "mandarin",
     "styles": {
       "main": "Speak naturally like a young man telling a funny personal story to his best friend. Warm, expressive, spontaneous, emotionally believable. Playful curiosity, conspiratorial whisper, genuine surprise, subtle breathing and dry humor. Natural changes in pitch and rhythm. No robotic delivery, no advertising voice, no overacting.",
