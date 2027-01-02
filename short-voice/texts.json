@@ -1,5 +1,88 @@
 [
   {
+    "id": "bowl-tim-ru",
+    "language": "ru",
+    "styles": {
+      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: the mood may differ, but it is always the same person with the same voice, the same age and the same medium pitch range. Make a clear two-second pause between paragraphs. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "text": "Видел?! Её кто-то держит!"
+      },
+      {
+        "speaker": "second",
+        "text": "Так он до сих пор там?!"
+      },
+      {
+        "speaker": "second",
+        "text": "А нос куда?"
+      },
+      {
+        "speaker": "second",
+        "text": "Держит! Я же говорил!"
+      },
+      {
+        "speaker": "second",
+        "text": "Их двадцать! А я один!"
+      },
+      {
+        "speaker": "second",
+        "text": "Вот кто её держит! Верёвочка!"
+      },
+      {
+        "speaker": "second",
+        "text": "Так это шестая виновата?! Где она?"
+      },
+      {
+        "speaker": "second",
+        "text": "Падай, падай, падай!"
+      },
+      {
+        "speaker": "second",
+        "text": "Но она же упала!"
+      },
+      {
+        "speaker": "second",
+        "text": "Так это ТЫ её держала?!"
+      }
+    ]
+  },
+  {
+    "id": "ky-v4",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "delighted, admiring; then three quick dry spitting sounds over the shoulder against the evil eye, with a clear T-F: tfu, tfu, tfu",
+        "text": "Арди, велосипедиң кандай сонун! Тьфу, тьфу, тьфу!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "delighted, admiring; then three quick dry spitting sounds over the shoulder against the evil eye, with a clear T-F: tfu, tfu, tfu",
+        "text": "Арди, велосипедиң кандай сонун! Тфу! Тфу! Тфу!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "cheerful and generous, full bright voice at normal volume, giving a friend his last candy; the first word is the Kyrgyz word for “here, take it”, vowel as in «эне» and «мен», never ma",
+        "text": "Ме! Ал, акыркысы!"
+      },
+      {
+        "speaker": "second",
+        "emotion": "cheerful and generous, full bright voice at normal volume, giving a friend his last candy; the first word is the Kyrgyz word for “here, take it”, vowel as in «эне» and «мен», never ma",
+        "text": "Мэ! Ал! Акыркысы."
+      },
+      {
+        "speaker": "second",
+        "emotion": "cheerful and generous, full bright voice at normal volume, giving a friend his last candy; the first word is the Kyrgyz word for “here, take it”, vowel as in «эне» and «мен», never ma",
+        "text": "Ме, ал. Акыркысы!"
+      }
+    ]
+  },
+  {
     "id": "ky-v1",
     "language": "ky-KG",
     "styles": {
@@ -25,30 +108,6 @@
         "speaker": "main",
         "emotion": "full, confident, lively voice with a wide melody, sharing something important with a friend; every word of the salawat complete and clear; «Оомийин» starts with a long round O: oo-mee-yin",
         "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин! Сага да ошондой болсун!» — дейт."
-      }
-    ]
-  },
-  {
-    "id": "ky-v2",
-    "language": "ky-KG",
-    "styles": {
-      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "second",
-        "emotion": "a little ashamed but warm and clear; the first word is the Kyrgyz word for “here, take it”: one short syllable, vowel as in «эне» and «мен», never ma",
-        "text": "Ме! Ал… Акыркысы."
-      },
-      {
-        "speaker": "second",
-        "emotion": "a little ashamed but warm and clear; the first word is the Kyrgyz word for “here, take it”: one short syllable, vowel as in «эне» and «мен», never ma",
-        "text": "Мэ! Ал… Акыркысы."
-      },
-      {
-        "speaker": "second",
-        "emotion": "a little ashamed but warm and clear; the first word is the Kyrgyz word for “here, take it”: one short syllable, vowel as in «эне» and «мен», never ma",
-        "text": "Мээ! Ал… Акыркысы."
       }
     ]
   },
@@ -2522,55 +2581,6 @@
         "speaker": "main",
         "emotion": "after a pause, tender deadpan, a smile on the last two words",
         "text": "Прабабушка молчит. Улыбается. И заказывает самую большую пиццу. С двойным сыром. Ну вот, Тим. Познакомились."
-      }
-    ]
-  },
-  {
-    "id": "bowl-tim-ru",
-    "language": "ru",
-    "styles": {
-      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: the mood may differ, but it is always the same person with the same voice, the same age and the same medium pitch range. Make a clear two-second pause between paragraphs. Read only the dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "second",
-        "text": "Видел?! Её кто-то держит!"
-      },
-      {
-        "speaker": "second",
-        "text": "Так он до сих пор там?!"
-      },
-      {
-        "speaker": "second",
-        "text": "А нос куда?"
-      },
-      {
-        "speaker": "second",
-        "text": "Держит! Я же говорил!"
-      },
-      {
-        "speaker": "second",
-        "text": "Их двадцать! А я один!"
-      },
-      {
-        "speaker": "second",
-        "text": "Вот кто её держит! Верёвочка!"
-      },
-      {
-        "speaker": "second",
-        "text": "Так это шестая виновата?! Где она?"
-      },
-      {
-        "speaker": "second",
-        "text": "Падай, падай, падай!"
-      },
-      {
-        "speaker": "second",
-        "text": "Но она же упала!"
-      },
-      {
-        "speaker": "second",
-        "text": "Так это ТЫ её держала?!"
       }
     ]
   },
