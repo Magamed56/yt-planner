@@ -1,5 +1,57 @@
 [
   {
+    "id": "ky-p1",
+    "language": "ky-KG",
+    "styles": {
+      "second": "Speak in natural native Kyrgyz. Sound like a curious, friendly young man asking a sincere question. Express genuine surprise and interest. Natural conversational rhythm, subtle emotions, no exaggerated comedy. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "emotion": "a little ashamed but warm and clear, giving away his last candy; the first word «Мэ» is pronounced meh, with the vowel of «эне», never ma",
+        "text": "Мэ, ал… Акыркысы."
+      },
+      {
+        "speaker": "second",
+        "emotion": "suddenly determined, generous; the first word «Мэ» is pronounced meh, with the vowel of «эне», never ma",
+        "text": "Мэ! Менин бут кийимимден ич!"
+      }
+    ]
+  },
+  {
+    "id": "ky-p2",
+    "language": "ky-KG",
+    "styles": {
+      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "laughing a little, generous, bright; the first word «Мэ» is pronounced meh, with the vowel of «эне», never ma",
+        "text": "Мэ, ал. Жарымы сага."
+      },
+      {
+        "speaker": "main",
+        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; «Оомийин» is pronounced the Kyrgyz way: oo-mee-yin, starting with a long O, never amin",
+        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт."
+      }
+    ]
+  },
+  {
+    "id": "ky-p3",
+    "language": "ky-KG",
+    "styles": {
+      "sister": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. Sound like a lively little girl talking to two older boys at home: her brother and his best friend. Light, clear, high and childlike voice, sincere emotions, natural conversational rhythm. Avoid Russian accent and exaggerated acting. Read only the provided dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "sister",
+        "emotion": "curious, clear childlike voice, close, not a whisper",
+        "text": "Эмне кылып жатасың?"
+      }
+    ]
+  },
+  {
     "id": "ky-a",
     "language": "ky-KG",
     "styles": {
@@ -203,85 +255,6 @@
         "speaker": "main",
         "emotion": "deadpan but clear and strong, a hint of a smile",
         "text": "Беш жылдан кийин."
-      }
-    ]
-  },
-  {
-    "id": "ky-a2",
-    "language": "ky-KG",
-    "styles": {
-      "main": "Speak in natural native Kyrgyz with authentic Kyrgyz pronunciation. You are a lively, cheerful young man telling his best friend something he is truly excited about. Full, strong, bright voice with energy and a smile, close to the microphone, clearly projected from the first word to the last. Vary pitch, speed and intensity widely and naturally: questions rise, key words are stressed, surprise is audible. Brisk conversational pace, short meaningful pauses. When retelling the words of the Prophet stay respectful and just as strong: confident, clear, full voice, never quiet, sleepy or monotone, every word of the salawat complete. Keep the same energy in every paragraph; do not fade, mumble, whisper or drop your voice at the end of phrases. Avoid Russian accent, robotic rhythm, exaggerated acting and commercial delivery. Read only the provided dialogue."
-    },
-    "scenes": [
-      {
-        "speaker": "main",
-        "emotion": "lively, smiling, clear rising question",
-        "text": "А сенчи?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт."
-      },
-      {
-        "speaker": "main",
-        "emotion": "sincere, from the heart, soft but clear and close, not a whisper",
-        "text": "Аллахым, Тимдин жүрөгүн кубант."
-      },
-      {
-        "speaker": "main",
-        "emotion": "energetic, in the middle of packing, clear rising question",
-        "text": "Тим, үч күнгө кетип жатабыз. Мышыгыңа ким тамак берет?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "firm and clear, each short phrase separate, worry grows towards the last question",
-        "text": "Эшик жабык. Терезе жабык. Кайдан табат?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; the end is serious and heartfelt, still in full voice",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял мышыкты камап койгон. Тамак да, суу да берген эмес, коё да берген эмес. Мышык өлүп калган. Ошол үчүн аял жазаланган."
-      },
-      {
-        "speaker": "main",
-        "emotion": "warm and heartfelt, full voice",
-        "text": "Мышык айта албайт. Ал сени күтөт."
-      },
-      {
-        "speaker": "main",
-        "emotion": "amused and curious, smiling, clear rising question",
-        "text": "Көз тийбесин деп жатасыңбы?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
-        "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, үйрөткөн: бир тууганыңдан өзүңө жаккан нерсени көрсөң, ага береке тиле."
-      },
-      {
-        "speaker": "main",
-        "emotion": "bright and warm, clear voice",
-        "text": "Мисалы: «Аллах береке берсин!»"
-      },
-      {
-        "speaker": "main",
-        "emotion": "laughing a little, generous, bright",
-        "text": "Мә, ал. Жарымы сага."
-      },
-      {
-        "speaker": "main",
-        "emotion": "surprised, a lively real question, voice rises at the end",
-        "text": "Тим, бул да калп болуп калбайбы?"
-      },
-      {
-        "speaker": "main",
-        "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
-        "text": "Бир эне баласын ушинтип чакырган. Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, андан: «Эмне бермек элең?» — деп сураган."
-      },
-      {
-        "speaker": "main",
-        "emotion": "storytelling, engaged, strong stress on the last words",
-        "text": "Эне: «Курма», — деген. Ошондо ага: «Эч нерсе бербесең, сага бир калп жазылмак», — деген."
       }
     ]
   },
@@ -510,7 +483,8 @@
         "emotion": "dry, then slowly smiling",
         "text": "Өзүм менен. Жеңип калдым окшойт."
       }
-    ]
+    ],
+    "listen": true
   },
   {
     "id": "ky-sis",
@@ -544,7 +518,8 @@
         "emotion": "curious, surprised",
         "text": "Ким менен?"
       }
-    ]
+    ],
+    "listen": true
   },
   {
     "id": "ky-t2",
@@ -633,7 +608,8 @@
         "emotion": "thinking, then decided",
         "text": "Анда… күтөм."
       }
-    ]
+    ],
+    "listen": true
   },
   {
     "id": "ky-nan-final",
@@ -2362,6 +2338,346 @@
       {
         "speaker": "second",
         "text": "Yours! From last year! It’s evidence!"
+      }
+    ]
+  },
+  {
+    "id": "bowl-a-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious and playful, quick on the crash, then quiet amazement at the last words",
+        "text": "Что происходит за стеной боулинга? Смотри! Шар катится… бум! Девять кегель улетели в темноту. Сверху опускаются щипцы, берут последнюю за шею, поднимают, под ней подметают… и ставят обратно."
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused, conspiratorial, ends ready for an adventure",
+        "text": "Тим проигрывает прабабушке Розе. Ей восемьдесят восемь. Осталась одна кегля, в самом углу, десятая. Собьёт — победил. Нет — угощает всех пиццей. Но Тим требует перерыв. Он уверен: за стеной кто-то сидит. И болеет за прабабушку! Хорошо, Тим. Пойдём знакомиться."
+      },
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, sharing a surprising secret, faster in the action, serious for one short moment",
+        "text": "И знаешь что? Он почти прав. За стеной правда сидели! Машин раньше не было. В конце дорожки ждал мальчишка. Летит шар — ноги повыше! Грохот! Спрыгнул, шар отправил назад, кегли похватал за горлышко, по две в каждую руку, расставил — и снова наверх. И так за вечер раз триста! Работали до полуночи и дольше. Бывало, звали и девчонок — и платили бесплатной игрой. Опасно? Ещё как. Даже не думай повторять!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "gentle, deadpan",
+        "text": "Тим, ему сейчас под девяносто. Он давно ушёл домой."
+      }
+    ]
+  },
+  {
+    "id": "bowl-b-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lowered voice, respectful and careful, a hint of excitement",
+        "text": "Зовём механика. Правило железное: за стену ходит только он, и только когда машина выключена. Дорожку закрыли. Рубильник вниз. Тишина. Мы стоим за ограждением, руки в карманах."
+      },
+      {
+        "speaker": "main",
+        "emotion": "playful, then wide-eyed wonder, clear and unhurried on the last three sentences",
+        "text": "Нос — тоже за ограждение. Смотри: никакой стены нет! Это щит с картинкой, а за ним — машина. Одну из первых показали публике в сорок шестом. Она весила почти тонну и хватала кегли за макушку… присосками! Щипцы появились позже. И вот что важно. Кегля сдвинулась, но устояла? Никто её не поправит. Где стояла — оттуда взяли. Откуда взяли — туда вернули."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, a small smile",
+        "text": "Держит, Тим. Но честно."
+      },
+      {
+        "speaker": "main",
+        "emotion": "fascinated, like looking inside a clock, builds suspense on the count, quick on the click",
+        "text": "А куда делись остальные девять? Планка смахнула их в яму. Шар поехал домой, под дорожкой. А кегли попали в огромное колесо. Внутри карманы: один карман — одна кегля. Наверх, вперёд — и каждая в свою корзинку. Первая, вторая, третья… Девять на месте. А машина ждёт. Кого? Десятую! Опять десятую! Пока она не придёт, остальных не отпустят. Пришла, задела рычажок, щёлк! — и вся компания разом летит вниз, к своим местам. Так что кегель там не десять. Их минимум двадцать! Одни играют, другие ждут наверху."
+      }
+    ]
+  },
+  {
+    "id": "bowl-c-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "light, amused, like describing a toy theatre",
+        "text": "А в соседнем зале всё иначе. Ни колеса, ни корзинок, ни запасной десятки. Каждая кегля привязана за макушку шнуром. Прокатился шар — машина поднимает всех. Кто упал, остаётся висеть. Кто устоял, спускается обратно."
+      },
+      {
+        "speaker": "main",
+        "emotion": "delighted, then sly on the catch",
+        "text": "Кукольный театр! Он проще и тратит меньше энергии. Но есть хитрость. Сдвинутую кеглю эта машина вернёт не туда, где она стояла, а ровно на её точку. А ещё шнурок одной кегли может уронить другую — и это считается! Поэтому в Америке с две тысячи двадцать третьего года это отдельный вид соревнований."
+      },
+      {
+        "speaker": "main",
+        "emotion": "thinking out loud, then the thrill of solving a puzzle, steady rhythm on the chain",
+        "text": "Ладно. Никто никому не мешает. Тогда почему десятая стоит? Смотри: идеальный бросок, страйк. Падают все десять. А шар коснулся только… четырёх! Остальных уронили соседки. Третья бьёт шестую. Шестая — десятую. Шестая пролетела чуть мимо — десятая стоит."
+      },
+      {
+        "speaker": "main",
+        "emotion": "deadpan first, then a whispered secret, ends with a friendly warning",
+        "text": "В яме, Тим. И есть ещё невидимка: масло. Им мажут первые две трети дорожки, а уходит всего полторы столовые ложки! По маслу шар скользит. Потом сухо: он цепляется, и закрученный шар сворачивает. Поэтому и за черту нельзя. Там каток!"
+      }
+    ]
+  },
+  {
+    "id": "bowl-d-ru",
+    "language": "ru",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "hushed sports commentator, tense, slower and slower, stops before the wobble",
+        "text": "Машину включили. Мы снова у черты. Там — двадцать кегель, колесо и щипцы. Здесь — один Тим. Вдох. Шаг. Бросок! Шар скользит… скользит… по самому краю… тук! Кегля качается. Влево. Вправо…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "explodes with joy, speeds up, then a helpless slide, a long pause, then flat and dry",
+        "text": "Упала!! Тим прыгает! Тим танцует! Тим перелетает черту… и едет. По маслу. Пи-и-ип. Это луч света у черты. Заступ! Кегля не считается. Даже если шагнул уже после броска."
+      },
+      {
+        "speaker": "main",
+        "emotion": "sympathetic, then gently amused",
+        "text": "Упала. А выиграла прабабушка Роза."
+      },
+      {
+        "speaker": "main",
+        "emotion": "soft and curious, slowing down, a growing realisation, almost a whisper at the end",
+        "text": "А она смеётся. И достаёт из сумочки старую фотографию. Дорожка. Яма. А над ямой сидит девчонка и поджимает ноги, чтобы не задело шаром. Ей четырнадцать. Кудри. Щербинка. Эту улыбку я где-то видел… Тим. Посмотри на фотографию. А теперь — на прабабушку."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a pause, tender deadpan, a smile on the last two words",
+        "text": "Прабабушка молчит. Улыбается. И заказывает самую большую пиццу. С двойным сыром. Ну вот, Тим. Познакомились."
+      }
+    ]
+  },
+  {
+    "id": "bowl-tim-ru",
+    "language": "ru",
+    "styles": {
+      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: the mood may differ, but it is always the same person with the same voice, the same age and the same medium pitch range. Make a clear two-second pause between paragraphs. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "text": "Видел?! Её кто-то держит!"
+      },
+      {
+        "speaker": "second",
+        "text": "Так он до сих пор там?!"
+      },
+      {
+        "speaker": "second",
+        "text": "А нос куда?"
+      },
+      {
+        "speaker": "second",
+        "text": "Держит! Я же говорил!"
+      },
+      {
+        "speaker": "second",
+        "text": "Их двадцать! А я один!"
+      },
+      {
+        "speaker": "second",
+        "text": "Вот кто её держит! Верёвочка!"
+      },
+      {
+        "speaker": "second",
+        "text": "Так это шестая виновата?! Где она?"
+      },
+      {
+        "speaker": "second",
+        "text": "Падай, падай, падай!"
+      },
+      {
+        "speaker": "second",
+        "text": "Но она же упала!"
+      },
+      {
+        "speaker": "second",
+        "text": "Так это ТЫ её держала?!"
+      }
+    ]
+  },
+  {
+    "id": "bowl-a-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "curious and playful, quick on the crash, then quiet amazement at the last words",
+        "text": "What happens behind the wall at a bowling alley? Watch! The ball rolls… crash! Nine pins vanish into the dark. Clamps come down, grab the last one by the neck, lift it, sweep underneath… and put it right back."
+      },
+      {
+        "speaker": "main",
+        "emotion": "amused, conspiratorial, ends ready for an adventure",
+        "text": "Tim is losing to his great-grandma Rose. She’s eighty-eight. One pin left, way in the corner: number ten. Hit it, he wins. Miss, pizza’s on him. But Tim calls a time-out. He’s sure somebody’s back there. Rooting for Great-Grandma! Okay, Tim. Let’s go meet them."
+      },
+      {
+        "speaker": "main",
+        "emotion": "lively storyteller, sharing a surprising secret, faster in the action, serious for one short moment",
+        "text": "And you know what? He’s almost right. People really did sit back there! Before the machines, a kid waited at the end of the lane. Ball coming? Legs up! Crash! Hop down, send the ball back, grab the pins by the neck, two in each hand, set them up, climb back. On a busy night, about three hundred times! Some worked past midnight. Sometimes girls did it, too, for free games. Dangerous? You bet. Don’t even think about it!"
+      },
+      {
+        "speaker": "main",
+        "emotion": "gentle, deadpan",
+        "text": "Tim, he’d be pushing ninety. He went home."
+      }
+    ]
+  },
+  {
+    "id": "bowl-b-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "lowered voice, respectful and careful, a hint of excitement",
+        "text": "So we call the mechanic. One iron rule: only the mechanic goes back there, and only when the machine is off. Lane closed. Power off. Silence. We stay behind the barrier, hands in our pockets."
+      },
+      {
+        "speaker": "main",
+        "emotion": "playful, then wide-eyed wonder, clear and unhurried on the last three sentences",
+        "text": "Your nose, too. And look: there is no wall! It’s a painted panel, hiding a machine. One of the first made its debut in nineteen forty-six: two thousand pounds, and it picked up pins by the head… with suction cups! Clamps came later. And here’s the thing. A pin slid, but didn’t fall? Nobody fixes it. The machine grabs it where it stands, and puts it back right there."
+      },
+      {
+        "speaker": "main",
+        "emotion": "warm, a small smile",
+        "text": "It is, Tim. But it plays fair."
+      },
+      {
+        "speaker": "main",
+        "emotion": "fascinated, like looking inside a clock, builds suspense on the count, quick on the click",
+        "text": "Where did the other nine go? The sweep pushed them into the pit. The ball headed home, under the lane. The pins landed in a giant wheel with pockets: one pin, one pocket. Up, over, and into its own basket. One, two, three… Nine are in. And the machine waits. For what? The tenth! It’s always the tenth! Until it shows up, nobody moves. Here it comes, bumps a little lever, click! And the whole gang drops down together. So it’s not ten pins back there. It’s at least twenty! Ten play, ten wait upstairs."
+      }
+    ]
+  },
+  {
+    "id": "bowl-c-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "light, amused, like describing a toy theatre",
+        "text": "The alley across town is different. No wheel, no baskets, no spare ten. Every pin hangs on a cord, tied to its head. The ball goes by, the machine pulls everybody up. If you fell, you stay up. If you stood, you come back down."
+      },
+      {
+        "speaker": "main",
+        "emotion": "delighted, then sly on the catch",
+        "text": "It’s a puppet show! Simpler, and it uses less power. One catch: if a pin slid, it doesn’t go back where it stood. It goes right back to its spot. And one pin’s string can knock over another. That counts! So since twenty twenty-three, the U.S. treats it as a separate kind of competition."
+      },
+      {
+        "speaker": "main",
+        "emotion": "thinking out loud, then the thrill of solving a puzzle, steady rhythm on the chain",
+        "text": "Okay, nobody’s cheating. So why is number ten still standing? Take a perfect strike. Ten pins down. And the ball touched only… four! The pins do the rest. Three hits six. Six hits ten. If six flies a little wide, ten just stands there."
+      },
+      {
+        "speaker": "main",
+        "emotion": "deadpan first, then a whispered secret, ends with a friendly warning",
+        "text": "In the pit, Tim. And there’s one more thing you can’t see: oil. It covers the first two-thirds of the lane, and it’s only a tablespoon and a half! On oil, the ball slides. Then it’s dry: the ball grabs, and with some spin, it hooks. So never cross the line. It’s an ice rink out there!"
+      }
+    ]
+  },
+  {
+    "id": "bowl-d-en",
+    "language": "en-US",
+    "styles": {
+      "main": "Tell a close friend a funny thing that happened to you. Natural conversational pace. Start curious, get genuinely surprised, finish with a short pause and dry humor. No announcer voice. Read only the dialogue in the target language."
+    },
+    "scenes": [
+      {
+        "speaker": "main",
+        "emotion": "hushed sports commentator, tense, slower and slower, stops before the wobble",
+        "text": "The machine is back on. We’re at the line again. Over there: twenty pins, a wheel and clamps. Over here: Tim. Deep breath. Step. Throw! It slides… slides… right along the edge… tick! The pin wobbles. Left. Right…"
+      },
+      {
+        "speaker": "main",
+        "emotion": "explodes with joy, speeds up, then a helpless slide, a long pause, then flat and dry",
+        "text": "It’s down! Tim jumps! Tim dances! Tim flies right over the line… and keeps going. On the oil. Beeeep. That’s the light beam at the line. Foul! The pin doesn’t count. Even if you stepped over after you let go."
+      },
+      {
+        "speaker": "main",
+        "emotion": "sympathetic, then gently amused",
+        "text": "It did. And Great-Grandma wins."
+      },
+      {
+        "speaker": "main",
+        "emotion": "soft and curious, slowing down, a growing realisation, almost a whisper at the end",
+        "text": "She just laughs. And pulls an old photo out of her purse. A lane. A pit. And above the pit, a girl, tucking up her legs so the ball won’t hit them. She’s fourteen. Curly hair. A gap in her teeth. I’ve seen that smile somewhere… Tim. Look at the photo. Now look at Great-Grandma."
+      },
+      {
+        "speaker": "main",
+        "emotion": "after a pause, tender deadpan, a smile on the last two words",
+        "text": "She doesn’t say a word. She just smiles. And orders the biggest pizza on the menu. Extra cheese. Well, Tim… now you’ve met."
+      }
+    ]
+  },
+  {
+    "id": "bowl-tim-en",
+    "language": "en-US",
+    "styles": {
+      "second": "A friend just off camera reacts in short spontaneous lines, playful, clear, slightly louder, no exaggerated yelling. Every paragraph is a separate reaction to a different funny situation: the mood may differ, but it is always the same person with the same voice, the same age and the same medium pitch range. Make a clear two-second pause between paragraphs. Read only the dialogue."
+    },
+    "scenes": [
+      {
+        "speaker": "second",
+        "text": "Did you see that?! Somebody’s holding it!"
+      },
+      {
+        "speaker": "second",
+        "text": "So he’s still in there?!"
+      },
+      {
+        "speaker": "second",
+        "text": "What about my nose?"
+      },
+      {
+        "speaker": "second",
+        "text": "It IS holding it! I told you!"
+      },
+      {
+        "speaker": "second",
+        "text": "Twenty of them! One of me!"
+      },
+      {
+        "speaker": "second",
+        "text": "That’s who’s holding it! The string!"
+      },
+      {
+        "speaker": "second",
+        "text": "So it’s number six’s fault?! Where is he?"
+      },
+      {
+        "speaker": "second",
+        "text": "Fall, fall, fall!"
+      },
+      {
+        "speaker": "second",
+        "text": "But it fell down!"
+      },
+      {
+        "speaker": "second",
+        "text": "It was YOU?! You were holding it?!"
       }
     ]
   }

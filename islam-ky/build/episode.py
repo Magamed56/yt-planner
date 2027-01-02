@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PROFILE = json.loads((ROOT / "islam-ky/profile.json").read_text(encoding="utf-8"))
+KY = "абвгдеёжзийклмнңоөпрстуүфхцчшщъыьэюя"
 PROPHETS = ("Адам алей", "Нух", "Ибрахим", "Исмаил", "Исхак", "Якуб", "Юсуф", "Муса", "Харун", "Давуд", "Сулайман",
             "Айюб", "Юнус", "Закария", "Яхья", "Иса")
 
@@ -31,6 +32,8 @@ def check(ep):
             where = f"реплика {n} ({field})"
             if re.search(r"ﷺ|с\.\s*а\.\s*в|а\.\s*с\.|\bсав\b", t, re.I):
                 bad.append(f"{where}: салават сокращён — нужен полностью")
+            if alien := sorted(set(re.findall(r"[^\W\d_]", t)) - set(KY + KY.upper())):    # «Мә» голос читает как «ма», нужно «Мэ»
+                bad.append(f"{where}: нет в кыргызском алфавите: {' '.join(alien)}")
             for m in re.finditer(r"Мухаммад\w*", t):
                 if not re.match(r"[\s,(]*" + full, t[m.end():]):
                     bad.append(f"{where}: после «{m.group()}» нет полного салавата")

@@ -4,6 +4,8 @@
     python3 -I islam-ky/build/takes.py <дубль>=<голос>:<папка>,<папка>… …
     python3 -I islam-ky/build/takes.py ky-a=main:07-momposuy,08-koz ky-t1=second:07-momposuy,08-koz
 
+Только отдельные реплики (переписать слово или слабое место): ky-p1=second:07-momposuy#7,12-it#5 — номера сцен через «+».
+
 Каждый выпуск сперва проверяется по правилам канала. Дубли встают в начало очереди в порядке аргументов.
 После записи: python3 -I short-voice/split.py <папка с WAV> <папка распознавателя> <дубль>-<голос> …
 """
@@ -24,13 +26,17 @@ for arg in sys.argv[1:]:
     who, folders = rest.split(":")
     scenes, parts = [], []
     for f in folders.split(","):
+        f, _, only = f.partition("#")
         ep = json.loads((ROOT / "islam-ky" / f / "script.json").read_text(encoding="utf-8"))
         if bad := episode.check(ep):
             sys.exit(f"{f}: " + "; ".join(bad))
-        own = [{k: s[k] for k in ("speaker", "emotion", "text") if k in s} for s in ep["scenes"] if s["speaker"] == who]
+        own = [{k: s[k] for k in ("speaker", "emotion", "text") if k in s} for s in ep["scenes"]
+               if s["speaker"] == who and (not only or str(s["scene"]) in only.split("+"))]
+        if only and len(own) != len(only.split("+")):
+            sys.exit(f"{f}#{only}: таких реплик у «{who}» нет")
         if own:
             scenes += own
-            parts.append([f"{ep['id']}-{who}", len(own)])
+            parts += [[f"{ep['id']}-{who}#{n}", 1] for n in only.split("+")] if only else [[f"{ep['id']}-{who}", len(own)]]
     new.append({"id": name, "language": P["language"], "styles": {who: P["characters"][who]["style"]}, "scenes": scenes})
     cuts[f"{name}-{who}"] = parts
     print(f"{name}-{who}: {len(scenes)} реплик, {sum(len(s['text'].split()) for s in scenes)} слов — {', '.join(p[0] for p in parts)}")

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Общие дубли → диалог выпуска: какая реплика откуда взята и когда звучит.
 
-    python3 -I islam-ky/build/dialog.py <папка с WAV и .words.json дублей> <куда> <папка выпуска> …
+    python3 -I islam-ky/build/dialog.py <папка с WAV и .words.json дублей> <куда> [<выпуск>-<голос>=<дубль> …] <папка выпуска> …
+
+Если реплики записаны в нескольких дублях, берётся указанный дубль (ky-koz-main=ky-a2-main), иначе — первый по списку.
 
 Слова узнаёт split.py (он же пишет .words.json). Голос не ускоряется и не меняется, только режется по тишине.
 На выходе <куда>/<id>.wav и <id>.json: [{scene, speaker, text, ru, file, from, to, at, gain}], общая длина.
@@ -51,18 +53,22 @@ def take(name):
     return res
 
 
+pick = dict(a.split("=") for a in sys.argv[3:] if "=" in a)
 lines = {}
 for name, parts in batches.items():
     if (src / f"{name}.wav").exists():
         rest = take(name)
         for part, k in parts:
-            lines[part], rest = rest[:k], rest[k:]
-for folder in sys.argv[3:]:
+            own, rest = rest[:k], rest[k:]
+            if pick.get(part, name) == name:
+                lines.setdefault(part, own)
+for folder in [a for a in sys.argv[3:] if "=" not in a]:
     ep = json.loads((Path(folder) / "script.json").read_text(encoding="utf-8"))
     own = {w: iter(lines[f"{ep['id']}-{w}"]) for w in {s["speaker"] for s in ep["scenes"]}}
     t, rows, y = 0.12, [], np.zeros(SR * 90)
     for s in ep["scenes"]:
         f, a, b, heard, level = next(own[s["speaker"]])
+        f, a, b, heard, level = lines.get(f"{ep['id']}-{s['speaker']}#{s['scene']}", [(f, a, b, heard, level)])[0]    # реплику переписали отдельно
         t += s.get("gap", 0 if not rows else GAP)
         gain = float(np.clip(0.1 / level, 0.5, 2.0))
         sr, x = ch.read(f)
