@@ -40,5 +40,6 @@
  "ky-p2-main": [["ky-koz-main#7", 1], ["ky-duba-main#4", 1]],
  "ky-v1-main": [["ky-koz-main#7~1", 1], ["ky-koz-main#7~2", 1], ["ky-koz-main#7~3", 1], ["ky-duba-main#4~1", 1]],
  "ky-v3-sister": [["ky-balban-sister#7~1", 1], ["ky-balban-sister#7~2", 1], ["ky-balban-sister#7~3", 1]],
- "ky-v4-second": [["ky-koz-second#1~1", 1], ["ky-koz-second#1~2", 1], ["ky-momposuy-second#7~1", 1], ["ky-momposuy-second#7~2", 1], ["ky-momposuy-second#7~3", 1]]
+ "ky-v4-second": [["ky-koz-second#1~1", 1], ["ky-koz-second#1~2", 1], ["ky-momposuy-second#7~1", 1], ["ky-momposuy-second#7~2", 1], ["ky-momposuy-second#7~3", 1]],
+ "ky-v5-main": [["ky-duba-main#4~1", 1], ["ky-duba-main#4~2", 1], ["ky-tamasha-main#6~1", 1], ["ky-tamasha-main#6~2", 1]]
 }
