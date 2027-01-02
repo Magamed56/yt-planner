@@ -1,0 +1,3 @@
+# Утверждённые голоса десяти роликов (02.01.2027): дубли рядом → диалоги. bash islam-ky/golos/sobrat.sh <куда>
+V=islam-ky/golos; cd "$(dirname "$0")/../.."; OUT=${1:-/tmp/ky-dialog}
+python3 -I islam-ky/build/dialog.py $V $OUT ky-it-main=ky-b2-main 'ky-koz-second#1=ky-koz-second#1~1' 'ky-momposuy-second#7=ky-momposuy-second#7~3' 'ky-koz-main#7=ky-koz-main#7~2' 'ky-duba-main#4=ky-duba-main#4~2' 'ky-balban-sister#7=ky-balban-sister#7~2' 'ky-tamasha-main#6=ky-b2-main' islam-ky/07-momposuy islam-ky/08-koz islam-ky/09-myshyk islam-ky/10-duba islam-ky/03-balban islam-ky/11-tamasha islam-ky/12-it islam-ky/13-too islam-ky/14-bankrot islam-ky/15-kochot
