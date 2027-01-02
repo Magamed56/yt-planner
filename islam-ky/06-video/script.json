@@ -1,0 +1,90 @@
+{
+  "id": "ky-video",
+  "title": "Досум жыгылды. Видеосун интернетке салайынбы?",
+  "title_ru": "Друг упал. Выложить видео в интернет?",
+  "queue_before": "mandarin",
+  "sources": {
+    "muslim-2699": {
+      "ref": "Сахих Муслим, №2699",
+      "grade": "сахих",
+      "url": "https://hadeethenc.com/ky/browse/hadith/4801"
+    }
+  },
+  "source_line": "Сахих Муслим • №2699",
+  "story": "Каток или ледяная дорожка видна только на экране телефона: ноги друга в воздухе. Палец Тима висит над кнопкой «Жарыялоо». Тим пересматривает и замечает, что друг оглядывается. Палец уходит на «Өчүрүү». Последний кадр — Тим с открытым ртом, Арди молча прячет свой телефон.",
+  "imam": {
+    "ky": "Тайгаланып жыгылганды «айып» десек болобу? Зыяндуу ишти жашыруу бул хадиске кирбешин кошуу керекпи?",
+    "ru": "Можно ли неловкое падение назвать «айып»? Надо ли добавить, что скрывать вредное дело — это не об этом хадисе?"
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "laughing, excited, holding his phone",
+      "text": "Арди, досум жыгылды! Видеосун интернетке салайынбы?",
+      "ru": "Арди, мой друг упал! Выложить видео в интернет?",
+      "kind": "question"
+    },
+    {
+      "scene": 2,
+      "speaker": "main",
+      "emotion": "calm, without reproach",
+      "text": "Ал өзү да күлүп жатабы?",
+      "ru": "А он сам тоже смеётся?"
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "his laugh fades, he notices it only now",
+      "text": "Жок… Бирөө көрүп калдыбы деп карап жатат.",
+      "ru": "Нет… Смотрит, не увидел ли кто."
+    },
+    {
+      "scene": 4,
+      "speaker": "main",
+      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then a short pause",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, мындай деген.",
+      "ru": "Пророк наш Мухаммад, да благословит его Аллах и приветствует, сказал:",
+      "kind": "retelling",
+      "source": "muslim-2699"
+    },
+    {
+      "scene": 5,
+      "speaker": "main",
+      "emotion": "thoughtful, gentle, unhurried, every phrase clear",
+      "text": "Кимде-ким мусулмандын айыбын жашырса, Аллах дүйнө жана акыретте анын айыбын жашырат.",
+      "ru": "кто скроет недостаток мусульманина, недостаток того Аллах скроет в этом мире и в вечном.",
+      "kind": "retelling",
+      "source": "muslim-2699"
+    },
+    {
+      "scene": 6,
+      "speaker": "second",
+      "emotion": "decisive, light",
+      "text": "Болду, өчүрдүм!",
+      "ru": "Всё, удалил!"
+    },
+    {
+      "scene": 7,
+      "speaker": "main",
+      "emotion": "casual, hiding a smile",
+      "text": "Былтыр сеникин да өчүргөм.",
+      "ru": "В прошлом году я и твоё удалил."
+    },
+    {
+      "scene": 8,
+      "speaker": "second",
+      "emotion": "startled, comic panic, very short",
+      "text": "Кайсыны?!",
+      "ru": "Какое?!"
+    },
+    {
+      "scene": 9,
+      "speaker": "main",
+      "emotion": "playful, warm",
+      "text": "Айтпайм. Өчүргөм да!",
+      "ru": "Не скажу. Удалил же!"
+    }
+  ],
+  "variants": []
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ky-balban",
+  "title": "Чыныгы балбан ким?",
+  "title_ru": "Кто настоящий богатырь?",
+  "queue_before": "mandarin",
+  "sources": {
+    "bukhari-6114": {
+      "ref": "Сахих аль-Бухари, №6114 (Муслим, №2609)",
+      "grade": "сахих",
+      "url": "https://hadeethenc.com/ky/browse/hadith/5351"
+    }
+  },
+  "source_line": "Сахих аль-Бухари • №6114",
+  "story": "Тапчан во дворе, Арди и Тим борются на руках. Тим побеждает, рука Арди задевает пиалу — айран летит Тиму на рубашку и очки. Кулак Тима сжат. После хадиса кулак медленно разжимается, Тим вытирает очки. Арди поднимает его руку, как судья.",
+  "imam": {
+    "ky": "Хадисте «күчтүү адам» делген. Акырында өз сөзүбүз катары «чыныгы балбан» десек болобу?",
+    "ru": "В хадисе сказано «сильный». Можно ли в конце от себя сказать «настоящий богатырь»?"
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "triumphant and playful after winning at arm wrestling",
+      "text": "Жеңдим! Арди, айтчы, чыныгы балбан ким?",
+      "ru": "Победил! Арди, скажи, кто настоящий богатырь?",
+      "kind": "question"
+    },
+    {
+      "scene": 2,
+      "speaker": "main",
+      "emotion": "startled and sorry, he has just knocked over a bowl of ayran",
+      "text": "Ой! Тим, кечир, байкабай калдым!",
+      "ru": "Ой! Тим, прости, я не заметил!"
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "holding back anger, slow, through his teeth, not shouting",
+      "text": "Менин… жаңы… көйнөгүм!",
+      "ru": "Моя… новая… рубашка!"
+    },
+    {
+      "scene": 4,
+      "speaker": "main",
+      "emotion": "calm and deeply respectful; the salawat is slow, complete and clear, then a short pause",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, мындай деген.",
+      "ru": "Пророк наш Мухаммад, да благословит его Аллах и приветствует, сказал:",
+      "kind": "retelling",
+      "source": "bukhari-6114"
+    },
+    {
+      "scene": 5,
+      "speaker": "main",
+      "emotion": "thoughtful, gentle, unhurried, every phrase clear",
+      "text": "Күрөштө башкаларды жыккан адам күчтүү эмес. Чыныгы күчтүү адам — ачууланганда өзүн кармай алган адам.",
+      "ru": "силён не тот, кто валит других в борьбе. По-настоящему силён тот, кто владеет собой в гневе.",
+      "kind": "retelling",
+      "source": "bukhari-6114"
+    },
+    {
+      "scene": 6,
+      "speaker": "second",
+      "emotion": "he breathes out, relaxes and smiles at himself",
+      "text": "Сени жеңүү оңой болду. Өзүмдү араң жеңдим!",
+      "ru": "Тебя победить было легко. Себя еле победил!"
+    },
+    {
+      "scene": 7,
+      "speaker": "main",
+      "emotion": "proud of his friend, warm and bright",
+      "text": "Мына, чыныгы балбан!",
+      "ru": "Вот он, настоящий богатырь!",
+      "kind": "author"
+    }
+  ],
+  "variants": []
+}
