@@ -41,5 +41,7 @@
  "ky-v1-main": [["ky-koz-main#7~1", 1], ["ky-koz-main#7~2", 1], ["ky-koz-main#7~3", 1], ["ky-duba-main#4~1", 1]],
  "ky-v3-sister": [["ky-balban-sister#7~1", 1], ["ky-balban-sister#7~2", 1], ["ky-balban-sister#7~3", 1]],
  "ky-v4-second": [["ky-koz-second#1~1", 1], ["ky-koz-second#1~2", 1], ["ky-momposuy-second#7~1", 1], ["ky-momposuy-second#7~2", 1], ["ky-momposuy-second#7~3", 1]],
- "ky-v5-main": [["ky-duba-main#4~2", 1], ["ky-duba-main#4~3", 1], ["ky-tamasha-main#6~1", 1], ["ky-tamasha-main#6~2", 1]]
+ "ky-v5-main": [["ky-duba-main#4~2", 1], ["ky-duba-main#4~3", 1], ["ky-tamasha-main#6~1", 1], ["ky-tamasha-main#6~2", 1]],
+ "ky-dt-second": [["ky-dubai-second#1", 1], ["ky-dubai-second#2", 1], ["ky-dubai-second#3", 1], ["ky-dubai-second#4", 1], ["ky-dubai-second#5", 1], ["ky-dubai-second#6", 1], ["ky-dubai-second#8", 1], ["ky-dubai-second#11", 1], ["ky-dubai-second#12", 1], ["ky-dubai-second#15", 1], ["ky-dubai-second#17", 1], ["ky-dubai-second#19", 1]],
+ "ky-da-main": [["ky-dubai-main#7", 1], ["ky-dubai-main#9", 1], ["ky-dubai-main#16", 1], ["ky-dubai-main#18", 1]]
 }

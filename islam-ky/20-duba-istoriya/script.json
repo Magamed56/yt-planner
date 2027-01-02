@@ -1,0 +1,172 @@
+{
+  "id": "ky-dubai",
+  "title": "Ал эмне тилейт?",
+  "title_ru": "О чём он просит?",
+  "sources": {
+    "muslim-2733": {
+      "ref": "Сахих Муслим, №2733",
+      "grade": "сахих",
+      "url": "https://sunnah.com/muslim:2733"
+    }
+  },
+  "source_line": "Муслим • №2733",
+  "story": "Тим каждый вечер просит себе красный велосипед, утром двор пуст. Арди свою просьбу не называет. Ночью Тим слышит, что Арди просит за него, и впервые сам просит за друга. Велосипеда нет, но оба «едут» на лавке и хохочут.",
+  "imam": [
+    {
+      "ky": "Тимдин велосипед тилегени өтө тамашалуу эмеспи?",
+      "ru": "Не слишком ли шутливо, что Тим просит велосипед?"
+    },
+    {
+      "ky": "Периштенин сөзүн Арди айтып берет, үнүн туурабайт. Ушундай болобу?",
+      "ru": "Слова ангела пересказывает Арди, голос не изображаем. Так можно?"
+    },
+    {
+      "ky": "Аягында велосипед келбейт: дуба — белек заказы эмес. Ушундай туурабы?",
+      "ru": "В конце велосипед не появляется: дуа — не заказ подарка. Так верно?"
+    }
+  ],
+  "frames": "islam-ky/10-duba/frames",
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "dreamy, longing, nose at the shop window, softly drawn out",
+      "text": "Кызыл…",
+      "ru": "Красный…"
+    },
+    {
+      "scene": 2,
+      "speaker": "second",
+      "emotion": "excited childlike request, four separate joyful exclamations",
+      "text": "Аллахым! Велосипед! Кызыл! Өзүмө!",
+      "ru": "Аллахым! Велосипед! Красный! Мне!",
+      "kind": "author"
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "hope breaks off, small disappointed voice",
+      "text": "Жок…",
+      "ru": "Нет…"
+    },
+    {
+      "scene": 4,
+      "speaker": "second",
+      "emotion": "insistent, bright, explaining the details",
+      "text": "Кызыл! Коңгуроосу менен!",
+      "ru": "Красный! Со звонком!"
+    },
+    {
+      "scene": 5,
+      "speaker": "second",
+      "emotion": "sad and tired sigh, slower",
+      "text": "Дагы жок…",
+      "ru": "Опять нет…"
+    },
+    {
+      "scene": 6,
+      "speaker": "second",
+      "emotion": "curious evening question to a friend",
+      "text": "Арди, сен эмне тилейсиң?",
+      "ru": "Арди, а ты о чём просишь?"
+    },
+    {
+      "scene": 7,
+      "speaker": "main",
+      "emotion": "warm, a little mysterious, smiling",
+      "text": "Менин бир тилегим бар.",
+      "ru": "Есть у меня одна просьба."
+    },
+    {
+      "scene": 8,
+      "speaker": "second",
+      "emotion": "quick hopeful guess, rising",
+      "text": "Велосипедби?",
+      "ru": "Велосипед?"
+    },
+    {
+      "scene": 9,
+      "speaker": "main",
+      "emotion": "playful, smiling, short and clear",
+      "text": "Айтпайм.",
+      "ru": "Не скажу."
+    },
+    {
+      "scene": 10,
+      "speaker": "main",
+      "emotion": "sincere, from the heart, soft but clear and close, not a whisper",
+      "text": "Аллахым, Тимдин жүрөгүн кубант.",
+      "ru": "О Аллах, обрадуй сердце Тима.",
+      "kind": "author",
+      "recorded": "ky-duba-main"
+    },
+    {
+      "scene": 11,
+      "speaker": "second",
+      "emotion": "stunned, then ashamed, quiet but clear",
+      "text": "Мага?.. Мен аны бир да жолу эстеген жокмун…",
+      "ru": "За меня?.. А я его ни разу не вспомнил…"
+    },
+    {
+      "scene": 12,
+      "speaker": "second",
+      "emotion": "sincere, moved question",
+      "text": "Эмнеге өзүңө эмес, мага тиледиң?",
+      "ru": "Почему ты просил не себе, а мне?"
+    },
+    {
+      "scene": 13,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; «Оомийин» is pronounced the Kyrgyz way: oo-mee-yin, starting with a long O, never amin",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир тууганыңа сыртынан дуба кылсаң, периште: «Оомийин, сага да ошондой болсун», — дейт.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: если сделаешь дуа за брата без его ведома, ангел говорит: «Аминь, и тебе того же».",
+      "kind": "retelling",
+      "source": "muslim-2733",
+      "recorded": "ky-duba-main"
+    },
+    {
+      "scene": 14,
+      "speaker": "second",
+      "emotion": "moved, very quiet, almost a whisper",
+      "text": "Аллахым… Ардинин жүрөгүн да кубант.",
+      "ru": "О Аллах… И сердце Арди обрадуй.",
+      "kind": "author",
+      "recorded": "ky-duba-second"
+    },
+    {
+      "scene": 15,
+      "speaker": "second",
+      "emotion": "after a pause, shy and sly, one eye open, each part separate",
+      "text": "Дагы… мүмкүн болсо… велосипед. Кызыл.",
+      "ru": "И… если можно… велосипед. Красный."
+    },
+    {
+      "scene": 16,
+      "speaker": "main",
+      "emotion": "amused, surprised question",
+      "text": "Мага эмнеге?",
+      "ru": "А мне зачем?"
+    },
+    {
+      "scene": 17,
+      "speaker": "second",
+      "emotion": "happy, proud of his plan",
+      "text": "Сен айдайсың, мен артына отурам!",
+      "ru": "Ты крутишь педали, а я сяду сзади!"
+    },
+    {
+      "scene": 18,
+      "speaker": "main",
+      "emotion": "laughing, loud, as if riding fast",
+      "text": "Кармандыңбы?",
+      "ru": "Держишься?"
+    },
+    {
+      "scene": 19,
+      "speaker": "second",
+      "emotion": "laughing with delight, shouting into the wind",
+      "text": "Кармандым! Айда!",
+      "ru": "Держусь! Поехали!"
+    }
+  ]
+}
