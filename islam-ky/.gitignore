@@ -1,0 +1,12 @@
+# оригиналы PNG лежат рядом только при сборке; в репозитории — те же картинки в WebP 98
+03-balban/frames/*.png
+07-momposuy/frames/*.png
+08-koz/frames/*.png
+09-myshyk/frames/*.png
+10-duba/frames/*.png
+11-tamasha/frames/*.png
+12-it/frames/*.png
+13-too/frames/*.png
+14-bankrot/frames/*.png
+15-kochot/frames/*.png
+!*/frames/*-mask.png
