@@ -126,7 +126,7 @@ def soft(a, sigma):
 
 
 def adopt(pic, donor, src, dst, rx, ry, scale=1.0, rot=0.0, blur=7):
-    """Как graft, но кусок donor можно уменьшить (scale) и повернуть (rot°, по часовой), а цвет подгоняется плавно по всему краю,
+    """Как graft, но кусок donor можно уменьшить (scale) и повернуть (rot°, по часовой), а цвет подгоняется плавно по краю,
     поэтому подходит и картинка с другим светом. rx, ry — размер в точках pic. → новая картинка."""
     w, h = rx * 2 + blur * 2, ry * 2 + blur * 2
     c, s = math.cos(math.radians(rot)) / scale, math.sin(math.radians(rot)) / scale
@@ -135,9 +135,15 @@ def adopt(pic, donor, src, dst, rx, ry, scale=1.0, rot=0.0, blur=7):
     b = np.asarray(pic.crop((dst[0] - w, dst[1] - h, dst[0] + w, dst[1] + h)).convert("RGB"), np.float32)
     Y, X = np.mgrid[-h:h, -w:w].astype(np.float32)
     d = np.hypot(X / rx, Y / ry)
-    ring = np.exp(-((d - 1.02) / 0.10) ** 2)
-    far = max(rx, ry) * 0.45
-    k = np.dstack([soft(np.log((b[..., i] + 6) / (a[..., i] + 6)) * ring, far) / (soft(ring, far) + 1e-6) for i in range(3)])
+    ring = (d > 0.94) & (d < 1.16)
+    k = np.log((b + 6) / (a + 6))
+    P = np.dstack([np.ones_like(X), X / rx, Y / ry])
+    for i in range(3):                                   # подгонка света плоскостью; ноздря или край щеки, попавшие в кольцо, не тянут её за собой
+        A, v, q = P[ring], k[..., i][ring], np.ones(int(ring.sum()), np.float32)
+        for _ in range(12):
+            z = np.linalg.lstsq(A * q[:, None], v * q, rcond=None)[0]
+            q = 1 / np.sqrt(1 + ((v - A @ z) / 0.04) ** 2)
+        k[..., i] = P @ z
     a = (a + 6) * np.exp(np.clip(k, -0.7, 0.7)) - 6
     m = Image.fromarray(K.u8((d < 1) * 255.0)).filter(ImageFilter.GaussianBlur(blur))
     out = pic.copy()

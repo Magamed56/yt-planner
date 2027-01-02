@@ -32,6 +32,7 @@ sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "islam-ky/01-nan-sadaka/build"), str(ROOT / "islam-ky/build"), str(ROOT / "shorts")]
 import kit as K  # noqa: E402
+import sloi  # noqa: E402
 from fx import core  # noqa: E402
 from kit import FPS, H, W, bump, ramp, sway, u8, zone  # noqa: E402
 
@@ -142,7 +143,7 @@ class Face:
         self.who, self.k = spec.get("who"), spec["head"][2] / 210 * spec.get("live", 1.0)
         cx, cy, rx, ry = spec["head"]
         soft = max(rx * 0.085, 8)
-        self.bones = {f"head{i}": (zone(ellipses=[(cx, cy, rx, ry)], grow=rx * 0.05, blur=soft), spec["neck"]), f"hair{i}": (zone(ellipses=[(cx, cy - ry * 0.72, rx * 0.95, ry * 0.34)], blur=rx * 0.18), (cx, cy))}
+        self.bones = {f"head{i}": (zone(ellipses=[(cx, cy, rx, ry)], grow=rx * 0.05, blur=soft), spec["neck"])}
         if "body" in spec:
             bx, by, bw, bh = spec["body"]
             self.bones[f"body{i}"] = (zone(ellipses=[(bx, by, bw, bh)], blur=bw * 0.28), (bx, by + bh))
@@ -163,8 +164,7 @@ class Face:
         talk = sc.T.talk(self.who, sc.f0 + int(round(t * FPS))) if self.who else 0.0
         br = K.breath(t, 3.1 + 0.3 * self.i, 0.37 * self.i)
         nod = sum(p * bump(t, a, 0.16, 0.34) for a, p in (self.s["nod"](sc) if callable(self.s.get("nod")) else self.s.get("nod", [])))
-        out = {f"head{self.i}": dict(rot=0.75 * sway(t, n, 3.0) + 0.9 * talk - 0.6 * nod + self.s.get("lean", lambda t, s: 0)(t, sc), dx=2.0 * k * sway(t, n + 1, 2.6), dy=k * (-2.4 * br + 3.4 * talk + 9 * nod)),
-               f"hair{self.i}": dict(dx=2.0 * k * sway(t, n + 2, 1.5), dy=1.1 * k * sway(t, n + 3, 1.1))}
+        out = {f"head{self.i}": dict(rot=0.75 * sway(t, n, 3.0) + 0.9 * talk - 0.6 * nod + self.s.get("lean", lambda t, s: 0)(t, sc), dx=2.0 * k * sway(t, n + 1, 2.6), dy=k * (-2.4 * br + 3.4 * talk + 9 * nod))}
         if "body" in self.s:
             out[f"body{self.i}"] = dict(dy=-3.0 * k * br)
         return out
@@ -173,11 +173,12 @@ class Face:
 # ---------- сцена ----------
 class Shot:
     """Сцена. Поля:
-    paint(pic, alt, папка) — собрать alt самому;
+    paint(pic, alt, папка) — собрать alt самому; shut(pic, папка) — та же pic, но рот закрыт (тогда alt остаётся для swap, а рот open="pic");
     name, at — (реплика, слово | "end", сдвиг) или 0; pic, alt — картинки; use — фигуры zone(), где сразу берётся alt;
     cam — [(cx, cy, z[, крен]), (…)] начало и конец, или path — [(с, (cx, cy, z)), …] по точкам; into — кадров мягкого входа; shake — дрожь камеры, px;
     faces — [Face]; swap — [dict(zone=…, at=с, back=с, len=с)] — кусок alt появляется и уходит (over=True — поверх рта и век);
-    bones — {имя: (zone(), (x, y), f(t, s) → dict(dx, dy, rot, grow))}; wind — [(zone(), размах px, длина волны, скорость)];
+    bones — {имя: (zone(), (x, y), f(t, s) → dict(dx, dy, rot, grow))}; вместо фигур zone() можно head=(cx, cy, rx, ry) — голова целиком,
+    on="fon" | "geroy" — чей это кусок, если по силуэту решилось неверно; wind — [(zone(), размах px, длина волны, скорость)];
     lamp — [(x, y, rx, ry, сила, цвет | None)] — живой тёплый свет в точках картинки; dust — (x0, y0, x1, y1, штук, сила); rays — (Rays, сила);
     init(s), pre(im, t, s) — поверх исходника 2160×3840, post(f, t, cam, s) — поверх готового кадра float32.
     Внутри функций: s.ev(реплика, слово, сдвиг) — секунда от начала сцены, s.sec — длина, s.T — времена."""
@@ -190,6 +191,8 @@ class Shot:
         if "paint" in spec:
             self.alt = spec["paint"](self.pic, self.alt, ep)
         base = self.pic
+        if "shut" in spec:
+            base = spec["shut"](self.pic, ep)
         if "use" in spec:
             base = base.copy()
             K.Patch((0, 0, W, H), np.asarray(self.alt), zone(**{"blur": 5, **spec["use"]}), scale=1).on(base)
@@ -199,9 +202,20 @@ class Shot:
         self.faces = [Face(i, self.pic, self.alt, base, f) for i, f in enumerate(spec.get("faces", []))]
         bones = {k: v for f in self.faces for k, v in f.bones.items()}
         self.own = spec.get("bones", {})
-        bones.update({k: (zone(**z), p) for k, (z, p, _) in self.own.items()})
+        bones.update({k: (zone(**{"ellipses": [z["head"]]} if "head" in z else {a: v for a, v in z.items() if a != "on"}), p) for k, (z, p, _) in self.own.items()})
         self.rig = K.Rig(**bones)
         self.wind = [(K.coarse(zone(**z)), a, lam, v) for z, a, lam, v in spec.get("wind", [])]
+        self.mat, self.lay, self.hero = sloi.silhouette(ep / "frames", spec["pic"]), None, set()
+        if self.mat is not None:                               # есть силуэт: герой и фон двигаются порознь
+            self.lay = sloi.Layers(base, self.mat, [f.s["head"] for f in self.faces])
+            self.mat = self.lay.mat
+            for f, m in zip(self.faces, sloi.heads([f.s["head"] for f in self.faces], [f.s.get("grab", 1.0) for f in self.faces])):
+                self.rig.b[f"head{f.i}"] = (m, f.s["neck"])
+            self.hero = {k for k in self.rig.b if k not in self.own or (self.own[k][0].get("on") or ("geroy" if self.lay.share(self.rig.b[k][0]) > 0.35 else "fon")) == "geroy"}
+            for k in self.hero & set(self.own):                # кости героя: твёрдые внутри; "head" — голова зверя или молчуна
+                z, p, _ = self.own[k]
+                self.rig.b[k] = (sloi.heads([z["head"]])[0] if "head" in z else sloi.hard(self.rig.b[k][0]), p)
+            self.hero |= {i for i, q in enumerate(self.wind) if self.lay.share(q[0]) > 0.5}
         self.swaps = [(K.eyes(base, self.alt, **{"blur": 5, **{k: v for k, v in q["zone"].items()}}), q) for q in spec.get("swap", [])]
         d = spec.get("dust")
         self.dust = K.Specks(d[4], d[:4], "dust", seed=self.seed) if d else None
@@ -225,15 +239,18 @@ class Shot:
         s = self.s.get("shake", 1.2)
         return K.Cam(q[0] + s * sway(t, self.seed + 5, 2.3), q[1] + s * sway(t, self.seed + 6, 1.9), q[2], q[3])
 
-    def field(self, t):
+    def field(self, t, part=None):
+        """Сдвиги в момент t: все, только героя (part=True) или только фона (False)."""
         mv = {k: v for f in self.faces for k, v in f.move(t, self).items()}
         mv.update({k: go(t, self) for k, (_, _, go) in self.own.items()})
+        wind = [q for i, q in enumerate(self.wind) if part is None or (i in self.hero) == part]
+        mv = {k: v for k, v in mv.items() if part is None or (k in self.hero) == part}
 
         def go(X, Y):
             dx, dy = self.rig.field(X, Y, **mv)
-            if self.wind:
+            if wind:
                 gx, gy = np.clip(X / K.G, 0, K.GX.shape[1] - 1).round().astype(int), np.clip(Y / K.G, 0, K.GX.shape[0] - 1).round().astype(int)
-                for m, a, lam, v in self.wind:
+                for m, a, lam, v in wind:
                     ph = X / lam + Y / (lam * 1.7)
                     dx += m[gy, gx] * a * (np.sin(ph - t * v) + 0.45 * np.sin(ph * 2.3 - t * v * 1.7 + 1))
                     dy += m[gy, gx] * a * 0.35 * np.sin(ph * 1.4 - t * v * 1.2)
@@ -255,7 +272,7 @@ class Shot:
         if "pre" in self.s:
             im = self.s["pre"](im, t, self) or im
         c = self.cam(t)
-        f = np.asarray(K.shoot(im, c, self.field(t)), np.float32)
+        f = self.lay.shoot(im, c, self.field(t, True), self.field(t, False)) if self.lay else np.asarray(K.shoot(im, c, self.field(t)), np.float32)
         for j, (x, y, rx, ry, k, *col) in enumerate(self.s.get("lamp", [])):
             gx, gy = c.to(x, y)
             f = K.warm(f, K.halo(float(gx), float(gy), rx * c.z, ry * c.z), k * (0.25 + 1.6 * (K.flicker(t, self.seed + j * 9) - 0.9)), *col)
@@ -361,7 +378,7 @@ def run(*cmd):
 def render(a, film, T, shots):
     """Рисует сцены, у которых поменялись код, картинки или времена; каждая — отдельный процесс."""
     code = (Path(a.ep) / "film.py").read_text(encoding="utf-8")
-    common = Path(__file__).read_text(encoding="utf-8") + (ROOT / "islam-ky/01-nan-sadaka/build/kit.py").read_text(encoding="utf-8")
+    common = Path(__file__).read_text(encoding="utf-8") + (ROOT / "islam-ky/01-nan-sadaka/build/kit.py").read_text(encoding="utf-8") + (ROOT / "islam-ky/build/sloi.py").read_text(encoding="utf-8")
     jobs = []
     for i, (s, f0, f1) in enumerate(shots):
         near = [i - 1, i] if s.get("into") else [i]
@@ -425,10 +442,31 @@ def check(mp4, T, rows, shots, out):
     sheet.save(out / "sheet.jpg", quality=88)
 
 
+def stretch(T, shots, ep, only):
+    """Где картинку героя тянет: по каждой сцене — наибольшее растяжение лица, волос и остального героя, место и секунда."""
+    for s, p, q in shots:
+        if only and s["name"] not in only.split(","):
+            continue
+        sc = Shot(T, s, p, q, ep)
+        if not sc.lay:
+            print(f"{s['name']:9s} нет силуэта")
+            continue
+        top = np.max([sloi.strain(sc.field(t, True), sc.mat) for t in np.arange(0, sc.sec, 1 / 8)], axis=0)
+        near = [np.hypot((K.GX - f.s["head"][0]) / f.s["head"][2], (K.GY - f.s["head"][1]) / f.s["head"][3]) for f in sc.faces]
+        face = np.min(near, axis=0) < 0.9 if near else np.zeros_like(top, bool)
+        hair = (np.min(near, axis=0) < 1.3) & ~face & (K.GY < min(f.s["head"][1] + 0.4 * f.s["head"][3] for f in sc.faces)) if near else face
+        row = [f"{s['name']:9s} фон: {','.join(k for k in sc.own if k not in sc.hero) or '—':24s}"]
+        for name, m in (("лицо", face), ("волосы", hair), ("тело", ~face & ~hair)):
+            v = top * m
+            j, i = np.unravel_index(v.argmax(), v.shape)
+            row.append(f"{name} {100 * v[j, i]:4.1f}% ({K.GX[j, i]:.0f},{K.GY[j, i]:.0f}){' !' if v[j, i] > (0.02 if name != 'тело' else 0.16) else '  '}")
+        print("  ".join(row), flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ep"), ap.add_argument("voice"), ap.add_argument("out")
-    ap.add_argument("--at"), ap.add_argument("--clip"), ap.add_argument("--only"), ap.add_argument("--times", action="store_true")
+    ap.add_argument("--at"), ap.add_argument("--clip"), ap.add_argument("--only"), ap.add_argument("--times", action="store_true"), ap.add_argument("--stretch", action="store_true")
     ap.add_argument("--jobs", type=int, default=3)
     a = ap.parse_args()
     ep, out = Path(a.ep).resolve(), Path(a.out).resolve()
@@ -445,6 +483,8 @@ def main():
     for s, p, q in shots:
         if q - p < 10:
             sys.exit(f"сцена {s['name']}: всего {q - p} кадров")
+    if a.stretch:
+        return stretch(T, shots, ep, a.only)
     made = {}
 
     def frame(i, k):
