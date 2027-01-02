@@ -7,6 +7,8 @@
 """
 import math
 
+from pathlib import Path
+
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -77,8 +79,14 @@ def flicker(t, seed=0):
 
 
 # ---------- картинки и маски ----------
+def file(p):
+    """Картинка: сам PNG, а если его нет (в репозитории лежит WebP) — WebP рядом."""
+    p = Path(p)
+    return p if p.exists() else p.with_suffix(".webp")
+
+
 def load(p):
-    im = Image.open(p).convert("RGB")
+    im = Image.open(file(p)).convert("RGB")
     if im.size != (W, H):
         raise SystemExit(f"{p}: размер {im.size}, нужен {W}×{H}")
     return im

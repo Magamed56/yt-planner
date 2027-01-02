@@ -365,7 +365,7 @@ def render(a, film, T, shots):
     jobs = []
     for i, (s, f0, f1) in enumerate(shots):
         near = [i - 1, i] if s.get("into") else [i]
-        pics = [hashlib.sha1((Path(a.ep) / f"frames/{p}.png").read_bytes()).hexdigest() for j in near for p in (shots[j][0]["pic"], shots[j][0].get("alt")) if p]
+        pics = [hashlib.sha1(K.file(Path(a.ep) / f"frames/{p}.png").read_bytes()).hexdigest() for j in near for p in (shots[j][0]["pic"], shots[j][0].get("alt")) if p]
         talk = {k: v[shots[near[0]][1]:f1].round(3).tolist() for k, v in T.mouth.items()}
         own = code if "# ОБЩЕЕ" in code else "".join(part for part in re.split(r"(?m)^(?=# сцена )", code) if any(part.startswith(f"# сцена {shots[j][0]['name']}\n") for j in near) or not part.startswith("# сцена "))
         key = hashlib.sha1(json.dumps([common, own, [shots[j][1:] for j in near], pics, talk]).encode()).hexdigest()
