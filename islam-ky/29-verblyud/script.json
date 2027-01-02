@@ -1,0 +1,190 @@
+{
+  "id": "ky-s10",
+  "title": "Байладыңбы?",
+  "title_ru": "Первый день",
+  "sources": {
+    "tirmidhi-2517": {
+      "ref": "Сунан ат-Тирмизи, №2517",
+      "grade": "хасан (Дар ас-Салам)",
+      "url": "https://sunnah.com/tirmidhi:2517"
+    }
+  },
+  "source_line": "ат-Тирмизи • №2517",
+  "serial": {
+    "season": 1,
+    "episode": 10,
+    "time": "следующая весна",
+    "next": "на саженце первый цветок, яблоко впереди"
+  },
+  "imam": [
+    {
+      "ky": "Ат-Тирмизи бул хадистин санады жөнүндө эскертүү айткан. Аны айтсак болобу?",
+      "ru": "Ат-Тирмизи сделал замечание о цепочке. Можно ли приводить этот хадис?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "proud and solemn, then joyful",
+      "text": "Өзүм алдым! Өз акчама!",
+      "ru": "Сам купил! На свои деньги!"
+    },
+    {
+      "scene": 2,
+      "speaker": "second",
+      "emotion": "insistent, bright, explaining the details",
+      "text": "Кызыл! Коңгуроосу менен!",
+      "ru": "Красный! Со звонком!",
+      "recorded": {
+        "episode": "20-duba-istoriya",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 3,
+      "speaker": "main",
+      "emotion": "surprised, lively, rising question",
+      "text": "Тим, велосипедиңди эмнеге байлаган жоксуң?",
+      "ru": "Тим, почему ты не привязал велосипед?",
+      "recorded": {
+        "episode": "13-too",
+        "scene": 1
+      }
+    },
+    {
+      "scene": 4,
+      "speaker": "second",
+      "emotion": "confident, a little proud",
+      "text": "Мен Аллахка тобокел кылдым!",
+      "ru": "Я положился на Аллаха!",
+      "kind": "question",
+      "recorded": {
+        "episode": "13-too",
+        "scene": 2
+      }
+    },
+    {
+      "scene": 5,
+      "speaker": "second",
+      "emotion": "sudden alarm, running after it",
+      "text": "Ой! Велосипедим! Токто!",
+      "ru": "Ой! Мой велосипед! Стой!",
+      "recorded": {
+        "episode": "13-too",
+        "scene": 3
+      }
+    },
+    {
+      "scene": 6,
+      "speaker": "second",
+      "emotion": "ashamed, hurrying to help",
+      "text": "Кечирип коюңузчу! Азыр терип берем.",
+      "ru": "Простите! Сейчас всё соберу."
+    },
+    {
+      "scene": 7,
+      "speaker": "second",
+      "emotion": "noticing, thoughtful",
+      "text": "Сеники байлоодо турат…",
+      "ru": "А твой стоит привязанный…"
+    },
+    {
+      "scene": 8,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+      "text": "Пайгамбарыбыз Мухаммаддан, саллаллаху алейхи ва саллам, бир киши сураган: «Төөмдү байлап тобокел кылайынбы же бош коюппу?»",
+      "ru": "Пророка нашего Мухаммада ﷺ один человек спросил: «Привязать верблюда и уповать или оставить так?»",
+      "kind": "retelling",
+      "source": "tirmidhi-2517",
+      "recorded": {
+        "episode": "13-too",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 9,
+      "speaker": "main",
+      "emotion": "clear, strong and simple, key words stressed",
+      "text": "Жооп мындай болгон: «Байла, анан тобокел кыл».",
+      "ru": "Ответ был такой: «Привяжи и уповай».",
+      "kind": "retelling",
+      "source": "tirmidhi-2517",
+      "recorded": {
+        "episode": "13-too",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 10,
+      "speaker": "second",
+      "emotion": "very proud, out of breath",
+      "text": "Байладым! Жети чынжыр менен!",
+      "ru": "Привязал! Семью цепями!",
+      "recorded": {
+        "episode": "13-too",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 11,
+      "speaker": "main",
+      "emotion": "teasing, bright, smiling, clear rising question",
+      "text": "Ачкычы кайда?",
+      "ru": "А ключ где?",
+      "recorded": {
+        "episode": "13-too",
+        "scene": 7
+      }
+    },
+    {
+      "scene": 12,
+      "speaker": "second",
+      "emotion": "out of breath, then amazed and happy",
+      "text": "Арди, карачы! Гүлдөптүр!",
+      "ru": "Арди, смотри! Зацвёл!"
+    },
+    {
+      "scene": 13,
+      "speaker": "main",
+      "emotion": "teasing, smiling",
+      "text": "Алма качан чыгат?",
+      "ru": "А яблоко когда?"
+    },
+    {
+      "scene": 14,
+      "speaker": "second",
+      "emotion": "patient now, proud of it",
+      "text": "Күтөбүз!",
+      "ru": "Подождём!"
+    },
+    {
+      "scene": 15,
+      "speaker": "second",
+      "emotion": "surprised, overjoyed",
+      "text": "Ачкыч!",
+      "ru": "Ключ!"
+    },
+    {
+      "scene": 16,
+      "speaker": "second",
+      "emotion": "happy, generous invitation",
+      "text": "Эми мен айдайм, сен артына отур!",
+      "ru": "Теперь я кручу педали, а ты садись сзади!"
+    },
+    {
+      "scene": 17,
+      "speaker": "second",
+      "emotion": "laughing, loud, as if riding fast",
+      "text": "Кармандыңбы?",
+      "ru": "Держишься?"
+    },
+    {
+      "scene": 18,
+      "speaker": "main",
+      "emotion": "laughing with delight, shouting into the wind",
+      "text": "Кармандым! Айда!",
+      "ru": "Держусь! Поехали!"
+    }
+  ]
+}

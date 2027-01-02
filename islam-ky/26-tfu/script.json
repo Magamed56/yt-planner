@@ -1,0 +1,164 @@
+{
+  "id": "ky-s07",
+  "title": "Эмнеге ичим күйүп жатат?",
+  "title_ru": "Чужая радость",
+  "sources": {
+    "ibnmajah-3509": {
+      "ref": "Сунан Ибн Маджа, №3509",
+      "grade": "сахих (Дар ас-Салам)",
+      "url": "https://sunnah.com/ibnmajah:3509"
+    }
+  },
+  "source_line": "Ибн Маджа • №3509",
+  "serial": {
+    "season": 1,
+    "episode": 7,
+    "time": "конец лета",
+    "next": "у Арди велосипед есть, у Тима пока нет"
+  },
+  "imam": [
+    {
+      "ky": "«Аллах береке берсин» деп айтуу туурабы?",
+      "ru": "Верно ли говорить именно «Аллах береке берсин»?"
+    },
+    {
+      "ky": "«Тфү-тфү» жөнүндө эч кимди таарынтпай айттыкпы?",
+      "ru": "Никого не обидели словами про «тфү-тфү»?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "main",
+      "emotion": "bursting with joy",
+      "text": "Тим! Чоң атам эски велосипедин оңдоп берди!",
+      "ru": "Тим! Дедушка починил мне свой старый велосипед!"
+    },
+    {
+      "scene": 2,
+      "speaker": "second",
+      "emotion": "delighted, admiring",
+      "text": "Арди, велосипедиң кандай сонун! Тфү-тфү-тфү!",
+      "ru": "Арди, какой классный велосипед! Тьфу-тьфу-тьфу!",
+      "recorded": {
+        "episode": "08-koz",
+        "scene": 1
+      }
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "alone, honest with himself, hurt",
+      "text": "Мен өзүм Ардиге тилегем… Анан эмнеге ичим күйүп жатат?",
+      "ru": "Я же сам просил за Арди… Почему же внутри так жжёт?",
+      "kind": "author"
+    },
+    {
+      "scene": 4,
+      "speaker": "main",
+      "emotion": "surprised, upset",
+      "text": "Ой! Дөңгөлөктүн жели чыгып кетти!",
+      "ru": "Ой! Колесо спустило!"
+    },
+    {
+      "scene": 5,
+      "speaker": "second",
+      "emotion": "frightened, to himself",
+      "text": "Менден улам болдубу?..",
+      "ru": "Это из-за меня?.."
+    },
+    {
+      "scene": 6,
+      "speaker": "second",
+      "emotion": "ashamed, brave confession",
+      "text": "Арди… мен сага ичи тардык кылдым.",
+      "ru": "Арди… я тебе позавидовал."
+    },
+    {
+      "scene": 7,
+      "speaker": "main",
+      "emotion": "friendly, relieved, showing what he found",
+      "text": "Мына, себеби мында. Мык!",
+      "ru": "Вот в чём причина. Гвоздь!"
+    },
+    {
+      "scene": 8,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, үйрөткөн: бир тууганыңдан өзүңө жаккан нерсени көрсөң, ага береке тиле.",
+      "ru": "Пророк наш Мухаммад ﷺ учил: увидишь у брата то, что тебе понравилось, — попроси для него баракат.",
+      "kind": "retelling",
+      "source": "ibnmajah-3509",
+      "recorded": {
+        "episode": "08-koz",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 9,
+      "speaker": "main",
+      "emotion": "bright and warm, clear voice",
+      "text": "Мисалы: «Аллах береке берсин!»",
+      "ru": "Например: «Пусть Аллах даст баракат!»",
+      "kind": "author",
+      "recorded": {
+        "episode": "08-koz",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 10,
+      "speaker": "second",
+      "emotion": "with a full mouth, sincerely grateful",
+      "text": "Аллах береке берсин!",
+      "ru": "Пусть Аллах даст баракат!",
+      "kind": "author",
+      "recorded": {
+        "episode": "08-koz",
+        "scene": 8
+      }
+    },
+    {
+      "scene": 11,
+      "speaker": "second",
+      "emotion": "eager, rolling up his sleeves",
+      "text": "Өзүм оңдойм!",
+      "ru": "Я сам починю!"
+    },
+    {
+      "scene": 12,
+      "speaker": "second",
+      "emotion": "happy, faster and faster, then slowing down at the last words, looking at food",
+      "text": "Аллах береке берсин! Велосипедиңе да! Мышыкка да! Самсаңа да…",
+      "ru": "Пусть Аллах даст баракат! И велосипеду! И кошке! И твоей самсе…",
+      "kind": "author",
+      "recorded": {
+        "episode": "08-koz",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 13,
+      "speaker": "main",
+      "emotion": "laughing a little, generous, bright; the first word «Мэ» is pronounced meh, with the vowel of «эне», never ma",
+      "text": "Мэ, ал. Жарымы сага.",
+      "ru": "На, держи. Половина тебе.",
+      "recorded": {
+        "episode": "08-koz",
+        "scene": 7
+      }
+    },
+    {
+      "scene": 14,
+      "speaker": "second",
+      "emotion": "with a full mouth, sincerely grateful",
+      "text": "Аллах береке берсин!",
+      "ru": "Пусть Аллах даст баракат!",
+      "kind": "author",
+      "recorded": {
+        "episode": "08-koz",
+        "scene": 8
+      }
+    }
+  ]
+}

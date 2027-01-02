@@ -1,0 +1,192 @@
+{
+  "id": "ky-s05",
+  "title": "Чыныгы балбан ким?",
+  "title_ru": "Самый трудный бой",
+  "sources": {
+    "bukhari-6114": {
+      "ref": "Сахих аль-Бухари, №6114 (Муслим, №2609)",
+      "grade": "сахих",
+      "url": "https://hadeethenc.com/ky/browse/hadith/5351"
+    },
+    "abudawud-4782": {
+      "ref": "Сунан Абу Дауд, №4782",
+      "grade": "сахих (аль-Албани)",
+      "url": "https://sunnah.com/abudawud:4782"
+    }
+  },
+  "source_line": "аль-Бухари • №6114, Абу Дауд • №4782",
+  "serial": {
+    "season": 1,
+    "episode": 5,
+    "time": "начало лета",
+    "next": "звонок теперь у Тима в кармане"
+  },
+  "imam": [
+    {
+      "ky": "Эки хадисти бир роликте айтсак болобу?",
+      "ru": "Можно ли привести два хадиса в одном ролике?"
+    },
+    {
+      "ky": "Хадисте «күчтүү адам» делген. Өз сөзүбүз катары «балбан» десек болобу?",
+      "ru": "В хадисе «сильный». Можно ли от себя говорить «богатырь»?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "main",
+      "emotion": "excited announcement, the prize stressed",
+      "text": "Эртең сүрөт сынагы. Байгеси — велосипедге коңгуроо!",
+      "ru": "Завтра конкурс рисунков. Приз — звонок на велосипед!"
+    },
+    {
+      "scene": 2,
+      "speaker": "second",
+      "emotion": "boasting, absolutely sure",
+      "text": "Мен жеңем!",
+      "ru": "Я выиграю!"
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "proud and playful, lifting something heavy",
+      "text": "Арди, чыныгы балбан ким? Мен!",
+      "ru": "Арди, кто настоящий богатырь? Я!",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 1
+      }
+    },
+    {
+      "scene": 4,
+      "speaker": "sister",
+      "emotion": "frightened, very sorry",
+      "text": "Ой… Тим, кечирчи…",
+      "ru": "Ой… Тим, прости…",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 2
+      }
+    },
+    {
+      "scene": 5,
+      "speaker": "second",
+      "emotion": "holding back anger, slow, through his teeth, not shouting",
+      "text": "Менин… сүрөтүм! Үч күн тарткам!",
+      "ru": "Мой… рисунок! Три дня рисовал!",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 3
+      }
+    },
+    {
+      "scene": 6,
+      "speaker": "main",
+      "emotion": "encouraging like a coach, strong voice",
+      "text": "Тим, чыныгы күрөш азыр башталды.",
+      "ru": "Тим, настоящая борьба началась сейчас.",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 7,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: күчтүү адам — башкаларды жыккан эмес, ачууланганда өзүн кармай алган адам.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: силён не тот, кто валит других, а тот, кто владеет собой в гневе.",
+      "kind": "retelling",
+      "source": "bukhari-6114",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 8,
+      "speaker": "main",
+      "emotion": "clear confident advice, each key word stressed",
+      "text": "Дагы үйрөткөн: ачууң келсе — отур, өтпөсө — жат.",
+      "ru": "Ещё учил: разозлился — сядь, не прошло — ляг.",
+      "kind": "retelling",
+      "source": "abudawud-4782",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 9,
+      "speaker": "sister",
+      "emotion": "curious, clear childlike voice, close, not a whisper",
+      "text": "Эмне кылып жатасың?",
+      "ru": "Что ты делаешь?",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 7
+      }
+    },
+    {
+      "scene": 10,
+      "speaker": "second",
+      "emotion": "puffing, serious",
+      "text": "Күрөшүп жатам.",
+      "ru": "Борюсь.",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 8
+      }
+    },
+    {
+      "scene": 11,
+      "speaker": "sister",
+      "emotion": "curious, surprised",
+      "text": "Ким менен?",
+      "ru": "С кем?",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 9
+      }
+    },
+    {
+      "scene": 12,
+      "speaker": "second",
+      "emotion": "dry, then slowly smiling",
+      "text": "Өзүм менен. Жеңип калдым окшойт.",
+      "ru": "С собой. Кажется, победил.",
+      "recorded": {
+        "episode": "03-balban",
+        "scene": 10
+      }
+    },
+    {
+      "scene": 13,
+      "speaker": "second",
+      "emotion": "kind, making peace",
+      "text": "Мэ, кызыл карандаш. Чогуу тартабыз.",
+      "ru": "На, красный карандаш. Нарисуем вместе."
+    },
+    {
+      "scene": 14,
+      "speaker": "sister",
+      "emotion": "timid, curious question",
+      "text": "Бул… гүлбү?",
+      "ru": "Это… цветы?"
+    },
+    {
+      "scene": 15,
+      "speaker": "second",
+      "emotion": "inspired, happy",
+      "text": "Жоогазын! Толгон жоогазын!",
+      "ru": "Тюльпаны! Много-много тюльпанов!"
+    },
+    {
+      "scene": 16,
+      "speaker": "second",
+      "emotion": "overjoyed, then comically serious about the rest",
+      "text": "Коңгуроо бар! Эми велосипед гана калды!",
+      "ru": "Звонок есть! Остался только велосипед!"
+    }
+  ]
+}

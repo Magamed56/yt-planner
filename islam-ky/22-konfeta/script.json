@@ -1,0 +1,153 @@
+{
+  "id": "ky-s03",
+  "title": "Муну сага ким үйрөттү?",
+  "title_ru": "Кто тебя научил?",
+  "sources": {
+    "abudawud-4991": {
+      "ref": "Сунан Абу Дауд, №4991",
+      "grade": "хасан (аль-Албани)",
+      "url": "https://sunnah.com/abudawud:4991"
+    }
+  },
+  "source_line": "Абу Дауд • №4991",
+  "serial": {
+    "season": 1,
+    "episode": 3,
+    "time": "начало лета",
+    "next": "пуговица остаётся у Тима в кармане"
+  },
+  "imam": [
+    {
+      "ky": "Хадистин санады жөнүндө ар түрдүү пикир бар. Аны айтсак болобу?",
+      "ru": "О цепочке этого хадиса есть разные мнения. Можно ли его приводить?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "cheerful, calling a little girl over",
+      "text": "Кел, момпосуй берем!",
+      "ru": "Иди, конфету дам!",
+      "recorded": {
+        "episode": "07-momposuy",
+        "scene": 1
+      }
+    },
+    {
+      "scene": 2,
+      "speaker": "sister",
+      "emotion": "hopeful, then puzzled",
+      "text": "Кана момпосуй?",
+      "ru": "А где конфета?",
+      "recorded": {
+        "episode": "07-momposuy",
+        "scene": 2
+      }
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "gleeful, laughing at his own trick",
+      "text": "Алдадым!",
+      "ru": "Обманул!"
+    },
+    {
+      "scene": 4,
+      "speaker": "sister",
+      "emotion": "sly, copying the older boy's trick, sing-song",
+      "text": "Кел, момпосуй берем!",
+      "ru": "Иди, конфету дам!"
+    },
+    {
+      "scene": 5,
+      "speaker": "second",
+      "emotion": "strict, like a grown-up",
+      "text": "Муну сага ким үйрөттү?",
+      "ru": "Кто тебя этому научил?"
+    },
+    {
+      "scene": 6,
+      "speaker": "sister",
+      "emotion": "honest, surprised, one clear word",
+      "text": "Сен!",
+      "ru": "Ты!"
+    },
+    {
+      "scene": 7,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+      "text": "Бир эне баласын ушинтип чакырган. Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, андан: «Эмне бермек элең?» — деп сураган.",
+      "ru": "Одна мать так позвала ребёнка. Пророк наш Мухаммад ﷺ спросил её: «Что ты хотела дать?»",
+      "kind": "retelling",
+      "source": "abudawud-4991",
+      "recorded": {
+        "episode": "07-momposuy",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 8,
+      "speaker": "main",
+      "emotion": "storytelling, engaged, strong stress on the last words",
+      "text": "Эне: «Курма», — деген. Ошондо ага: «Эч нерсе бербесең, сага бир калп жазылмак», — деген.",
+      "ru": "Мать сказала: «Финик». Тогда он сказал ей: «Если бы ты ничего не дала, тебе записали бы одну ложь».",
+      "kind": "retelling",
+      "source": "abudawud-4991",
+      "recorded": {
+        "episode": "07-momposuy",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 9,
+      "speaker": "second",
+      "emotion": "searching his pockets, each thing separately, then a joyful find",
+      "text": "Топчу… Кагаз… Бирөө калыптыр!",
+      "ru": "Пуговица… Фантик… Одна осталась!"
+    },
+    {
+      "scene": 10,
+      "speaker": "second",
+      "emotion": "a little ashamed but warm and clear, giving away his last candy; the first word «Мэ» is pronounced meh, with the vowel of «эне», never ma",
+      "text": "Мэ, ал… Акыркысы.",
+      "ru": "На, возьми… Последняя.",
+      "recorded": {
+        "episode": "07-momposuy",
+        "scene": 7
+      }
+    },
+    {
+      "scene": 11,
+      "speaker": "sister",
+      "emotion": "tender and bright, to a small child",
+      "text": "Мэ! Чын эле момпосуй!",
+      "ru": "На! Правда конфета!"
+    },
+    {
+      "scene": 12,
+      "speaker": "sister",
+      "emotion": "bright and happy, calling him back",
+      "text": "Тим! Кел, момпосуй берем!",
+      "ru": "Тим! Иди, конфету дам!",
+      "recorded": {
+        "episode": "07-momposuy",
+        "scene": 8
+      }
+    },
+    {
+      "scene": 13,
+      "speaker": "second",
+      "emotion": "comic distrust",
+      "text": "Жок, ишенбейм!",
+      "ru": "Нет, не верю!"
+    },
+    {
+      "scene": 14,
+      "speaker": "sister",
+      "emotion": "laughing, sincere",
+      "text": "Бул жолу чын!",
+      "ru": "На этот раз правда!"
+    }
+  ]
+}

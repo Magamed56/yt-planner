@@ -1,0 +1,138 @@
+{
+  "id": "ky-s06",
+  "title": "Акыркы ууртам суу",
+  "title_ru": "Последний глоток",
+  "sources": {
+    "bukhari-3321": {
+      "ref": "Сахих аль-Бухари, №3321 (также №3467)",
+      "grade": "сахих",
+      "url": "https://sunnah.com/bukhari:3321"
+    }
+  },
+  "source_line": "аль-Бухари • №3321",
+  "serial": {
+    "season": 1,
+    "episode": 6,
+    "time": "август",
+    "next": "собака живёт во дворе у дедушки"
+  },
+  "imam": [
+    {
+      "ky": "«Бир аял» дейбиз, анын ким болгонун айтпайбыз. Ушундай болобу?",
+      "ru": "Говорим просто «одна женщина», не уточняем, кем она была. Так можно?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "tired, hiding his guilt",
+      "text": "Бир ууртам суу калды. Өзүмө да аз.",
+      "ru": "Остался один глоток. Самому мало."
+    },
+    {
+      "scene": 2,
+      "speaker": "main",
+      "emotion": "lively, pointing at the dog, full voice",
+      "text": "Карачы, ал да суусап турат.",
+      "ru": "Посмотри, она тоже хочет пить.",
+      "recorded": {
+        "episode": "12-it",
+        "scene": 2
+      }
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "making an excuse, walking away",
+      "text": "Биз шашып жатабыз…",
+      "ru": "Мы торопимся…"
+    },
+    {
+      "scene": 4,
+      "speaker": "main",
+      "emotion": "worried, strong voice",
+      "text": "Тим! Ал турбай калды.",
+      "ru": "Тим! Она не встаёт."
+    },
+    {
+      "scene": 5,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял суусап өлүп бараткан итти көргөн. Бут кийимин жоолугуна байлап, кудуктан суу алып берген.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: одна женщина увидела собаку, которая умирала от жажды. Привязала обувь к платку и достала ей воды из колодца.",
+      "kind": "retelling",
+      "source": "bukhari-3321",
+      "recorded": {
+        "episode": "12-it",
+        "scene": 3
+      }
+    },
+    {
+      "scene": 6,
+      "speaker": "main",
+      "emotion": "heartfelt and glad, full voice",
+      "text": "Ошол үчүн Аллах анын күнөөсүн кечирген.",
+      "ru": "За это Аллах простил ей грехи.",
+      "kind": "retelling",
+      "source": "bukhari-3321",
+      "recorded": {
+        "episode": "12-it",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 7,
+      "speaker": "second",
+      "emotion": "suddenly determined, generous; the first word «Мэ» is pronounced meh, with the vowel of «эне», never ma",
+      "text": "Мэ! Менин бут кийимимден ич!",
+      "ru": "На! Пей из моей обуви!",
+      "recorded": {
+        "episode": "12-it",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 8,
+      "speaker": "second",
+      "emotion": "comically offended",
+      "text": "Рахмат да айтпады…",
+      "ru": "Даже спасибо не сказала…"
+    },
+    {
+      "scene": 9,
+      "speaker": "second",
+      "emotion": "lost, a little frightened",
+      "text": "Арди, жол кана?",
+      "ru": "Арди, а где дорога?"
+    },
+    {
+      "scene": 10,
+      "speaker": "main",
+      "emotion": "suddenly listening, then excited",
+      "text": "Угуп жатасыңбы? Үрүп жатат!",
+      "ru": "Слышишь? Лает!"
+    },
+    {
+      "scene": 11,
+      "speaker": "second",
+      "emotion": "overjoyed shout",
+      "text": "Суу! Булак!",
+      "ru": "Вода! Родник!"
+    },
+    {
+      "scene": 12,
+      "speaker": "main",
+      "emotion": "warm, smiling, clear voice",
+      "text": "Рахмат айтканы ушул окшойт.",
+      "ru": "Кажется, это и было спасибо."
+    },
+    {
+      "scene": 13,
+      "speaker": "second",
+      "emotion": "happy, calling the dog",
+      "text": "Жүр, үйгө кеттик!",
+      "ru": "Пойдём домой!"
+    }
+  ]
+}

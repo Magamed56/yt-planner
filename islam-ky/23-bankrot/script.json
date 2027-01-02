@@ -1,0 +1,178 @@
+{
+  "id": "ky-s04",
+  "title": "Чыныгы банкрот ким?",
+  "title_ru": "Список долгов",
+  "sources": {
+    "muslim-2581": {
+      "ref": "Сахих Муслим, №2581",
+      "grade": "сахих",
+      "url": "https://sunnah.com/muslim:2581"
+    }
+  },
+  "source_line": "Муслим • №2581",
+  "serial": {
+    "season": 1,
+    "episode": 4,
+    "time": "начало лета",
+    "next": "в копилке четыре монеты и пуговица"
+  },
+  "imam": [
+    {
+      "ky": "Сооптуу иштерди идиштеги жаркыраган мончок менен көрсөтсөк болобу?",
+      "ru": "Можно ли показать добрые дела светящимися бусинами в банке?"
+    },
+    {
+      "ky": "Хадистин аягын (күнөөлөр жана тозок) айтпайбыз. Ушундай болобу?",
+      "ru": "Конец хадиса (чужие грехи и ад) не говорим. Так можно?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "counting with hope, then disappointed by the last word",
+      "text": "Үч тыйын… жана топчу.",
+      "ru": "Три монеты… и пуговица."
+    },
+    {
+      "scene": 2,
+      "speaker": "second",
+      "emotion": "dramatic, tragic and funny",
+      "text": "Болду. Мен банкротмун!",
+      "ru": "Всё. Я банкрот!"
+    },
+    {
+      "scene": 3,
+      "speaker": "main",
+      "emotion": "intriguing, lively",
+      "text": "Чыныгы банкрот башка.",
+      "ru": "Настоящий банкрот другой."
+    },
+    {
+      "scene": 4,
+      "speaker": "second",
+      "emotion": "curious",
+      "text": "Анда ким?",
+      "ru": "А кто же?"
+    },
+    {
+      "scene": 5,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: банкрот — кыяматка намазы, орозосу, зекети менен келген адам.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: банкрот — тот, кто придёт в Судный день с намазом, постом и закятом.",
+      "kind": "retelling",
+      "source": "muslim-2581",
+      "recorded": {
+        "episode": "14-bankrot",
+        "scene": 2
+      }
+    },
+    {
+      "scene": 6,
+      "speaker": "main",
+      "emotion": "serious, strong voice, each part separate and stressed",
+      "text": "Бирок бирөөнү сөккөн, бирөөгө жалаа жапкан, бирөөнүн акысын жеген. Анын соопторун ошолорго бөлүп беришет.",
+      "ru": "Но одного обругал, другого оклеветал, у третьего съел его долю. Его награды раздадут им.",
+      "kind": "retelling",
+      "source": "muslim-2581",
+      "recorded": {
+        "episode": "14-bankrot",
+        "scene": 3
+      }
+    },
+    {
+      "scene": 7,
+      "speaker": "second",
+      "emotion": "sudden worry",
+      "text": "Токто! Азаматтын калеми менде калыптыр!",
+      "ru": "Стой! У меня осталась ручка Азамата!",
+      "recorded": {
+        "episode": "14-bankrot",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 8,
+      "speaker": "second",
+      "emotion": "kind, giving back a toy to a small boy",
+      "text": "Мэ, топуң.",
+      "ru": "Держи свой мяч."
+    },
+    {
+      "scene": 9,
+      "speaker": "second",
+      "emotion": "sincerely sorry, respectful, to an elderly woman",
+      "text": "Апа, кечирип коюңузчу.",
+      "ru": "Апа, простите, пожалуйста."
+    },
+    {
+      "scene": 10,
+      "speaker": "second",
+      "emotion": "back again, out of breath, puzzled",
+      "text": "Азамат «меники эмес» дейт. Анда кимдики?",
+      "ru": "Азамат говорит «не моя». Тогда чья?",
+      "recorded": {
+        "episode": "14-bankrot",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 11,
+      "speaker": "main",
+      "emotion": "one clear strong word, embarrassed smile, short pause before it",
+      "text": "Меники.",
+      "ru": "Моя.",
+      "recorded": {
+        "episode": "14-bankrot",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 12,
+      "speaker": "second",
+      "emotion": "embarrassed, sincere",
+      "text": "Кечирип кой!",
+      "ru": "Прости!",
+      "recorded": {
+        "episode": "14-bankrot",
+        "scene": 7
+      }
+    },
+    {
+      "scene": 13,
+      "speaker": "main",
+      "emotion": "embarrassed but honest, clear voice",
+      "text": "Тим… менин да карызым бар.",
+      "ru": "Тим… у меня тоже есть долг."
+    },
+    {
+      "scene": 14,
+      "speaker": "main",
+      "emotion": "confessing with a guilty smile, clear voice",
+      "text": "Бир тыйыныңды алып, унутуп калыпмын. Кечир.",
+      "ru": "Взял у тебя монету и забыл. Прости."
+    },
+    {
+      "scene": 15,
+      "speaker": "second",
+      "emotion": "triumphant, delighted",
+      "text": "Эми мен баймын!",
+      "ru": "Теперь я богатый!"
+    },
+    {
+      "scene": 16,
+      "speaker": "main",
+      "emotion": "teasing, smiling question",
+      "text": "Велосипедге жетеби?",
+      "ru": "На велосипед хватит?"
+    },
+    {
+      "scene": 17,
+      "speaker": "second",
+      "emotion": "comically honest, sighing",
+      "text": "Жок. Коңгуроосуна да жетпейт.",
+      "ru": "Нет. Даже на звонок не хватит."
+    }
+  ]
+}

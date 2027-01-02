@@ -1,0 +1,32 @@
+ВЕЩИ, ЖИВОТНЫЕ И ДОМА СЕРИАЛА: 5 образцов
+Нужны один раз, до серий 2–10. Потом прикладываем их к сериям, чтобы вещь везде была одна и та же.
+
+■ 1. 00-veshi-1-ky.png — Мелкие вещи: копилка, пуговица, монеты, звонок, конфета, ручка
+Приложить: bk1-purse, ko2-bell, mo5-last, bk4-pen
+Проверить: Ровно шесть видов вещей. На монетах нет цифр. У пуговицы четыре дырочки.
+Запрос:
+Prop reference sheet on a plain light-grey studio background, soft even light, six separate props in two neat columns with clear space between them, each one large and fully visible. 1: the same round brown clay money ball with a slot on top as in the attached picture. 2: one round dark-brown shirt button with exactly four holes. 3: three small plain worn bronze coins, completely smooth, without any numbers or emblems. 4: the same shiny chrome round bicycle bell with a small lever as in the attached close-up. 5: the same orange candy as in the attached picture and next to it its crumpled empty paper wrapper. 6: the same blue pen as in the attached picture. No people, no hands. High-quality cinematic 3D animated film, the same rendering style and materials as the attached pictures. Vertical 9:16, 1080x1920. No text, no letters, no numbers, no labels, no logos, no watermark.
+
+■ 2. 00-veshi-2-ky.png — Корзинка, мяч, клубок, ключ, цепь с замком, фонарь
+Приложить: to5-chains, du1-porch, 00-sosedi-ky
+Проверить: Корзинка маленькая и пустая. Ключ подходит к замку по виду.
+Запрос:
+Prop reference sheet on a plain light-grey studio background, soft even light, six separate props in two neat columns with clear space between them, each one large and fully visible. 1: the same tiny empty wicker basket with a round handle that the small boy holds in the attached neighbours picture. 2: an old soft rubber ball, half red and half white, a little scratched. 3: a small chewed ball of blue wool yarn with a loose end. 4: one big old dark-iron key with a round head. 5: a short piece of the same heavy grey chain with the same big square padlock as in the attached street picture, the padlock is closed. 6: the same old metal oil lantern with warm light as in the attached porch picture. No people, no hands. High-quality cinematic 3D animated film, the same rendering style and materials as the attached pictures. Vertical 9:16, 1080x1920. No text, no letters, no numbers, no labels, no logos, no watermark.
+
+■ 3. 00-zveri-ky.png — Собака, кошка, телёнок и корова
+Приложить: it2-dog, my6-feed, ta5-calf
+Проверить: Четыре животных, у каждого четыре ноги и один хвост. Корова той же масти, что телёнок.
+Запрос:
+Character reference sheet of four village animals on a plain light-grey studio background, soft even light, all standing in side view, full height, clearly separated, in two rows, correct relative size. Top row: a big calm reddish-brown and white cow with short horns, the mother of the calf; next to her the same reddish-brown and white calf as in the attached orchard picture. Bottom row: the same light-tan short-haired dog with floppy ears as in the attached dog picture; the same grey-and-white cat with green eyes as in the attached feeding picture. Each animal has exactly four legs and one tail. No people, no collars. High-quality cinematic 3D animated film, the same rendering style and fur as the attached pictures. Vertical 9:16, 1080x1920. No text, no letters, no numbers, no labels, no logos, no watermark.
+
+■ 4. 00-dvor-ata-ky.png — Весь двор дедушки
+Приложить: du3-stars, ko4-yard, kc5-basket, ta3-orchard
+Проверить: Дом с крыльцом слева, яблоня с лавкой посередине, грядка справа. Всё похоже на приложенные картинки. Людей нет.
+Запрос:
+Wide establishing view of one single yard that unites all the attached pictures, camera slightly above head height, sunny spring morning. On the left stands the old clay house with the tiled roof, the wooden porch, the dark wooden door and the lantern from the attached night picture. In the middle grows the old apple tree with the thick trunk, now in white blossom, with the low wooden bench and a simple wooden table under it, the old wooden picket fence runs behind it, as in the attached garden picture. On the right in front there is a small dug vegetable bed with one thin young sapling, and behind it the old shed with the steep wooden gable from the attached sapling picture. Behind the fence an apple orchard begins, far away snowy mountains. No people, no animals, no bicycle. High-quality cinematic 3D animated film, the same rendering style, materials and colours as the attached pictures. Warm natural light. Vertical 9:16, 1080x1920. No text, no letters, no numbers, no logos, no watermark.
+
+■ 5. 00-dom-ardi-ky.png — Дом Арди снаружи
+Приложить: n07-morning, n09-door, my2-pack
+Проверить: Дом не такой, как у Тима: над дверью виноград, дверь коричневая. Людей и машины нет.
+Запрос:
+The outside of a Kyrgyz village house on the same street and in the same style as the houses in the attached pictures: white clay walls, blue window shutters, tiled roof. It is clearly a different house from the one behind the blue car: a wooden arbour covered with green grapevine shades the entrance, the door is the same brown wooden door as in the attached hallway picture, two stone steps with a woven mat, flower pots on the window sill, a short path to a low stone wall with a small brown wooden gate. Sunny early summer morning, poplars and snowy mountains far behind. No people, no car, no animals. High-quality cinematic 3D animated film, the same rendering style, materials and colours as the attached pictures. Vertical 9:16, 1080x1920. No text, no letters, no numbers, no logos, no watermark.

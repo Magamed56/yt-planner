@@ -1,0 +1,126 @@
+{
+  "id": "ky-s08",
+  "title": "Эч нерсе унуткан жоксуңбу?",
+  "title_ru": "Ничего не забыл?",
+  "sources": {
+    "bukhari-3482": {
+      "ref": "Сахих аль-Бухари, №3482 (Муслим, №2242)",
+      "grade": "сахих",
+      "url": "https://sunnah.com/bukhari:3482"
+    }
+  },
+  "source_line": "аль-Бухари • №3482",
+  "serial": {
+    "season": 1,
+    "episode": 8,
+    "time": "осень",
+    "next": "Тим всегда считает своих"
+  },
+  "imam": [
+    {
+      "ky": "Балдарга «жазаланган» деп айтуу жетиштүүбү?",
+      "ru": "Для детей достаточно сказать «была наказана»? Слово «тозок» мы не говорим."
+    },
+    {
+      "ky": "«Мышык өлүп калган» деп айтсак болобу?",
+      "ru": "Можно ли сказать прямо, что кошка умерла?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "self-satisfied, ticking off a list",
+      "text": "Итти чоң ата багат. Самса бар. Эч нерсе унуткан жокмун!",
+      "ru": "Собаку кормит дедушка. Самса есть. Ничего не забыл!"
+    },
+    {
+      "scene": 2,
+      "speaker": "second",
+      "emotion": "cheerful search, then the voice drops in surprise",
+      "text": "Самсам кана?.. Бул эмне?",
+      "ru": "Где моя самса?.. А это что?"
+    },
+    {
+      "scene": 3,
+      "speaker": "main",
+      "emotion": "serious, worried, strong voice",
+      "text": "Мышыгыңдын жиби. Ага ким тамак берет?",
+      "ru": "Клубок твоей кошки. Кто её покормит?"
+    },
+    {
+      "scene": 4,
+      "speaker": "second",
+      "emotion": "careless, chewing",
+      "text": "Ал… өзү бир нерсе табат да!",
+      "ru": "Она… сама что-нибудь найдёт!",
+      "recorded": {
+        "episode": "09-myshyk",
+        "scene": 2
+      }
+    },
+    {
+      "scene": 5,
+      "speaker": "main",
+      "emotion": "firm and clear, each short phrase separate, worry grows towards the last question",
+      "text": "Эшик жабык. Терезе жабык. Кайдан табат?",
+      "ru": "Дверь закрыта. Окно закрыто. Откуда найдёт?",
+      "recorded": {
+        "episode": "09-myshyk",
+        "scene": 3
+      }
+    },
+    {
+      "scene": 6,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; the end is serious and heartfelt, still in full voice",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: бир аял мышыкты камап койгон. Тамак да, суу да берген эмес, коё да берген эмес. Мышык өлүп калган. Ошол үчүн аял жазаланган.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: одна женщина заперла кошку. Не давала ни еды, ни воды и не отпускала. Кошка умерла. За это женщина была наказана.",
+      "kind": "retelling",
+      "source": "bukhari-3482",
+      "recorded": {
+        "episode": "09-myshyk",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 7,
+      "speaker": "second",
+      "emotion": "shaken, ashamed",
+      "text": "Бөтөн итке суу бердим… Өз мышыгымды унутуп калдым.",
+      "ru": "Чужой собаке дал воды… А свою кошку забыл."
+    },
+    {
+      "scene": 8,
+      "speaker": "second",
+      "emotion": "alarmed, shouting to the driver",
+      "text": "Токтоткула! Машинаны токтоткула!",
+      "ru": "Стойте! Остановите машину!",
+      "recorded": {
+        "episode": "09-myshyk",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 9,
+      "speaker": "second",
+      "emotion": "tender, guilty, close",
+      "text": "Кечирчи… Мен келдим.",
+      "ru": "Прости… Я пришёл."
+    },
+    {
+      "scene": 10,
+      "speaker": "second",
+      "emotion": "happy, counting on his fingers",
+      "text": "Арди, самса, мышык… Бир, эки, үч!",
+      "ru": "Арди, самса, кошка… Раз, два, три!"
+    },
+    {
+      "scene": 11,
+      "speaker": "main",
+      "emotion": "laughing",
+      "text": "Самса жок. Мышык жеп койду.",
+      "ru": "Самсы нет. Кошка съела."
+    }
+  ]
+}

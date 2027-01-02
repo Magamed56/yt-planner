@@ -1,0 +1,165 @@
+{
+  "id": "ky-s02",
+  "title": "Эмнеге отургузган?",
+  "title_ru": "Он не съел ни одного яблока",
+  "sources": {
+    "adab-479": {
+      "ref": "«аль-Адаб аль-Муфрад» аль-Бухари, №479",
+      "grade": "сахих (аль-Албани)",
+      "url": "https://sunnah.com/adab:479"
+    }
+  },
+  "source_line": "аль-Адаб аль-Муфрад • №479",
+  "serial": {
+    "season": 1,
+    "episode": 2,
+    "time": "весна",
+    "next": "саженец растёт во всех сериях"
+  },
+  "imam": [
+    {
+      "ky": "Хадисте «курма көчөтү» делген. Жөн гана «көчөт» десек болобу?",
+      "ru": "В хадисе саженец пальмы. Можно ли сказать просто «саженец»?"
+    },
+    {
+      "ky": "Тимдин сөздөрүндө шылдың жокпу?",
+      "ru": "Нет ли насмешки в словах Тима?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "impatient, demanding, bright, three separate exclamations",
+      "text": "Велосипед жок. Анда алма! Азыр!",
+      "ru": "Велосипеда нет. Тогда яблоко! Сейчас!"
+    },
+    {
+      "scene": 2,
+      "speaker": "main",
+      "emotion": "warm, smiling, offering a present",
+      "text": "Мэ! Отургузсаң, өз алмаң болот.",
+      "ru": "Держи! Посадишь, будет своё яблоко."
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "hopeful quick question",
+      "text": "Качан?",
+      "ru": "Когда?"
+    },
+    {
+      "scene": 4,
+      "speaker": "main",
+      "emotion": "deadpan but clear and strong, a hint of a smile",
+      "text": "Беш жылдан кийин.",
+      "ru": "Через пять лет.",
+      "recorded": {
+        "episode": "15-kochot",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 5,
+      "speaker": "second",
+      "emotion": "outraged, then firm refusal",
+      "text": "Беш жыл?! Жок!",
+      "ru": "Пять лет?! Нет!"
+    },
+    {
+      "scene": 6,
+      "speaker": "second",
+      "emotion": "delighted, mouth almost full, savouring",
+      "text": "Ой, кандай таттуу!",
+      "ru": "Ой, какое сладкое!"
+    },
+    {
+      "scene": 7,
+      "speaker": "main",
+      "emotion": "proud, telling a family story with feeling, full voice",
+      "text": "Бул даракты чоң атамдын атасы отургузган.",
+      "ru": "Это дерево посадил отец моего дедушки."
+    },
+    {
+      "scene": 8,
+      "speaker": "main",
+      "emotion": "after a short pause, meaningful, full clear voice",
+      "text": "Өзү андан бир да алма жеген эмес.",
+      "ru": "Сам он не съел с него ни одного яблока."
+    },
+    {
+      "scene": 9,
+      "speaker": "second",
+      "emotion": "honestly puzzled, slower",
+      "text": "Анда… эмнеге отургузган?",
+      "ru": "Тогда… зачем посадил?"
+    },
+    {
+      "scene": 10,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: кыямат болоюн деп калса да, колуңда көчөт болсо, үлгүрсөң — отургуз.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: даже если вот-вот наступит Судный час, а у тебя в руке саженец, успеваешь — посади.",
+      "kind": "retelling",
+      "source": "adab-479",
+      "recorded": {
+        "episode": "15-kochot",
+        "scene": 2
+      }
+    },
+    {
+      "scene": 11,
+      "speaker": "second",
+      "emotion": "sudden alarm, he remembers",
+      "text": "Менин көчөтүм!",
+      "ru": "Мой саженец!"
+    },
+    {
+      "scene": 12,
+      "speaker": "second",
+      "emotion": "out of breath, caring, encouraging",
+      "text": "Чыда… Азыр суу алып келем!",
+      "ru": "Держись… Сейчас принесу воды!"
+    },
+    {
+      "scene": 13,
+      "speaker": "second",
+      "emotion": "proud, impatient",
+      "text": "Отургуздум! Алма качан чыгат?",
+      "ru": "Посадил! Когда будут яблоки?",
+      "recorded": {
+        "episode": "15-kochot",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 14,
+      "speaker": "main",
+      "emotion": "deadpan but clear and strong, a hint of a smile",
+      "text": "Беш жылдан кийин.",
+      "ru": "Через пять лет.",
+      "recorded": {
+        "episode": "15-kochot",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 15,
+      "speaker": "second",
+      "emotion": "thinking, then decided",
+      "text": "Анда… күтөм.",
+      "ru": "Тогда… подожду.",
+      "recorded": {
+        "episode": "15-kochot",
+        "scene": 7
+      }
+    },
+    {
+      "scene": 16,
+      "speaker": "second",
+      "emotion": "happy, to a small child",
+      "text": "Чогуу күтөбүз.",
+      "ru": "Подождём вместе."
+    }
+  ]
+}

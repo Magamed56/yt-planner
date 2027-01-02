@@ -1,0 +1,176 @@
+{
+  "id": "ky-s09",
+  "title": "Ага ким ишенет?",
+  "title_ru": "Вечером никто не пришёл",
+  "sources": {
+    "abudawud-4990": {
+      "ref": "Сунан Абу Дауд, №4990",
+      "grade": "хасан (аль-Албани)",
+      "url": "https://sunnah.com/abudawud:4990"
+    }
+  },
+  "source_line": "Абу Дауд • №4990",
+  "serial": {
+    "season": 1,
+    "episode": 9,
+    "time": "осень",
+    "next": "копилка почти полная"
+  },
+  "imam": [
+    {
+      "ky": "«Вайл» деген сөздү «кайгы болсун» деп которсок туурабы?",
+      "ru": "Верно ли передать «вайль» словами «кайгы болсун» («горе»)?"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "speaker": "second",
+      "emotion": "fake panic, loud",
+      "text": "Арди! Велосипедиңди уурдап кетишти!",
+      "ru": "Арди! Твой велосипед украли!"
+    },
+    {
+      "scene": 2,
+      "speaker": "main",
+      "emotion": "real panic, loud",
+      "text": "Кана?! Ким?!",
+      "ru": "Где?! Кто?!"
+    },
+    {
+      "scene": 3,
+      "speaker": "second",
+      "emotion": "roaring with laughter",
+      "text": "Ха-ха! Тамаша!",
+      "ru": "Ха-ха! Шутка!"
+    },
+    {
+      "scene": 4,
+      "speaker": "main",
+      "emotion": "wet and upset, strong voice",
+      "text": "Тим, дагы калппы?",
+      "ru": "Тим, опять неправда?"
+    },
+    {
+      "scene": 5,
+      "speaker": "second",
+      "emotion": "careless, sure he is right",
+      "text": "Момпосуйду убада кылгам. А бул жөн эле тамаша!",
+      "ru": "Конфету я обещал. А это просто шутка!"
+    },
+    {
+      "scene": 6,
+      "speaker": "second",
+      "emotion": "fake alarm, to an old woman",
+      "text": "Чоң эне! Уюңуз качып кетти!",
+      "ru": "Бабушка! Ваша корова убежала!"
+    },
+    {
+      "scene": 7,
+      "speaker": "second",
+      "emotion": "upside down on a tree, calling for help, comic but sincere",
+      "text": "Жардам бергиле! Бул тамаша эмес!",
+      "ru": "Помогите! Это не шутка!",
+      "recorded": {
+        "episode": "11-tamasha",
+        "scene": 1
+      }
+    },
+    {
+      "scene": 8,
+      "speaker": "second",
+      "emotion": "tired, hopeless, but every word clear",
+      "text": "Эй… Кимдир бирөө…",
+      "ru": "Эй… Кто-нибудь…"
+    },
+    {
+      "scene": 9,
+      "speaker": "second",
+      "emotion": "surprised, grateful",
+      "text": "Арди? Эмнеге келдиң?",
+      "ru": "Арди? Почему ты пришёл?"
+    },
+    {
+      "scene": 10,
+      "speaker": "main",
+      "emotion": "simple, warm, clear full voice",
+      "text": "Кечки тамакка келбей калдың. Мен байкадым.",
+      "ru": "Ты не пришёл на ужин. Я заметил."
+    },
+    {
+      "scene": 11,
+      "speaker": "main",
+      "emotion": "full confident voice, respectful and engaged, sharing something important with a friend; every word of the salawat complete and clear; serious, strong",
+      "text": "Пайгамбарыбыз Мухаммад, саллаллаху алейхи ва саллам, айткан: элди күлдүрүш үчүн калп сүйлөгөн адамга кайгы болсун. Муну үч жолу кайталаган.",
+      "ru": "Пророк наш Мухаммад ﷺ сказал: горе тому, кто говорит ложь, чтобы рассмешить людей. Повторил это трижды.",
+      "kind": "retelling",
+      "source": "abudawud-4990",
+      "recorded": {
+        "episode": "11-tamasha",
+        "scene": 3
+      }
+    },
+    {
+      "scene": 12,
+      "speaker": "second",
+      "emotion": "disappointed, sincere question",
+      "text": "Анда такыр тамашалабайлыбы?",
+      "ru": "Тогда совсем не шутить?",
+      "recorded": {
+        "episode": "11-tamasha",
+        "scene": 4
+      }
+    },
+    {
+      "scene": 13,
+      "speaker": "main",
+      "emotion": "bright and warm, clear voice",
+      "text": "Тамашала. Бирок калп кошпой.",
+      "ru": "Шути. Только без вранья.",
+      "recorded": {
+        "episode": "11-tamasha",
+        "scene": 5
+      }
+    },
+    {
+      "scene": 14,
+      "speaker": "second",
+      "emotion": "sincerely sorry, respectful",
+      "text": "Чоң эне, кечирип коюңузчу.",
+      "ru": "Бабушка, простите."
+    },
+    {
+      "scene": 15,
+      "speaker": "main",
+      "emotion": "quick and lively, holding back a smile",
+      "text": "Тим, артыңда музоо турат.",
+      "ru": "Тим, за тобой телёнок.",
+      "recorded": {
+        "episode": "11-tamasha",
+        "scene": 6
+      }
+    },
+    {
+      "scene": 16,
+      "speaker": "second",
+      "emotion": "laughing, not believing",
+      "text": "Ха-ха! Жакшы тамаша!",
+      "ru": "Ха-ха! Хорошая шутка!",
+      "recorded": {
+        "episode": "11-tamasha",
+        "scene": 7
+      }
+    },
+    {
+      "scene": 17,
+      "speaker": "main",
+      "emotion": "triumphant, smiling, short pause before it",
+      "text": "Мен чын айттым.",
+      "ru": "Я сказал правду.",
+      "recorded": {
+        "episode": "11-tamasha",
+        "scene": 8
+      }
+    }
+  ]
+}
